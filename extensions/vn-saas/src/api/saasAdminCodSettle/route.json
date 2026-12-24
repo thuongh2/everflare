@@ -1,0 +1,1 @@
+{ "methods": ["POST"], "path": "/saas/admin/warehouse/cod", "access": "private" }

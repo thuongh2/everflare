@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.gen/
+.wrangler/
+app/
+.dev.vars
+.secrets.json
+.secrets.*.json
+.deploy/
+backups/
+wrangler.staging.json
+wrangler.production.json

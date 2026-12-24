@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Áo",
+  "url_key": "ao",
+  "description": [
+   {
+    "id": "r__2",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__3",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b1",
+         "type": "paragraph",
+         "data": {
+          "text": "Áo thun, polo, ba lỗ và áo nỉ. Màu trơn, dễ phối."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Áo NẾP",
+  "meta_description": "Áo thun, polo, ba lỗ và áo nỉ. Màu trơn, dễ phối.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 1,
+  "image": "sample/cat-ao.jpg"
+ },
+ {
+  "name": "Quần",
+  "url_key": "quan",
+  "description": [
+   {
+    "id": "r__5",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__6",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b4",
+         "type": "paragraph",
+         "data": {
+          "text": "Quần dài mặc đi làm và đi chơi."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Quần NẾP",
+  "meta_description": "Quần dài mặc đi làm và đi chơi.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 2,
+  "image": "sample/cat-quan.jpg"
+ },
+ {
+  "name": "Đồ thể thao",
+  "url_key": "do-the-thao",
+  "description": [
+   {
+    "id": "r__8",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__9",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b7",
+         "type": "paragraph",
+         "data": {
+          "text": "Áo chạy và quần short nhẹ, khô nhanh."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Đồ thể thao NẾP",
+  "meta_description": "Áo chạy và quần short nhẹ, khô nhanh.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 3,
+  "image": "sample/cat-the-thao.jpg"
+ },
+ {
+  "name": "Mặc trong",
+  "url_key": "mac-trong",
+  "description": [
+   {
+    "id": "r__11",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__12",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b10",
+         "type": "paragraph",
+         "data": {
+          "text": "Quần lót và vớ thay mỗi ngày."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Mặc trong NẾP",
+  "meta_description": "Quần lót và vớ thay mỗi ngày.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 4,
+  "image": "sample/cat-mac-trong.jpg"
+ }
+]

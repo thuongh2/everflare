@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "PATCH"
+  ],
+  "path": "/saas/organizations/:org/members/:member",
+  "access": "public"
+}

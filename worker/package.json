@@ -1,0 +1,13 @@
+{
+  "name": "evershop-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runs the same store on Cloudflare Workers. Reads a finished EverShop build, changes nothing in it.",
+  "scripts": { "app": "node scripts/get-app.mjs", "build": "node build.mjs", "test": "node --test tests/*.test.mjs", "dev": "wrangler dev", "up:staging": "node deploy.mjs staging", "up:production": "node deploy.mjs production", "check": "wrangler deploy --dry-run",
+    "deploy:first": "node scripts/ready.mjs && node scripts/secrets.mjs && wrangler deploy --env= --secrets-file .secrets.json",
+    "deploy": "node scripts/ready.mjs && wrangler deploy --env=",
+    "staging:first": "node scripts/ready.mjs staging && node scripts/secrets.mjs && wrangler deploy --env staging --secrets-file .secrets.json",
+    "staging": "node scripts/ready.mjs staging && wrangler deploy --env staging" },
+  "devDependencies": { "@cfworker/json-schema": "4.1.9", "croner": "11.2.0", "esbuild": "0.28.2", "pg": "8.23.1", "wrangler": "4.177.0" }
+}

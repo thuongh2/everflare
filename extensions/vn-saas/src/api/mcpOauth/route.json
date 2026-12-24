@@ -1,0 +1,1 @@
+{"methods": ["GET", "POST"], "path": "/mcp-auth/:rest(authorize|token|register|revoke|jwks)", "access": "public"}

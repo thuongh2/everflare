@@ -1,0 +1,82 @@
+# Cửa hàng demo NẾP: chạy riêng, có database riêng, không đụng tới cửa hàng ở docker-compose.yml.
+#   docker compose -f docker-compose.nep.yml up -d --build
+#   Cửa hàng  http://localhost:3001          Quản trị  http://localhost:3001/admin  (demo@nep.example / nepdemo123)
+#   Hộp thư   http://localhost:8025          mọi email cửa hàng gửi ra nằm ở đây, không ra ngoài
+#   Xóa hết để làm lại từ đầu: docker compose -f docker-compose.nep.yml down -v
+# Chỉ mở trên máy này. Có cổng thanh toán giả và mật khẩu ai cũng biết, nên đừng đưa lên mạng.
+name: nep-demo
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/vn-saas/Dockerfile
+      args:
+        THEME: nep
+    image: evershop-nep-demo:local
+    init: true
+    restart: unless-stopped
+    environment:
+      DB_HOST: nep-database
+      DB_PORT: 5432
+      DB_USER: postgres
+      DB_PASSWORD: nep-demo
+      DB_NAME: postgres
+      EVERSHOP_HOME_URL: http://localhost:${NEP_PORT:-3001}
+      ADMIN_EMAIL: demo@nep.example
+      ADMIN_PASSWORD: nepdemo123
+      VN_DEMO: "true"
+      SAMPLE_STORE: nep
+      DEMO_SMTP: mailpit
+      XINVOICE_URL: http://xinvoice-mock:4010
+      XINVOICE_APP_ID: dev
+      XINVOICE_APP_SECRET: dev
+      XINVOICE_SERIES: 1C26TAA
+    depends_on:
+      database:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${NEP_PORT:-3001}:3000"
+    volumes:
+      - app-media:/app/media
+      - app-data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/saas/plans').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 240s
+  database:
+    image: postgres:16
+    restart: unless-stopped
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_PASSWORD: nep-demo
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks:
+      default:
+        aliases: [nep-database]
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${NEP_MAIL_PORT:-8025}:8025"
+  xinvoice-mock:
+    image: evershop-nep-demo:local
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+    command: ["node", "xinvoice-mock.mjs"]
+    environment:
+      HOST: 0.0.0.0
+    depends_on:
+      app:
+        condition: service_started
+volumes:
+  postgres-data:
+  app-media:
+  app-data:

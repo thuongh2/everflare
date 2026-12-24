@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/privacy/requests/mine", "access": "public" }

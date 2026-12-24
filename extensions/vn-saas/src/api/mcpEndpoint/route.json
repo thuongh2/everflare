@@ -1,0 +1,1 @@
+{"methods": ["GET", "POST", "DELETE"], "path": "/mcp", "access": "public"}

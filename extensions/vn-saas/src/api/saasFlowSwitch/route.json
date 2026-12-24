@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/saas/admin/flows/item/:id/switch",
+  "access": "private"
+}

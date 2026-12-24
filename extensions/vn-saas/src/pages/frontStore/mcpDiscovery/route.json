@@ -1,0 +1,1 @@
+{"methods": ["GET"], "path": "/.well-known/:doc(oauth-authorization-server|openid-configuration)", "name": "MCP sign-in server"}

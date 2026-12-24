@@ -1,0 +1,4 @@
+extend type Query {
+  """ Sign-in providers the store has set up: "google", "facebook". """
+  vnSocialLogins: [String!]!
+}

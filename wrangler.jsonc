@@ -1,0 +1,36 @@
+{
+  // Used by the "Deploy to Cloudflare" button. worker/deploy.mjs has a configuration of its own in worker/wrangler.jsonc.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "evershop-store",
+  "main": "worker/dist/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // worker/build.mjs already bundled everything; Wrangler only uploads.
+  "no_bundle": true,
+  "base_dir": "worker/dist",
+  "find_additional_modules": true,
+  "rules": [{ "type": "ESModule", "globs": ["**/*.mjs"] }],
+  "assets": { "directory": "worker/dist/public", "binding": "ASSETS", "run_worker_first": false, "not_found_handling": "none" },
+  // Once the store has its own domain, set this to false.
+  "workers_dev": true,
+  "preview_urls": false,
+  // Values changed on the dashboard stay when a new version is deployed.
+  "keep_vars": true,
+  // "yes" fills a new store with sample products and a home page. It has no effect on a store that exists.
+  "vars": { "SAMPLE_DATA": "yes" },
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "evershop-media" }],
+  "images": { "binding": "IMAGES" },
+  "version_metadata": { "binding": "VERSION" },
+  "durable_objects": { "bindings": [{ "name": "BACKSTAGE", "class_name": "Backstage" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Backstage"] }],
+  "ratelimits": [
+    { "name": "LIMIT_PAGE", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } },
+    { "name": "LIMIT_API", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } },
+    { "name": "LIMIT_IMAGE", "namespace_id": "1003", "simple": { "limit": 300, "period": 60 } }
+  ],
+  "triggers": { "crons": ["0 * * * *"] },
+  "limits": { "cpu_ms": 30000 },
+  "observability": { "enabled": true },
+  // Runs next to the database: each page asks it several times. Neon in Singapore is here; change it for another region.
+  "placement": { "region": "aws:ap-southeast-1" }
+}

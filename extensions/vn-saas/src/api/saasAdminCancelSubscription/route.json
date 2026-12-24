@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/saas/admin/subscriptions/:org/cancel",
+  "access": "private"
+}

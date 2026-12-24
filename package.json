@@ -1,0 +1,23 @@
+{
+  "name": "evershop-vietnam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0",
+  "description": "Cửa hàng EverShop cho Việt Nam, chạy trên Cloudflare Workers.",
+  "scripts": {
+    "build": "node worker/scripts/from-source.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "@cfworker/json-schema": "4.1.9", "croner": "11.2.0", "esbuild": "0.28.2", "pg": "8.23.1", "wrangler": "4.177.0" },
+  "cloudflare": {
+    "bindings": {
+      "DATABASE_URL": { "description": "Địa chỉ kết nối Postgres. Tạo miễn phí tại [neon.com](https://neon.com), chọn vùng **Singapore**, bấm Connect rồi chép dòng `postgresql://...`" },
+      "ADMIN_EMAIL": { "description": "Email để đăng nhập trang quản trị `/admin`" },
+      "ADMIN_PASSWORD": { "description": "Mật khẩu quản trị, ít nhất 12 ký tự" },
+      "SAMPLE_DATA": { "description": "`yes`: cửa hàng mới có sẵn hàng mẫu và trang chủ. `no`: cửa hàng trống" },
+      "MEDIA": { "description": "Kho R2 chứa ảnh sản phẩm" },
+      "BACKSTAGE": { "description": "Chạy việc nền: gửi email, thu tiền định kỳ, workflow" }
+    }
+  }
+}

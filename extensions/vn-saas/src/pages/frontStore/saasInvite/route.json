@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "GET"
+  ],
+  "path": "/organization-invite",
+  "name": "Invitation"
+}

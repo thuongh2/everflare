@@ -1,0 +1,9 @@
+type VnPolicy { slug: String! title: String! body: String version: Int! publishedAt: String! }
+type VnShopOwner { name: String rep: String regNo: String regDate: String regPlace: String tax: String address: String phone: String email: String moitUrl: String }
+extend type Query {
+  vnShopOwner: VnShopOwner!
+  vnPolicies: [VnPolicy!]!
+  vnPolicy(slug: String!): VnPolicy
+  """ The version of the terms a buyer agrees to, or null while none is published. """
+  vnTermsVersion: String
+}

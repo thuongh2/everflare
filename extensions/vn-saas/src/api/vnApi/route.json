@@ -1,0 +1,1 @@
+{ "methods": ["GET", "POST", "PUT", "PATCH", "DELETE"], "path": "/v1/:rest(.*)", "access": "public" }

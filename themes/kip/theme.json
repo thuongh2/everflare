@@ -1,0 +1,148 @@
+{
+ "theme_name": "KÍP – phần mềm xếp ca",
+ "version": "1.0.0",
+ "widgets": [
+  {
+   "uuid": "b615e8e6-b882-415d-a27b-281fc5e5226b",
+   "type": "announcement_bar",
+   "name": "KÍP: thanh thông báo",
+   "settings": {
+    "backgroundColor": "#17153d",
+    "textColor": "#ffffff",
+    "delay": 5,
+    "announcements": [
+     {
+      "id": "a1",
+      "content": "Bản demo, không có tiền thật",
+      "link": null
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "37eafc22-915b-4c99-a0c4-8e2322c10b1a",
+   "type": "basic_menu",
+   "name": "KÍP: menu chính",
+   "settings": {
+    "isMain": true,
+    "className": "",
+    "menus": [
+     {
+      "id": "88d06b7b-4de9-47b9-9185-c227d3f41e4c",
+      "uuid": "88d06b7b-4de9-47b9-9185-c227d3f41e4c",
+      "name": "Một tuần",
+      "url": "/#mot-tuan",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "6455cf50-f847-4c46-9fcf-753bac8ba62d",
+      "uuid": "6455cf50-f847-4c46-9fcf-753bac8ba62d",
+      "name": "Bảng giá",
+      "url": "/pricing",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "42d18754-fb2b-465f-b8dd-5cdfc7268247",
+      "uuid": "42d18754-fb2b-465f-b8dd-5cdfc7268247",
+      "name": "Mở bảng ca",
+      "url": "/kip",
+      "type": "custom",
+      "children": []
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "f0f64159-edb1-4eb2-a8b4-501f17c76f46",
+   "type": "footer_menu",
+   "name": "KÍP: menu cuối trang",
+   "settings": {
+    "columns": [
+     {
+      "id": "c0",
+      "title": "Kíp",
+      "links": [
+       {
+        "id": "l0",
+        "label": "Bảng giá",
+        "url": "/pricing",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l1",
+        "label": "Mở bảng ca",
+        "url": "/kip",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l2",
+        "label": "Gói và thành viên",
+        "url": "/account/organization",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     },
+     {
+      "id": "c1",
+      "title": "Hỗ trợ",
+      "links": [
+       {
+        "id": "l3",
+        "label": "Gửi yêu cầu",
+        "url": "/yeu-cau",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l4",
+        "label": "Quyền riêng tư",
+        "url": "/account/privacy",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "placements": [
+  {
+   "uuid": "f90126a0-66e0-472d-b2db-eb206875096d",
+   "widget_instance_uuid": "b615e8e6-b882-415d-a27b-281fc5e5226b",
+   "route": "all",
+   "area": "headerTop",
+   "sort_order": 1
+  },
+  {
+   "uuid": "25ec5ec5-512c-4f71-84ef-4337ee661a73",
+   "widget_instance_uuid": "37eafc22-915b-4c99-a0c4-8e2322c10b1a",
+   "route": "all",
+   "area": "headerMiddleLeft",
+   "sort_order": 1
+  },
+  {
+   "uuid": "e2ea24cb-b85c-4111-9f70-bccf2e00ac62",
+   "widget_instance_uuid": "f0f64159-edb1-4eb2-a8b4-501f17c76f46",
+   "route": "all",
+   "area": "footerTop",
+   "sort_order": 20
+  }
+ ],
+ "assets": []
+}

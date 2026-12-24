@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/saas/admin/policies", "access": "private" }

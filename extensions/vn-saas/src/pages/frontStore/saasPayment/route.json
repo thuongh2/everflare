@@ -1,0 +1,5 @@
+{
+  "methods": ["GET"],
+  "path": "/payment/:orderId",
+  "name": "Payment"
+}

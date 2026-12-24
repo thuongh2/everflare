@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/saas/organizations/:org/api-keys",
+  "access": "public"
+}

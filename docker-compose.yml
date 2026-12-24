@@ -1,0 +1,100 @@
+# docker compose up -d        starts the store at http://localhost:3000
+# docker compose logs app     shows the first admin password when ADMIN_PASSWORD is not set
+# Settings are optional: copy .env.docker.example to .env and edit it.
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/vn-saas/Dockerfile
+    image: evershop-vn-saas:local
+    init: true
+    restart: unless-stopped
+    environment:
+      DB_HOST: evershop-database
+      DB_PORT: 5432
+      DB_USER: postgres
+      DB_PASSWORD: ${DB_PASSWORD:-postgres}
+      DB_NAME: postgres
+      EVERSHOP_HOME_URL: ${EVERSHOP_HOME_URL:-http://localhost:3000}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.com}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      PAYOS_CLIENT_ID: ${PAYOS_CLIENT_ID:-}
+      PAYOS_API_KEY: ${PAYOS_API_KEY:-}
+      PAYOS_CHECKSUM_KEY: ${PAYOS_CHECKSUM_KEY:-}
+      XINVOICE_URL: ${XINVOICE_URL:-}
+      XINVOICE_APP_ID: ${XINVOICE_APP_ID:-}
+      XINVOICE_APP_SECRET: ${XINVOICE_APP_SECRET:-}
+      XINVOICE_SERIES: ${XINVOICE_SERIES:-}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-}
+      AI_BASE_URL: ${AI_BASE_URL:-}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      ZALO_BOT_TOKEN: ${ZALO_BOT_TOKEN:-}
+      TELEGRAM_API_URL: ${TELEGRAM_API_URL:-}
+      ZALO_API_URL: ${ZALO_API_URL:-}
+    extra_hosts:
+      # Lets the store reach an AI server that runs on this computer.
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      database:
+        condition: service_healthy
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    volumes:
+      - app-media:/app/media
+      - app-data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/saas/plans').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 90s
+    networks:
+      - myevershop
+
+  database:
+    image: postgres:16
+    restart: unless-stopped
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: postgres
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    healthcheck:
+      # -h: during the first start Postgres runs setup on a socket only and is not ready yet.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks:
+      myevershop:
+        # A name no other project uses, so the app can never reach the wrong database.
+        aliases: [evershop-database]
+
+  # Fake Xinvoice for testing. Starts only with COMPOSE_PROFILES=mock (see .env.docker.example).
+  xinvoice-mock:
+    image: evershop-vn-saas:local
+    pull_policy: never
+    profiles: ["mock"]
+    init: true
+    restart: unless-stopped
+    command: ["node", "xinvoice-mock.mjs"]
+    environment:
+      HOST: 0.0.0.0
+    depends_on:
+      app:
+        condition: service_started
+    networks:
+      - myevershop
+
+networks:
+  # No fixed name: Compose gives each project its own network.
+  myevershop:
+
+volumes:
+  postgres-data:
+  app-media:
+  app-data:

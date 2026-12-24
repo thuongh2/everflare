@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/saas/admin/mail/test",
+  "access": "private"
+}

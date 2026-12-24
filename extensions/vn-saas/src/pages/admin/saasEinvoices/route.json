@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "GET"
+  ],
+  "path": "/saas/einvoices",
+  "name": "E-invoices"
+}

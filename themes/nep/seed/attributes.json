@@ -1,0 +1,249 @@
+[
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 1,
+  "is_variant": 1,
+  "groups": [],
+  "attribute_code": "mau_sac",
+  "attribute_name": "Màu",
+  "sort_order": 1,
+  "options": [
+   {
+    "option_text": "Trắng"
+   },
+   {
+    "option_text": "Đen"
+   },
+   {
+    "option_text": "Xanh lá"
+   },
+   {
+    "option_text": "Be"
+   },
+   {
+    "option_text": "Xám"
+   },
+   {
+    "option_text": "Vàng"
+   },
+   {
+    "option_text": "Xanh dương"
+   },
+   {
+    "option_text": "Nâu"
+   },
+   {
+    "option_text": "Xanh rêu"
+   }
+  ]
+ },
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 1,
+  "is_variant": 1,
+  "groups": [],
+  "attribute_code": "co_ao",
+  "attribute_name": "Size",
+  "sort_order": 2,
+  "options": [
+   {
+    "option_text": "S"
+   },
+   {
+    "option_text": "M"
+   },
+   {
+    "option_text": "L"
+   },
+   {
+    "option_text": "XL"
+   },
+   {
+    "option_text": "2XL"
+   },
+   {
+    "option_text": "Một cỡ"
+   }
+  ]
+ },
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 0,
+  "is_variant": 0,
+  "groups": [],
+  "attribute_code": "chat_lieu",
+  "attribute_name": "Chất liệu",
+  "sort_order": 3,
+  "options": [
+   {
+    "option_text": "100% cotton"
+   },
+   {
+    "option_text": "Cotton pha polyester"
+   },
+   {
+    "option_text": "100% polyester"
+   },
+   {
+    "option_text": "95% cotton, 5% spandex"
+   },
+   {
+    "option_text": "80% cotton, 20% polyester"
+   },
+   {
+    "option_text": "Nylon pha spandex"
+   },
+   {
+    "option_text": "97% cotton, 3% spandex"
+   },
+   {
+    "option_text": "95% modal, 5% spandex"
+   },
+   {
+    "option_text": "Cotton chải pha spandex"
+   }
+  ]
+ },
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 0,
+  "is_variant": 0,
+  "groups": [],
+  "attribute_code": "dinh_luong",
+  "attribute_name": "Định lượng vải",
+  "sort_order": 4,
+  "options": [
+   {
+    "option_text": "220 g/m²"
+   },
+   {
+    "option_text": "240 g/m²"
+   },
+   {
+    "option_text": "140 g/m²"
+   },
+   {
+    "option_text": "180 g/m²"
+   },
+   {
+    "option_text": "320 g/m²"
+   },
+   {
+    "option_text": "160 g/m²"
+   },
+   {
+    "option_text": "280 g/m²"
+   },
+   {
+    "option_text": "170 g/m²"
+   },
+   {
+    "option_text": "Dệt trung bình"
+   }
+  ]
+ },
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 0,
+  "is_variant": 0,
+  "groups": [],
+  "attribute_code": "kieu_dang",
+  "attribute_name": "Kiểu dáng",
+  "sort_order": 5,
+  "options": [
+   {
+    "option_text": "Vừa vặn"
+   },
+   {
+    "option_text": "Rộng nhẹ"
+   },
+   {
+    "option_text": "Ôm nhẹ"
+   },
+   {
+    "option_text": "Vừa vặn, dài trên gối"
+   },
+   {
+    "option_text": "Suông thon"
+   },
+   {
+    "option_text": "Ôm"
+   },
+   {
+    "option_text": "Cổ cao vừa"
+   }
+  ]
+ },
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 0,
+  "is_variant": 0,
+  "groups": [],
+  "attribute_code": "co_gian",
+  "attribute_name": "Độ co giãn",
+  "sort_order": 6,
+  "options": [
+   {
+    "option_text": "Ít"
+   },
+   {
+    "option_text": "Vừa"
+   },
+   {
+    "option_text": "Nhiều"
+   }
+  ]
+ },
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 0,
+  "is_variant": 0,
+  "groups": [],
+  "attribute_code": "giat_ui",
+  "attribute_name": "Giặt và ủi",
+  "sort_order": 7,
+  "options": [
+   {
+    "option_text": "Giặt nước lạnh, ủi mặt trái"
+   },
+   {
+    "option_text": "Giặt máy, phơi ngang"
+   },
+   {
+    "option_text": "Giặt nước lạnh, không ủi nóng"
+   },
+   {
+    "option_text": "Giặt máy, không tẩy"
+   },
+   {
+    "option_text": "Lộn trái khi giặt, dùng túi lưới"
+   },
+   {
+    "option_text": "Giặt nước lạnh, không sấy nóng"
+   },
+   {
+    "option_text": "Giặt riêng lần đầu, ủi vừa"
+   },
+   {
+    "option_text": "Giặt nước lạnh, không tẩy"
+   },
+   {
+    "option_text": "Giặt máy, lộn trái"
+   }
+  ]
+ }
+]

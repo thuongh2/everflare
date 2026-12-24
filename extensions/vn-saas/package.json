@@ -1,0 +1,11 @@
+{
+  "name": "evershop-vn-saas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Organizations, subscriptions, usage billing, entitlements, payOS, Xinvoice and Vietnam data-protection tools for EverShop",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test --test-force-exit --test-concurrency=1 tests/billing.test.mjs tests/privacy.test.mjs tests/ai.test.mjs tests/notify.test.mjs tests/social.test.mjs tests/mcp.test.mjs tests/pay.test.mjs tests/flow.test.mjs tests/legal.test.mjs tests/warehouse.test.mjs tests/due.test.mjs tests/asked.test.mjs tests/api.test.mjs"
+  }
+}

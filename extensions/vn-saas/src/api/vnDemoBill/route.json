@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/demo-pay/:ref", "access": "public" }

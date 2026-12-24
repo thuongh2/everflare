@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "DELETE"
+  ],
+  "path": "/saas/organizations/:org/api-keys/:key",
+  "access": "public"
+}

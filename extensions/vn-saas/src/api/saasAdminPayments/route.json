@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "GET"
+  ],
+  "path": "/saas/admin/payments",
+  "access": "private"
+}

@@ -1,0 +1,1 @@
+{"methods": ["GET"], "path": "/.well-known/oauth-protected-resource:rest(/api/mcp)?", "name": "MCP resource"}

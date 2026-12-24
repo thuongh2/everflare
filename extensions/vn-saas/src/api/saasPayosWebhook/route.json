@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/saas/payos/webhook",
+  "access": "public"
+}

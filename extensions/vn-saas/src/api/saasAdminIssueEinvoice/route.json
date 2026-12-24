@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/saas/admin/einvoices/:id/issue",
+  "access": "private"
+}

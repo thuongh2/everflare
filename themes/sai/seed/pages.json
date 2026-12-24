@@ -1,0 +1,291 @@
+[
+ {
+  "status": true,
+  "url_key": "chon-size",
+  "name": "Chọn size",
+  "meta_title": "Cách đo chân và chọn size giày",
+  "meta_description": "Đo chiều dài bàn chân rồi tra bảng size EU.",
+  "content": [
+   {
+    "id": "r__493",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__494",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b495",
+         "type": "paragraph",
+         "data": {
+          "text": "Đo vào buổi tối, khi bàn chân nở nhất. Mang đôi vớ bạn định đi cùng giày."
+         }
+        },
+        {
+         "id": "b496",
+         "type": "header",
+         "data": {
+          "text": "Đo trong ba bước",
+          "level": 2
+         }
+        },
+        {
+         "id": "b497",
+         "type": "list",
+         "data": {
+          "style": "ordered",
+          "items": [
+           "Đặt tờ giấy sát tường, đứng thẳng, gót chạm tường.",
+           "Đánh dấu đầu ngón dài nhất. Đo từ mép giấy sát tường đến vạch đó.",
+           "Đo cả hai chân và lấy số lớn hơn."
+          ]
+         }
+        },
+        {
+         "id": "b498",
+         "type": "header",
+         "data": {
+          "text": "Bảng size",
+          "level": 2
+         }
+        },
+        {
+         "id": "b499",
+         "type": "raw",
+         "data": {
+          "html": "<table class=\"sai-size\"><thead><tr><th>Size EU</th><th>Chiều dài bàn chân (cm)</th></tr></thead><tbody><tr><td>38</td><td>23,8</td></tr><tr><td>39</td><td>24,5</td></tr><tr><td>40</td><td>25,2</td></tr><tr><td>41</td><td>25,8</td></tr><tr><td>42</td><td>26,5</td></tr><tr><td>43</td><td>27,2</td></tr></tbody></table>"
+         }
+        },
+        {
+         "id": "b500",
+         "type": "paragraph",
+         "data": {
+          "text": "Số đo nằm giữa hai size: chọn size lớn hơn. Bảng này là mức chung, mỗi mẫu giày có thể lệch nửa size."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "status": true,
+  "url_key": "doi-tra",
+  "name": "Đổi trả",
+  "meta_title": "Chính sách đổi trả",
+  "meta_description": "Điều kiện và cách đổi size, trả hàng.",
+  "content": [
+   {
+    "id": "r__501",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__502",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b503",
+         "type": "paragraph",
+         "data": {
+          "text": "<b>Nội dung mẫu.</b> Sửa lại theo chính sách thật của cửa hàng trước khi bán."
+         }
+        },
+        {
+         "id": "b504",
+         "type": "header",
+         "data": {
+          "text": "Đổi size",
+          "level": 2
+         }
+        },
+        {
+         "id": "b505",
+         "type": "paragraph",
+         "data": {
+          "text": "[Điền: số ngày được đổi size, và ai trả phí giao hàng lần hai]"
+         }
+        },
+        {
+         "id": "b506",
+         "type": "header",
+         "data": {
+          "text": "Trả hàng",
+          "level": 2
+         }
+        },
+        {
+         "id": "b507",
+         "type": "paragraph",
+         "data": {
+          "text": "[Điền: số ngày được trả, tình trạng giày cần giữ, cách hoàn tiền]"
+         }
+        },
+        {
+         "id": "b508",
+         "type": "header",
+         "data": {
+          "text": "Hàng lỗi",
+          "level": 2
+         }
+        },
+        {
+         "id": "b509",
+         "type": "paragraph",
+         "data": {
+          "text": "[Điền: thời hạn bảo hành và cách gửi ảnh lỗi]"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "status": true,
+  "url_key": "giao-hang",
+  "name": "Giao hàng và thanh toán",
+  "meta_title": "Giao hàng và thanh toán",
+  "meta_description": "Phí giao hàng, thời gian giao và cách thanh toán.",
+  "content": [
+   {
+    "id": "r__510",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__511",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b512",
+         "type": "paragraph",
+         "data": {
+          "text": "<b>Nội dung mẫu.</b> Sửa lại cho khớp với phí giao và cách thanh toán bạn đã cài."
+         }
+        },
+        {
+         "id": "b513",
+         "type": "header",
+         "data": {
+          "text": "Phí giao hàng",
+          "level": 2
+         }
+        },
+        {
+         "id": "b514",
+         "type": "paragraph",
+         "data": {
+          "text": "Phí hiển thị ở bước giao hàng, trước khi bạn đặt đơn."
+         }
+        },
+        {
+         "id": "b515",
+         "type": "header",
+         "data": {
+          "text": "Thời gian giao",
+          "level": 2
+         }
+        },
+        {
+         "id": "b516",
+         "type": "paragraph",
+         "data": {
+          "text": "[Điền: thời gian giao nội thành và liên tỉnh]"
+         }
+        },
+        {
+         "id": "b517",
+         "type": "header",
+         "data": {
+          "text": "Thanh toán",
+          "level": 2
+         }
+        },
+        {
+         "id": "b518",
+         "type": "paragraph",
+         "data": {
+          "text": "Thanh toán khi nhận hàng (COD). [Điền: các cách thanh toán khác]"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "status": true,
+  "url_key": "ve-chung-toi",
+  "name": "Về cửa hàng",
+  "meta_title": "Về cửa hàng",
+  "meta_description": "Thông tin cửa hàng và cách liên hệ.",
+  "content": [
+   {
+    "id": "r__519",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__520",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b521",
+         "type": "paragraph",
+         "data": {
+          "text": "<b>Nội dung mẫu.</b> Viết vài dòng thật về cửa hàng của bạn."
+         }
+        },
+        {
+         "id": "b522",
+         "type": "header",
+         "data": {
+          "text": "Thông tin người bán",
+          "level": 2
+         }
+        },
+        {
+         "id": "b523",
+         "type": "list",
+         "data": {
+          "style": "unordered",
+          "items": [
+           "[Điền: tên doanh nghiệp hoặc hộ kinh doanh]",
+           "[Điền: mã số thuế và nơi đăng ký]",
+           "[Điền: địa chỉ]",
+           "[Điền: số điện thoại và email]"
+          ]
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

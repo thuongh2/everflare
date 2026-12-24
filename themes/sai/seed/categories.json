@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Chạy bộ",
+  "url_key": "chay-bo",
+  "description": [
+   {
+    "id": "r__1",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__2",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b3",
+         "type": "paragraph",
+         "data": {
+          "text": "Giày chạy đường nhựa, từ vài cây số buổi sáng đến bài dài cuối tuần."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Giày chạy bộ",
+  "meta_description": "Giày chạy đường nhựa, từ vài cây số buổi sáng đến bài dài cuối tuần.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 1,
+  "image": "sample/cat-chay-bo.jpg"
+ },
+ {
+  "name": "Đường phố",
+  "url_key": "duong-pho",
+  "description": [
+   {
+    "id": "r__4",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__5",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b6",
+         "type": "paragraph",
+         "data": {
+          "text": "Đi làm, đi chơi, đứng cả ngày. Dễ phối, dễ lau."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Giày đường phố",
+  "meta_description": "Đi làm, đi chơi, đứng cả ngày. Dễ phối, dễ lau.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 2,
+  "image": "sample/cat-duong-pho.jpg"
+ },
+ {
+  "name": "Bóng rổ",
+  "url_key": "bong-ro",
+  "description": [
+   {
+    "id": "r__7",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__8",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b9",
+         "type": "paragraph",
+         "data": {
+          "text": "Cổ cao, đế phẳng, cho sàn gỗ và sân xi măng."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Giày bóng rổ",
+  "meta_description": "Cổ cao, đế phẳng, cho sàn gỗ và sân xi măng.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 3,
+  "image": "sample/cat-bong-ro.jpg"
+ },
+ {
+  "name": "Địa hình",
+  "url_key": "dia-hinh",
+  "description": [
+   {
+    "id": "r__10",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__11",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b12",
+         "type": "paragraph",
+         "data": {
+          "text": "Đế gai cho đường đất, đá và dốc trơn."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "meta_title": "Giày địa hình",
+  "meta_description": "Đế gai cho đường đất, đá và dốc trơn.",
+  "status": 1,
+  "include_in_nav": 1,
+  "show_products": 1,
+  "position": 4,
+  "image": "sample/cat-dia-hinh.jpg"
+ }
+]

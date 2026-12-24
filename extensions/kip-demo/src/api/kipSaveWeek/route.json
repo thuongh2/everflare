@@ -1,0 +1,1 @@
+{ "methods": ["PUT"], "path": "/kip/:org/week", "access": "public" }

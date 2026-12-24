@@ -1,0 +1,1031 @@
+Join an organization,Tham gia tổ chức
+This link is not complete. Open it again from your message.,Đường dẫn này chưa đầy đủ. Hãy mở lại từ tin nhắn bạn nhận được.
+Accept the invitation with the account that has the invited email address.,Nhận lời mời bằng tài khoản có đúng địa chỉ email được mời.
+Accept invitation,Nhận lời mời
+Marketing messages,Tin nhắn quảng cáo
+Offers and news by email or phone.,Ưu đãi và tin tức qua email hoặc điện thoại.
+Usage statistics,Thống kê sử dụng
+Helps us improve the store.,Giúp chúng tôi cải thiện cửa hàng.
+Privacy,Quyền riêng tư
+What you agree to,Những gì bạn đồng ý
+You can change this at any time.,Bạn có thể thay đổi bất cứ lúc nào.
+Agreed on,Đã đồng ý ngày
+Refused on,Đã từ chối ngày
+Not agreed.,Chưa đồng ý.
+Consent withdrawn,Đã rút lại đồng ý
+Withdraw,Rút lại
+Thank you,Cảm ơn bạn
+Agree,Đồng ý
+Your data,Dữ liệu của bạn
+"A file with your account, addresses, orders and choices.","Tệp gồm tài khoản, địa chỉ, đơn hàng và các lựa chọn của bạn."
+Download my data,Tải dữ liệu của tôi
+Delete my account,Xóa tài khoản
+We remove your account and contact details after checking the request. Order records are kept as long as the law requires.,Chúng tôi xóa tài khoản và thông tin liên hệ sau khi kiểm tra yêu cầu. Hồ sơ đơn hàng được giữ trong thời gian pháp luật yêu cầu.
+Ask us to delete your account?,Gửi yêu cầu xóa tài khoản?
+Request received,Đã nhận yêu cầu
+Request deletion,Yêu cầu xóa
+There is no request to withdraw.,Không có yêu cầu nào để rút lại.
+Request withdrawn,Đã rút lại yêu cầu
+Withdraw my request,Rút lại yêu cầu
+We received your request.,Chúng tôi đã nhận yêu cầu của bạn.
+Organization and plan,Tổ chức và gói dịch vụ
+Pricing,Bảng giá
+Unlimited,Không giới hạn
+members,thành viên
+Start with ${name},Bắt đầu với ${name}
+Continue,Tiếp tục
+Organization,Tổ chức
+Create a new organization,Tạo tổ chức mới
+Name of your company or team,Tên công ty hoặc nhóm của bạn
+Back to plans,Quay lại bảng giá
+Choose your plan,Chọn gói dịch vụ
+No plan is available yet.,Chưa có gói nào.
+per year,mỗi năm
+per month,mỗi tháng
+plus ${rate} VAT,chưa gồm VAT ${rate}
+Try free for ${n} days,Dùng thử miễn phí ${n} ngày
+Choose,Chọn
+Members,Thành viên
+Included,Có
+"${n} over the limit, ${price} each, billed after this period","Vượt ${n} so với hạn mức, ${price} mỗi đơn vị, tính tiền sau kỳ này"
+Loading…,Đang tải…
+No active plan,Chưa có gói đang dùng
+See plans,Xem bảng giá
+Pay the first invoice below to start.,Thanh toán hóa đơn đầu tiên bên dưới để bắt đầu.
+Ends on ${date}. It will not renew.,Kết thúc ngày ${date} và không gia hạn.
+An invoice is overdue. Pay it below to keep access.,Có hóa đơn quá hạn. Thanh toán bên dưới để tiếp tục sử dụng.
+Current period ends on ${date}.,Kỳ hiện tại kết thúc ngày ${date}.
+Then the plan changes to ${plan}.,Sau đó chuyển sang gói ${plan}.
+Change plan,Đổi gói
+Choose…,Chọn…
+Plan change saved,Đã lưu thay đổi gói
+The subscription continues,Gói dịch vụ sẽ tiếp tục
+Keep the subscription,Tiếp tục sử dụng gói
+You keep access until ${date}.,Bạn vẫn dùng được đến ngày ${date}.
+Access ends now.,Quyền sử dụng kết thúc ngay.
+Subscription canceled,Đã hủy gói
+Cancel subscription,Hủy gói
+Invoices,Hóa đơn
+"I have paid, check again","Tôi đã thanh toán, kiểm tra lại"
+Write the code under the invoice in the transfer note.,Ghi mã bên dưới hóa đơn vào nội dung chuyển khoản.
+Online payment is not available yet. Contact us to pay.,Chưa thể thanh toán trực tuyến. Vui lòng liên hệ với chúng tôi.
+No invoice yet.,Chưa có hóa đơn.
+For,Nội dung
+Total with VAT,Tổng gồm VAT
+Due,Hạn trả
+Pay with QR,Thanh toán bằng QR
+Role,Vai trò
+Role of ${email},Vai trò của ${email}
+Owner,Chủ sở hữu
+Manager,Quản lý
+Member,Thành viên
+Remove this member?,Xóa thành viên này?
+Member removed,Đã xóa thành viên
+Create invitation,Tạo lời mời
+Invite by email,Mời qua email
+"Send this link to ${email}. It works once, for 7 days.","Gửi đường dẫn này cho ${email}. Dùng được một lần, trong 7 ngày."
+Invitation link,Đường dẫn mời
+Link copied,Đã sao chép đường dẫn
+API keys,Khóa API
+For your own server to check access and report usage. Never put a key in a website or mobile app.,Để máy chủ của bạn kiểm tra quyền và ghi nhận sử dụng. Không đặt khóa trong trang web hoặc ứng dụng di động.
+No key yet.,Chưa có khóa nào.
+Revoked,Đã thu hồi
+Systems using this key stop working.,Hệ thống đang dùng khóa này sẽ ngừng hoạt động.
+Key revoked,Đã thu hồi khóa
+Revoke,Thu hồi
+Create key,Tạo khóa
+Name of the new key,Tên khóa mới
+Copy this key now. It is not shown again.,Sao chép khóa ngay. Khóa sẽ không hiện lại.
+New API key,Khóa API mới
+Key copied,Đã sao chép khóa
+Invoice details,Thông tin xuất hóa đơn
+Used on the e-invoice for this organization.,Dùng cho hóa đơn điện tử của tổ chức này.
+Saved,Đã lưu
+Tax code,Mã số thuế
+Registered company name,Tên công ty đăng ký
+Email for invoices,Email nhận hóa đơn
+You are not in an organization yet,Bạn chưa thuộc tổ chức nào
+Please log in again.,Vui lòng đăng nhập lại.
+Your account may not do this. Ask an owner.,Tài khoản của bạn không được làm việc này. Hãy hỏi chủ sở hữu.
+Your role in this organization may not do this.,Vai trò của bạn trong tổ chức không được làm việc này.
+This plan has no free seat. Upgrade the plan or remove a member.,Gói này đã hết chỗ. Hãy nâng cấp gói hoặc xóa bớt thành viên.
+There must be at least one owner.,Phải có ít nhất một chủ sở hữu.
+Pay the open invoice before changing plan.,Thanh toán hóa đơn trước khi đổi gói.
+The next period is already paid. Contact us to change this.,Kỳ sau đã được thanh toán. Liên hệ với chúng tôi để thay đổi.
+Resume the subscription first.,Hãy tiếp tục gói dịch vụ trước.
+This organization already has a subscription.,Tổ chức này đã có gói dịch vụ.
+Pay the open invoice first.,Vui lòng thanh toán hóa đơn trước.
+This invitation has expired or was already used.,Lời mời đã hết hạn hoặc đã được dùng.
+This invitation is for another email address. Log in with that address.,Lời mời này dành cho địa chỉ email khác. Hãy đăng nhập bằng địa chỉ đó.
+You already asked for deletion.,Bạn đã yêu cầu xóa rồi.
+payOS is not set up yet.,payOS chưa được cài đặt.
+payOS did not answer. Try again in a moment.,payOS không phản hồi. Vui lòng thử lại sau ít phút.
+Could not reach the store. Check your connection.,Không kết nối được với cửa hàng. Kiểm tra mạng của bạn.
+Keep,Giữ lại
+Trial,Dùng thử
+Overdue,Quá hạn
+Waiting for first payment,Chờ thanh toán lần đầu
+Ended,Đã kết thúc
+Unpaid,Chưa thanh toán
+Paid,Đã thanh toán
+Void,Đã hủy
+Waiting,Đang chờ
+Issuing,Đang phát hành
+At the tax authority,Đang ở cơ quan thuế
+Accepted,Đã chấp nhận
+Rejected,Bị từ chối
+Needs correction,Cần sửa
+Check on Xinvoice,Kiểm tra trên Xinvoice
+Withdrawn,Đã rút lại
+Orders kept until retention ends,Giữ đơn hàng đến hết thời hạn lưu
+Invitation,Lời mời
+payOS (VietQR),payOS (VietQR)
+Save payOS,Lưu payOS
+Save bank transfer,Lưu chuyển khoản
+Customers pay subscription invoices by scanning a VietQR code. Not used for product orders yet. Find the three keys in your payment channel on my.payos.vn.,Khách quét mã VietQR để trả hóa đơn gói thuê bao. Chưa dùng cho đơn mua sản phẩm. Lấy ba khóa trong kênh thanh toán của bạn trên my.payos.vn.
+payOS will now report payments to this store,payOS sẽ báo các khoản thanh toán về cửa hàng này
+Connect the payOS webhook,Kết nối webhook payOS
+Do this once after saving the keys. The store address must be public and start with https://.,Làm một lần sau khi lưu khóa. Địa chỉ cửa hàng phải truy cập được từ Internet và bắt đầu bằng https://.
+Bank transfer,Chuyển khoản ngân hàng
+Shown to customers next to an unpaid subscription invoice while payOS is not set up. You then record the payment yourself.,Khách thấy nội dung này cạnh hóa đơn thuê bao chưa trả khi payOS chưa được cài đặt. Bạn tự ghi nhận khoản tiền sau đó.
+Instructions,Hướng dẫn
+"Bank, account number, account name","Ngân hàng, số tài khoản, tên tài khoản"
+Now read from the .env file. Saving here replaces it.,Đang lấy từ file .env. Lưu ở đây sẽ thay thế giá trị đó.
+Saved here.,Đã lưu tại đây.
+Settings saved,Đã lưu cài đặt
+Remove these keys from the admin?,Xóa các khóa này khỏi trang quản trị?
+Keys removed,Đã xóa khóa
+Remove saved keys,Xóa khóa đã lưu
+Payments,Thanh toán
+payOS and bank transfer are set up with the other payment methods.,payOS và chuyển khoản được cài đặt cùng các phương thức thanh toán khác.
+Open payment settings,Mở cài đặt thanh toán
+E-invoices,Hóa đơn điện tử
+Invoice,Hóa đơn
+"A draft appears here as soon as an order or a subscription is paid. Check it, then issue it.",Bản nháp hiện ở đây ngay khi đơn hàng hoặc gói thuê bao được thanh toán. Kiểm tra rồi bấm xuất.
+Refresh,Tải lại
+To review,Chờ duyệt
+Issued,Đã xuất
+Nothing waiting for review.,Không có hóa đơn nào chờ duyệt.
+No invoices yet.,Chưa có hóa đơn nào.
+Source,Nguồn
+Subscription,Gói thuê bao
+Subscription invoice,Hóa đơn gói thuê bao
+Buyer,Người mua
+Invoice number,Số hóa đơn
+Tax authority code,Mã cơ quan thuế
+Review,Xem và xuất
+View,Xem
+Buyer name,Tên người mua
+Email that receives the invoice,Email nhận hóa đơn
+Company name,Tên công ty
+Only when the customer asks for a company invoice,Chỉ điền khi khách cần hóa đơn công ty
+Product or service,"Hàng hóa, dịch vụ"
+Unit,Đơn vị
+Before VAT,Trước VAT
+VAT rate,Thuế suất
+VAT,VAT
+Customer paid,Khách đã trả
+Save draft,Lưu nháp
+Draft saved,Đã lưu nháp
+Save the draft to recalculate the amounts.,Lưu nháp để tính lại số tiền.
+The invoice differs from the payment by,Hóa đơn lệch với số tiền đã trả
+"This order was refunded or canceled, so it cannot be issued here.","Đơn này đã hoàn tiền hoặc bị hủy, nên không xuất được ở đây."
+Issuing sends the invoice to the tax authority under your company name. It cannot be undone here; mistakes need a replacement or adjustment invoice on Xinvoice.,"Khi bấm xuất, hóa đơn được gửi đến cơ quan thuế dưới tên doanh nghiệp của bạn. Không thể thu hồi tại đây; nếu sai, bạn phải lập hóa đơn thay thế hoặc điều chỉnh trên Xinvoice."
+Choose a VAT rate for every line first.,Hãy chọn thuế suất cho mọi dòng trước.
+I looked on Xinvoice and this invoice does not exist there.,Tôi đã kiểm tra trên Xinvoice và chưa có hóa đơn này.
+Issue this invoice for,Xuất hóa đơn này với số tiền
+Issue invoice,Xuất hóa đơn
+Do not issue,Không xuất
+No invoice will be issued for this payment.,Khoản thanh toán này sẽ không có hóa đơn.
+Not subject to VAT,Không chịu thuế
+Not declared,Không kê khai thuế
+Order not in the list?,Không thấy đơn hàng?
+Orders paid before this feature was installed have no draft. Create one with the order number.,Đơn thanh toán trước khi cài tính năng này chưa có nháp. Nhập số đơn để tạo.
+Create draft,Tạo nháp
+Draft created,Đã tạo nháp
+Not issued,Không xuất
+A tax code needs a company name.,Có mã số thuế thì phải có tên công ty.
+Enter a buyer or company name.,Nhập tên người mua hoặc tên công ty.
+"The tax code must have 10, 12 or 13 digits.","Mã số thuế phải có 10, 12 hoặc 13 chữ số."
+This invoice was already sent or changed. Refresh the page.,Hóa đơn này đã được gửi hoặc thay đổi. Hãy tải lại trang.
+This order already has an invoice in the list.,Đơn này đã có hóa đơn trong danh sách.
+No order has this number.,Không có đơn hàng nào mang số này.
+"This order is not paid, or was refunded.",Đơn này chưa thanh toán hoặc đã hoàn tiền.
+Only orders in VND can be invoiced.,Chỉ xuất được hóa đơn cho đơn bằng VND.
+"Set up Xinvoice first, in SaaS settings.","Hãy cài đặt Xinvoice trước, trong Cài đặt SaaS."
+SaaS settings,Cài đặt SaaS
+Xinvoice (e-invoices),Xinvoice (hóa đơn điện tử)
+Creates an e-invoice draft after each paid order and subscription.,Tạo nháp hóa đơn sau mỗi đơn hàng và gói thuê bao đã thanh toán.
+Xinvoice accepted the keys,Xinvoice đã chấp nhận khóa
+Test the connection,Thử kết nối
+Invoice series,Ký hiệu hóa đơn
+For example 1C26TAA,Ví dụ 1C26TAA
+Server address,Địa chỉ máy chủ
+Empty = the real Xinvoice. For the test server: http://xinvoice-mock:4010,Để trống = Xinvoice thật. Máy chủ thử: http://xinvoice-mock:4010
+After payment,Sau khi thanh toán
+Create a draft for me to review,Tạo nháp để tôi duyệt
+"Issue at once, without review","Xuất ngay, không cần duyệt"
+Issued invoices are legal documents and go to the tax authority. Use this only after your accountant has checked the drafts.,Hóa đơn đã xuất có giá trị pháp lý và được gửi đến cơ quan thuế. Chỉ dùng khi kế toán đã kiểm tra các bản nháp.
+VAT rate for products without a tax class,Thuế suất cho sản phẩm chưa có nhóm thuế
+Prices are taken as already including VAT. You can change it on each draft.,Giá bán được coi là đã gồm VAT. Bạn vẫn đổi được trên từng bản nháp.
+Ask me on each draft,Để tôi chọn trên từng nháp
+Access continues this long after an invoice is due.,Khách vẫn dùng được thêm chừng này ngày sau khi hóa đơn đến hạn.
+Personal data,Dữ liệu cá nhân
+Keep names on orders (years),Giữ tên khách trên đơn hàng (năm)
+Grace period (days),Thời gian ân hạn (ngày)
+After a customer asks for deletion. Ask your accountant how long you must keep them.,Tính từ khi khách yêu cầu xóa dữ liệu. Hãy hỏi kế toán phải giữ bao lâu.
+Members allowed without a plan,Số thành viên khi chưa có gói
+Time to pay for extra usage (days),Hạn trả phí dùng vượt mức (ngày)
+Billing rules,Quy tắc tính tiền
+Create the renewal invoice (days before),Tạo hóa đơn gia hạn trước (ngày)
+Time to make the first payment (days),Hạn thanh toán lần đầu (ngày)
+Ordered today,Đặt hôm nay
+compared with yesterday,so với hôm qua
+No orders yesterday,Hôm qua chưa có đơn
+Orders today,Số đơn hôm nay
+This month,Tháng này
+To do,Việc cần làm
+orders to ship,đơn chờ giao
+delivered COD orders not yet marked as paid,đơn COD đã giao nhưng chưa ghi nhận tiền
+e-invoices to review and issue,hóa đơn điện tử chờ duyệt và xuất
+bank payments that match no invoice,khoản chuyển khoản chưa khớp hóa đơn
+unread customer messages,tin nhắn của khách chưa đọc
+Nothing is waiting. New orders and invoices will appear here.,Không có việc nào đang chờ. Đơn hàng và hóa đơn mới sẽ hiện ở đây.
+Sales,Doanh số
+Month,Tháng
+Period,Khoảng thời gian
+7 days,7 ngày
+30 days,30 ngày
+12 months,12 tháng
+orders,đơn
+Canceled orders are not counted.,Không tính đơn đã hủy.
+Almost sold out,Sắp hết hàng
+Every tracked product has more than 2 left.,Mọi sản phẩm có theo dõi tồn kho đều còn trên 2 đôi.
+SaaS,Gói thuê bao
+Plans,Các gói
+Plan,Gói
+Subscriptions,Thuê bao
+Subscribers,Khách thuê bao
+Compliance,Tuân thủ
+Every year,Hằng năm
+Every month,Hằng tháng
+year,năm
+month,tháng
+unlimited,không giới hạn
+No organization yet. Customers create one when they choose a plan.,Chưa có tổ chức nào. Khách tạo tổ chức khi chọn gói.
+No request.,Chưa có yêu cầu nào.
+"Use this only for money that did not come through payOS. The amount must match the invoice exactly, or it goes to ""Payments to check"".","Chỉ dùng cho khoản tiền không đi qua payOS. Số tiền phải khớp đúng hóa đơn, nếu không sẽ vào mục ""Khoản tiền cần kiểm tra""."
+KCT (not taxable),KCT (không chịu thuế)
+KKKNT (not declared),"KKKNT (không kê khai, nộp thuế)"
+Result,Kết quả
+Ask your accountant which rate applies.,Hãy hỏi kế toán mức thuế phù hợp.
+Record payment,Ghi nhận thanh toán
+Counted usage,Tính theo lượng dùng
+On / off,Bật / tắt
+This reference was already recorded.,Mã giao dịch này đã được ghi nhận.
+Subscriptions and invoices,Thuê bao và hóa đơn
+Price per extra unit (₫),Giá mỗi đơn vị vượt mức (₫)
+No plan yet. Create the first one to open the pricing page.,Chưa có gói nào. Tạo gói đầu tiên để mở trang bảng giá.
+This cannot be undone. Delete this customer?,Không thể hoàn tác. Xóa khách hàng này?
+Delete customer,Xóa khách hàng
+Received,Đã nhận
+Bank reference,Mã giao dịch ngân hàng
+Amount received (₫),Số tiền nhận được (₫)
+Amount,Số tiền
+Period ends,Hết kỳ
+Audit log,Nhật ký thao tác
+Includes,Bao gồm
+Subscription ended,Đã kết thúc thuê bao
+Payments to check,Khoản tiền cần kiểm tra
+${n} trial days,Dùng thử ${n} ngày
+"Find a name, email or tax code","Tìm tên, email hoặc mã số thuế"
+Find a customer,Tìm khách hàng
+No customer matches.,Không tìm thấy khách hàng.
+Customers see active plans at /pricing.,Khách thấy các gói đang bán ở trang /pricing.
+Plan saved,Đã lưu gói
+Plan hidden,Đã ẩn gói
+Plan active,Đã bật bán gói
+Save plan,Lưu gói
+New plan,Thêm gói
+All plans,Tất cả gói
+Hide,Ẩn
+Activate,Bật bán
+Owner: everything,Chủ cửa hàng: toàn quyền
+"Accountant: payments, refunds, e-invoices","Kế toán: thanh toán, hoàn tiền, hóa đơn điện tử"
+"Support: shipments, deletion list","Hỗ trợ: giao hàng, danh sách xóa dữ liệu"
+Viewer: read only,Chỉ xem
+Admin,Quản trị viên
+Admin roles,Vai trò quản trị
+Role changed,Đã đổi vai trò
+A role limits what an admin can change. Every admin can still open the admin pages and read them.,Vai trò giới hạn những gì quản trị viên được thay đổi. Mọi quản trị viên vẫn mở và xem được các trang quản trị.
+Refused,Bị từ chối
+Empty = unlimited,Để trống = không giới hạn
+Empty = stop at the limit,Để trống = dừng khi hết mức
+"a-z, 0-9 and -. Cannot be changed later.","Dùng a-z, 0-9 và dấu -. Không đổi được về sau."
+Free trial (days),Dùng thử miễn phí (ngày)
+Nothing recorded yet.,Chưa có gì được ghi lại.
+Invoice paid,Đã ghi nhận hóa đơn
+"Every change an admin made or tried to make, newest first. It cannot be edited.","Mọi thay đổi quản trị viên đã làm hoặc thử làm, mới nhất ở trên. Không thể sửa nhật ký này."
+Show on the pricing page and accept new subscribers,Hiện ở trang bảng giá và nhận khách mới
+Add a feature,Thêm tính năng
+Access ends now. Continue?,Khách mất quyền dùng ngay bây giờ. Tiếp tục?
+End now,Kết thúc ngay
+Will not renew,Sẽ không gia hạn
+"Saved under ""Payments to check"". The invoice is still unpaid.","Đã lưu vào ""Khoản tiền cần kiểm tra"". Hóa đơn vẫn chưa được thanh toán."
+"Deleting removes the account now. Orders keep the name and address until the retention period in Settings ends, then they are cleaned automatically.","Tài khoản bị xóa ngay. Đơn hàng vẫn giữ tên và địa chỉ đến hết thời hạn lưu trong Cài đặt, sau đó tự động được làm sạch."
+Record a bank transfer from ${name},Ghi nhận chuyển khoản của ${name}
+Billing,Chu kỳ thu tiền
+"Money arrived but did not match an unpaid invoice. Refund it or settle it with the customer, then write what you did.","Tiền đã về nhưng không khớp hóa đơn nào chưa trả. Hãy hoàn tiền hoặc thỏa thuận với khách, rồi ghi lại bạn đã làm gì."
+What you did,Bạn đã làm gì
+For example: refunded on 5 May,Ví dụ: đã hoàn tiền ngày 5/5
+Marked as done,Đã đánh dấu xong
+Requests to delete personal data,Yêu cầu xóa dữ liệu cá nhân
+Requested,Ngày yêu cầu
+Processed,Đã xử lý
+(deleted),(đã xóa)
+What the plan includes,Gói bao gồm những gì
+"The key is the name your app uses, for example api_calls. The key ""seats"" limits members automatically.","Mã là tên mà ứng dụng của bạn dùng, ví dụ api_calls. Mã ""seats"" tự giới hạn số thành viên."
+Unpaid first.,Hóa đơn chưa trả hiện trước.
+Price before VAT (₫),Giá trước VAT (₫)
+A new price applies to new subscribers only. Changes to what the plan includes apply to everyone at once.,Giá mới chỉ áp dụng cho khách đăng ký mới. Thay đổi về nội dung gói áp dụng ngay cho mọi khách.
+Close details,Đóng chi tiết
+File name starts with…,Tên tệp bắt đầu bằng…
+Media library,Thư viện ảnh
+"Upload a file, or paste an image copied from anywhere.",Tải tệp lên hoặc dán ảnh đã sao chép từ bất kỳ đâu.
+"Upload a file, or paste an image from the clipboard",Tải tệp lên hoặc dán ảnh từ bộ nhớ tạm
+Copy URL,Sao chép đường dẫn
+URL copied,Đã sao chép đường dẫn
+Copy URL for ${name},Sao chép đường dẫn của ${name}
+Copied,Đã sao chép
+Cancel renaming,Hủy đổi tên
+Save the new name,Lưu tên mới
+"New file name, without the extension","Tên tệp mới, không gồm phần mở rộng"
+Just uploaded,Vừa tải lên
+Dismiss just-uploaded files,Ẩn các tệp vừa tải lên
+Dismiss,Bỏ qua
+Use ${name},Dùng ${name}
+${name} — click to rename,${name} (bấm để đổi tên)
+Delete ${name},Xóa ${name}
+${name} deleted,Đã xóa ${name}
+${name} cannot be used here,Không dùng được ${name} ở đây
+${name} cannot be used here. Allowed types: ${types},Không dùng được ${name} ở đây. Loại tệp cho phép: ${types}
+Cannot upload ${files}: allowed types are ${types},Không tải lên được ${files}: chỉ nhận ${types}
+Load more,Xem thêm
+File details,Chi tiết tệp
+Show details for ${name},Xem chi tiết ${name}
+Dimensions,Kích thước
+The assistant is not set up yet.,Trợ lý chưa được cài đặt.
+The assistant is switched off.,Trợ lý đang tắt.
+The assistant is still answering. Wait a moment.,Trợ lý đang trả lời. Đợi một chút nhé.
+Too many messages. Try again in a few minutes.,Bạn gửi hơi nhiều tin. Thử lại sau vài phút.
+The assistant has reached its limit for today.,Hôm nay trợ lý đã hết lượt trả lời.
+This was already answered.,Việc này đã được trả lời rồi.
+The AI model did not answer. Try again.,Mô hình AI không trả lời. Hãy thử lại.
+Reload the page and try again.,Tải lại trang rồi thử lại.
+"Stopped after many steps. Write ""continue"" to go on.","Đã dừng sau nhiều bước. Viết ""tiếp tục"" để làm tiếp."
+Stopped. Finished steps stay done.,Đã dừng. Những bước đã xong vẫn giữ nguyên.
+Working,Đang làm
+Not done,Không làm
+Needs your approval,Cần bạn đồng ý
+Stop,Dừng
+Send,Gửi
+AI assistant,Trợ lý AI
+AI shopping assistant,Trợ lý mua sắm AI
+No conversations yet.,Chưa có cuộc trò chuyện nào.
+Earlier conversations,Các cuộc trò chuyện trước
+New conversation,Cuộc trò chuyện mới
+Choose an AI model first.,Hãy chọn mô hình AI trước.
+Open AI settings,Mở cài đặt AI
+"Say what you need done. I look things up and do the work; for money, cancellations, refunds and e-invoices I ask you first.","Hãy nói việc bạn cần làm. Tôi tự tra cứu và làm giúp; riêng thu tiền, hủy đơn, hoàn tiền và xuất hóa đơn thì tôi hỏi bạn trước."
+What needs doing today?,Hôm nay có việc gì cần làm?
+Which sizes are almost sold out?,Size nào sắp hết hàng?
+Best sellers in the last 30 days,Hàng bán chạy trong 30 ngày qua
+"Create code TET10: 10% off orders from 1,000,000 ₫, until the end of next month","Tạo mã TET10 giảm 10% cho đơn từ 1.000.000 ₫, đến hết tháng sau"
+Do not do it,Không làm
+Thinking…,Đang nghĩ…
+The page behind may show old data.,Trang phía sau có thể còn số liệu cũ.
+Reload it,Tải lại
+Give the assistant a task,Giao việc cho trợ lý
+AI can be wrong. Check important figures.,AI có thể sai. Hãy kiểm tra các số liệu quan trọng.
+"Hello! I can find shoes, help with sizes and put a pair in your cart.","Chào bạn! Tôi giúp bạn tìm giày, chọn size và thêm vào giỏ."
+"Running shoes under 1,300,000 ₫",Giày chạy dưới 1.300.000 ₫
+My foot is 25.5 cm long. Which size?,"Chân tôi dài 25,5 cm, đi size nào?"
+How do returns work?,Đổi trả thế nào?
+Ask about shoes,Hỏi về giày
+"You are talking to an AI, which can be wrong. Do not send card numbers or passwords.","Bạn đang trò chuyện với AI, có thể trả lời sai. Đừng gửi số thẻ hay mật khẩu."
+Ask AI,Hỏi AI
+AI model,Mô hình AI
+The model must support tool calling. Questions and the store data needed to answer them are sent to this provider.,Mô hình phải hỗ trợ gọi công cụ. Câu hỏi và dữ liệu cửa hàng cần để trả lời sẽ được gửi đến nhà cung cấp này.
+The model answers and can use tools,Mô hình trả lời được và biết dùng công cụ
+Test the model,Thử mô hình
+Own server (OpenAI compatible),Máy chủ riêng (chuẩn OpenAI)
+Model,Mô hình
+For example a model name from openrouter.ai/models,Ví dụ một tên mô hình lấy ở openrouter.ai/models
+Ends with /v1. A server on this computer: http://host.docker.internal:11434/v1,Kết thúc bằng /v1. Máy chủ chạy trên chính máy này: http://host.docker.internal:11434/v1
+Who can use it,Ai được dùng
+"Staff, in the admin","Nhân viên, trong trang quản trị"
+It can do only what the role of the staff member allows.,Trợ lý chỉ làm được những gì vai trò của nhân viên đó cho phép.
+"Shoppers, in the shop","Khách mua, ngoài cửa hàng"
+"It finds shoes, helps with sizes and fills the cart. It cannot change the store.","Tìm giày, tư vấn size và thêm vào giỏ. Không thay đổi được gì trong cửa hàng."
+Shopper messages per day,Số tin nhắn của khách mỗi ngày
+"Stops the chat for the rest of the day, so a flood of messages cannot run up your bill.","Hết số này thì chat nghỉ đến hôm sau, để không ai nhắn liên tục làm tăng hóa đơn AI của bạn."
+What shoppers should be told,Thông tin trợ lý được nói với khách
+"Facts the assistant may use, for example opening hours or your phone number.","Những điều trợ lý được dùng, ví dụ giờ mở cửa hoặc số điện thoại."
+Use in the last 30 days,Đã dùng trong 30 ngày qua
+Who,Ai dùng
+Staff,Nhân viên
+Shoppers,Khách mua
+Messages,Tin nhắn
+Cost (USD),Chi phí (USD)
+"Yes, do it",Đồng ý
+just now,vừa xong
+${n} minutes ago,${n} phút trước
+${n} hours ago,${n} giờ trước
+New order ${number}: ${total},Đơn mới ${number}: ${total}
+Open,Mở
+"Notifications, ${n} new orders","Thông báo, ${n} đơn mới"
+Notifications,Thông báo
+Nothing is waiting.,Không có việc nào đang chờ.
+Latest orders,Đơn mới nhất
+New,Mới
+No orders yet.,Chưa có đơn hàng nào.
+See all orders,Xem tất cả đơn hàng
+Who receives the messages,Người nhận
+"Nobody yet, so nothing is sent.","Chưa có ai, nên chưa gửi tin nào."
+Each person first sends any message to the bot. Then:,"Mỗi người nhận nhắn cho bot một tin bất kỳ trước, sau đó bấm:"
+Find people,Tìm người nhận
+Bot: ${name},Bot: ${name}
+Nobody has written to the bot lately. Send it a message and press the button again.,Chưa thấy ai nhắn cho bot gần đây. Hãy nhắn cho bot rồi bấm lại nút này.
+${name} added,Đã thêm ${name}
+Add ${name},Thêm ${name}
+Add by chat id,Thêm bằng chat ID
+Test message sent,Đã gửi tin thử
+Send a test message,Gửi tin thử
+Bot token,Token của bot
+Messages allowed per month,Hạn mức tin mỗi tháng
+"For the statistics only. 3,000 on the free Zalo plan. 0 = do not show.",Chỉ dùng cho thống kê. Gói Zalo miễn phí là 3.000 tin. Điền 0 để ẩn.
+"Save the token first, then choose who receives the messages.","Lưu token trước, rồi chọn người nhận."
+What to notify,Báo những việc gì
+Choose where each kind of news goes.,Chọn kênh nhận cho từng loại thông báo.
+Kind of news,Loại thông báo
+Messages sent,Tin đã gửi
+90 days,90 ngày
+${n} days,${n} ngày
+Telegram this month,Telegram tháng này
+Zalo this month,Zalo tháng này
+"Zalo is close to its monthly limit. Turn off some kinds of news for Zalo, or raise your Zalo plan.",Zalo sắp hết hạn mức tháng. Hãy tắt bớt loại thông báo cho Zalo hoặc nâng gói Zalo.
+No message yet.,Chưa có tin nào.
+"In Telegram, open @BotFather, send /newbot and copy the token. For a group, add the bot to it and send /start there.","Trong Telegram, mở @BotFather, gửi /newbot rồi chép token. Muốn báo vào nhóm thì thêm bot vào nhóm và gửi /start trong đó."
+"In Zalo, find ""Zalo Bot Manager"", create a bot and copy the token it sends you.","Trong Zalo, tìm ""Zalo Bot Manager"", tạo bot rồi chép token được gửi lại."
+Latest messages,Tin gần đây
+Message texts are deleted after 30 days. The counts stay.,Nội dung tin được xóa sau 30 ngày. Số đếm vẫn giữ lại.
+To,Gửi đến
+It will be sent again in a moment,Tin sẽ được gửi lại ngay
+Send again,Gửi lại
+Sent,Đã gửi
+Enter the bot token and save it first.,Nhập token của bot và lưu trước.
+Choose who receives the messages first.,Hãy chọn người nhận trước.
+This chat id is not valid.,Chat ID này không đúng.
+This message was already sent again. Refresh the list.,Tin này đã được gửi lại rồi. Hãy làm mới danh sách.
+Send news to Telegram or Zalo,Gửi thông báo qua Telegram hoặc Zalo
+Orders and other news can go to Telegram and Zalo.,Đơn hàng và các việc khác có thể báo qua Telegram và Zalo.
+Open notification settings,Mở cài đặt thông báo
+Subscriptions and data,Thuê bao và dữ liệu
+"Xinvoice keys, invoice series and VAT","Khóa Xinvoice, ký hiệu hóa đơn và VAT"
+"Telegram, Zalo and message statistics","Telegram, Zalo và thống kê tin nhắn"
+"Model, key, who can use it and cost","Mô hình, khóa, ai được dùng và chi phí"
+Billing rules and how long data is kept,Quy tắc thu tiền và thời hạn lưu dữ liệu
+What each admin may change,Mỗi người quản trị được sửa những gì
+"Set up Xinvoice first, in Settings, E-invoices.","Hãy cài đặt Xinvoice trước, trong Cài đặt, mục Hóa đơn điện tử."
+"This email already has an account. Sign in once the way you usually do, and the two will be linked. Forgot the password? Reset it below.","Email này đã có tài khoản. Hãy đăng nhập một lần theo cách bạn vẫn dùng, hai tài khoản sẽ được nối với nhau. Quên mật khẩu thì đặt lại ở bên dưới."
+"Facebook did not share an email address, and an account needs one. Allow the email, or register with an email and password.","Facebook chưa cho biết email của bạn, mà tài khoản cần có email. Hãy cho phép chia sẻ email, hoặc đăng ký bằng email và mật khẩu."
+"You did not finish signing in. Try again, or use your email.",Bạn chưa đăng nhập xong. Hãy thử lại hoặc dùng email.
+That took too long. Please try again.,Quá thời gian chờ. Hãy thử lại.
+This account is locked. Contact the store.,Tài khoản này đang bị khóa. Hãy liên hệ cửa hàng.
+"Signing in did not work. Try again, or use your email.",Đăng nhập không thành công. Hãy thử lại hoặc dùng email.
+or,hoặc
+Continue with ${name},Tiếp tục với ${name}
+Google and Facebook login,Đăng nhập Google và Facebook
+Let customers sign in without a password,Khách đăng nhập không cần mật khẩu
+On. Customers see this button on the sign-in and sign-up pages.,Đang bật. Khách thấy nút này ở trang đăng nhập và đăng ký.
+Off. It turns on when both boxes are filled in.,Đang tắt. Tự bật khi điền đủ hai ô.
+"Return address, to paste there","Địa chỉ trả về, dùng để dán vào đó"
+The store address is ${url}. For real customers it must start with https://. Set EVERSHOP_HOME_URL in the .env file.,"Địa chỉ cửa hàng đang là ${url}. Để khách thật dùng được, địa chỉ phải bắt đầu bằng https://. Đặt EVERSHOP_HOME_URL trong file .env."
+"Open console.cloud.google.com, Google Auth Platform, and create a client of type ""Web application"".","Mở console.cloud.google.com, vào Google Auth Platform, tạo client loại ""Web application""."
+"Paste the return address below into ""Authorized redirect URIs"".","Dán địa chỉ trả về bên dưới vào ""Authorized redirect URIs""."
+Copy the client ID and secret here. Publish the app so that everyone can use it.,Chép client ID và secret vào đây. Bấm Publish app để ai cũng dùng được.
+"Open developers.facebook.com, create an app and add Facebook Login.","Mở developers.facebook.com, tạo app và thêm Facebook Login."
+"Paste the return address below into ""Valid OAuth Redirect URIs"".","Dán địa chỉ trả về bên dưới vào ""Valid OAuth Redirect URIs""."
+"Allow the email permission, copy the app ID and secret here, then switch the app to Live.","Bật quyền email, chép App ID và secret vào đây, rồi chuyển app sang Live."
+Copy address,Chép địa chỉ
+Works for,Có hạn trong
+"It acts as ${email}. Taking money, canceling, refunding, e-invoices and very large changes still wait for a click in the admin. Order data it reads goes to the provider of that AI.","AI làm việc với tư cách ${email}. Ghi nhận tiền, hủy đơn, hoàn tiền, hóa đơn điện tử và các thay đổi rất lớn vẫn phải chờ người bấm duyệt trong trang quản trị. Dữ liệu đơn hàng mà AI đọc sẽ được gửi tới nhà cung cấp AI đó."
+"View, and ask to record payments, refund and issue e-invoices.","Xem, và xin duyệt để ghi nhận tiền, hoàn tiền, xuất hóa đơn điện tử."
+Accountant,Kế toán
+Access goes to ${place}. Agree only if you just started this yourself and know that place.,Quyền truy cập sẽ được trao cho ${place}. Chỉ đồng ý khi chính bạn vừa bấm kết nối và biết địa chỉ này.
+Disconnect,Ngắt kết nối
+Latest work by AI,Việc AI vừa làm
+1 year,1 năm
+Connections,Các kết nối
+Connection,Kết nối
+Customer support,Chăm sóc khách hàng
+"Also change prices, stock and discount codes, and ask to cancel orders.","Thêm quyền đổi giá, tồn kho, mã giảm giá, và xin duyệt để hủy đơn."
+Let it in,Cho phép
+Sign-in,Đăng nhập
+Do not allow,Không cho phép
+Off,Đang tắt
+AI connections,Kết nối AI
+What the AI may do,AI được làm gì
+Ask an owner to switch this on.,Hãy nhờ chủ cửa hàng bật mục này.
+"Claude, Codex and other apps that speak MCP can look things up and do work here, within the role you give them.","Claude, Codex và các ứng dụng có hỗ trợ MCP có thể tra cứu và làm việc ở đây, trong phạm vi vai trò bạn trao."
+"View, and hand orders to the carrier.","Xem, và giao đơn cho hãng vận chuyển."
+Waiting for your approval,Đang chờ bạn duyệt
+"Let Claude, Codex and other AI apps work with the store","Cho Claude, Codex và ứng dụng AI khác làm việc với cửa hàng"
+I have copied it,Tôi đã chép
+Address of the store,Địa chỉ kết nối của cửa hàng
+Copy the key now. It is not shown again.,Chép khóa ngay bây giờ. Khóa sẽ không hiện lại.
+Everything,Toàn quyền
+Work,Việc
+Disconnect ${name}? It stops working at once.,Ngắt kết nối ${name}? Kết nối sẽ dừng ngay.
+Connect by signing in,Kết nối bằng cách đăng nhập
+Ends,Hết hạn
+"Open Settings, Connectors, Add custom connector, and paste the address above.","Mở Settings, Connectors, Add custom connector rồi dán địa chỉ ở trên."
+No connection yet.,Chưa có kết nối nào.
+Last used,Dùng lần cuối
+This request has expired. Start again from the AI app.,Yêu cầu này đã hết hạn. Hãy bắt đầu lại từ ứng dụng AI.
+Name of this connection,Tên kết nối
+Switch on,Bật
+requests from an outside AI to approve,yêu cầu từ AI bên ngoài cần duyệt
+Connect with a key,Kết nối bằng khóa
+An AI asked for these. Nothing happens until you agree. Requests are dropped after 24 hours.,AI xin làm những việc này. Chưa có gì xảy ra cho đến khi bạn đồng ý. Yêu cầu tự hủy sau 24 giờ.
+Signed in with,Cách đăng nhập
+AI connections are switched off.,Kết nối AI đang tắt.
+Access goes to an app on this computer. Agree only if you just started this yourself.,Quyền truy cập sẽ được trao cho một ứng dụng trên máy này. Chỉ đồng ý khi chính bạn vừa bấm kết nối.
+View only,Chỉ xem
+The store changed since this was asked. Read the new text and answer again.,Dữ liệu cửa hàng đã đổi từ lúc AI xin. Hãy đọc nội dung mới rồi trả lời lại.
+Let AI apps work with the store,Cho ứng dụng AI làm việc với cửa hàng
+You see the connections of all staff.,Bạn thấy kết nối của mọi nhân viên.
+You cannot give more rights than you have.,Bạn không thể trao quyền cao hơn quyền của mình.
+Never,Chưa dùng
+"The app opens this admin, you sign in and choose what it may do.","Ứng dụng sẽ mở trang quản trị này, bạn đăng nhập và chọn AI được làm gì."
+Copy command,Chép
+Let ${app} work with the store?,Cho ${app} làm việc với cửa hàng?
+"Sales, orders, products, codes and e-invoices. Changes nothing.","Doanh số, đơn hàng, sản phẩm, mã giảm giá và hóa đơn điện tử. Không thay đổi gì."
+Switch off,Tắt
+Claude on the web cannot reach this address. It needs https:// and a public domain. Claude Code and Codex on this computer work now.,Claude trên web không vào được địa chỉ này. Cần https:// và tên miền công khai. Claude Code và Codex trên máy này thì dùng được ngay.
+Connect an AI app,Kết nối ứng dụng AI
+For servers and scripts that cannot open a browser. Anybody who has the key has its rights.,Dành cho máy chủ và script không mở được trình duyệt. Ai có khóa thì có quyền của khóa đó.
+Shown in the log and in the list of connections.,Hiện trong nhật ký và danh sách kết nối.
+Expired,Đã hết hạn
+Note,Ghi chú
+Connect the webhook once after saving the keys. The store address must be public and start with https://.,"Sau khi lưu khóa, bấm kết nối webhook một lần. Địa chỉ cửa hàng phải công khai và bắt đầu bằng https://."
+Say why the amount differs from the total,Ghi lý do số tiền khác với tổng cần thu
+"The MoMo wallet, from 1,000 ₫ to 50,000,000 ₫.","Ví MoMo, từ 1.000 ₫ đến 50.000.000 ₫."
+Copy it from the bank statement or the gateway's own admin page. Each code counts once.,Chép từ sao kê ngân hàng hoặc trang quản lý của cổng thanh toán. Mỗi mã chỉ ghi nhận một lần.
+The store tells MoMo by itself where to report payments.,"Cửa hàng tự báo cho MoMo địa chỉ nhận kết quả, bạn không cần khai báo."
+Transaction code,Mã giao dịch
+Subscription plans,Gói thuê bao
+"Only after you have seen the money yourself. Your name is written on the order, and the draft e-invoice is created.","Chỉ xác nhận khi chính bạn đã thấy tiền về. Tên bạn được ghi vào đơn, và hóa đơn điện tử nháp được tạo."
+Payment recorded,Đã ghi nhận tiền
+The ZaloPay wallet and the methods ZaloPay switched on for your contract.,Ví ZaloPay và các phương thức ZaloPay đã bật cho hợp đồng của bạn.
+The payment page could not be opened. Try again or choose another method.,Không mở được trang thanh toán. Hãy thử lại hoặc chọn cách khác.
+"This page updates by itself. If you have paid, do not pay again.","Trang này tự cập nhật. Nếu bạn đã trả tiền, đừng trả lại lần nữa."
+payments that need a look,khoản tiền cần kiểm tra
+It was refunded,Đã hoàn
+It was not refunded,Chưa hoàn
+Received in the last 30 days,Đã nhận trong 30 ngày qua
+Find a payment,Tìm giao dịch
+Order and pay,Đặt hàng và thanh toán
+"The goods stay reserved this long. After that the order is canceled and goes back to stock, but only when no gateway could still send money for it.","Hàng được giữ trong thời gian này. Hết hạn thì đơn tự hủy và hàng trở lại kho, nhưng chỉ khi không cổng nào còn có thể trả tiền cho đơn."
+Unpaid online orders,Đơn chưa thanh toán online
+Waiting for ${name} to confirm,Đang chờ ${name} xác nhận
+Account,Tài khoản nhận
+Refund ${amount},Hoàn ${amount}
+The money came through,Tiền nhận qua
+Did you see this at the gateway?,Bạn đã kiểm tra trên trang của cổng thanh toán?
+bank transfers to confirm,đơn chuyển khoản cần xác nhận
+Refunds,Hoàn tiền
+Waiting for the customer,Đang chờ khách trả
+Not paid yet? Choose how to pay,Chưa thanh toán? Chọn cách thanh toán
+You continue on the ZaloPay page and confirm in the ZaloPay app.,Bạn sẽ sang trang ZaloPay và xác nhận trong ứng dụng ZaloPay.
+"If money already left your account, we will send it back. Contact us with the order number.","Nếu tiền đã bị trừ, chúng tôi sẽ hoàn lại. Hãy liên hệ và cho biết mã đơn."
+"The gateway already had this payment, so its own record was used.",Cổng thanh toán đã có giao dịch này nên hệ thống dùng thông tin của cổng.
+Send it back,Hoàn lại cho khách
+"You continue on the VNPay page: bank app QR, ATM card or international card.","Bạn sẽ sang trang VNPay: quét QR bằng app ngân hàng, thẻ ATM hoặc thẻ quốc tế."
+Money sent back,Đã hoàn tiền
+Live payment address,Địa chỉ thanh toán (chạy thật)
+"The money arrived but could not be used: a wrong amount, a canceled order, or paid twice. Send it back or settle it with the customer.","Tiền đã về nhưng không ghi nhận được: sai số tiền, đơn đã hủy hoặc trả hai lần. Hãy hoàn lại hoặc xử lý với khách."
+This order was canceled,Đơn này đã hủy
+Payment attempts: ${n},Số lần thử thanh toán: ${n}
+"Only after you have seen the money yourself. The amount must match the invoice exactly, or it goes to ""Payments to check"".","Chỉ xác nhận khi chính bạn đã thấy tiền về. Số tiền phải khớp hóa đơn, nếu không sẽ vào mục ""Khoản cần kiểm tra""."
+Order number or transaction code,Mã đơn hoặc mã giao dịch
+Confirm the money was received,Xác nhận đã nhận tiền
+Confirm the money from ${name},Xác nhận tiền từ ${name}
+Test the saved keys,Thử khóa đã lưu
+To check,Cần kiểm tra
+"Customers transfer by themselves, and staff confirm each payment on the order.","Khách tự chuyển khoản, nhân viên xác nhận từng khoản trên đơn hàng."
+The store tells ZaloPay by itself where to report payments.,"Cửa hàng tự báo cho ZaloPay địa chỉ nhận kết quả, bạn không cần khai báo."
+Pay ${amount},Thanh toán ${amount}
+"Live, real money","Chạy thật, tiền thật"
+Refund only writes it down here: this payment cannot be sent back by the gateway. Transfer the money to the customer yourself first.,Nút Hoàn tiền chỉ ghi sổ: khoản này không hoàn qua cổng được. Hãy tự chuyển trả khách trước rồi mới bấm.
+Back to the store,Về cửa hàng
+"The payment gateway did not answer. Try again in a moment, or choose another method.",Cổng thanh toán không trả lời. Hãy thử lại sau ít phút hoặc chọn cách khác.
+See the order,Xem đơn hàng
+"ATM cards, international cards and bank app QR. Orders from 5,000 ₫.","Thẻ ATM, thẻ quốc tế và QR ngân hàng. Đơn từ 5.000 ₫."
+A refund that is being sent is checked again every minute. Settle it yourself only after looking it up at the gateway.,Khoản đang hoàn được hỏi lại mỗi phút. Chỉ tự chốt sau khi đã tra trên trang của cổng.
+You see a QR code to scan with any banking app. The order is confirmed by itself when the money arrives.,Bạn sẽ thấy mã QR để quét bằng app ngân hàng bất kỳ. Đơn tự xác nhận khi tiền về.
+This transaction code was already recorded.,Mã giao dịch này đã được ghi nhận.
+${n} payments,${n} giao dịch
+You continue on the MoMo page and confirm in the MoMo app.,Bạn sẽ sang trang MoMo và xác nhận trong ứng dụng MoMo.
+Copy both addresses from the letter VNPay sends when your contract goes live.,Chép hai địa chỉ từ thông tin VNPay gửi khi hợp đồng chạy thật.
+${name} accepted the keys,${name} đã chấp nhận khóa
+"Test (sandbox), no real money","Thử nghiệm (sandbox), không có tiền thật"
+code ${code},mã ${code}
+Ask the gateway,Hỏi lại cổng thanh toán
+Every method,Mọi phương thức
+Checking the payment…,Đang kiểm tra thanh toán…
+Transfer the money to finish,Chuyển khoản để hoàn tất
+This order is not waiting for money. Refresh the page.,Đơn này không còn chờ thanh toán. Hãy tải lại trang.
+The gateway has no payment for this order yet.,Cổng chưa ghi nhận thanh toán nào cho đơn này.
+"We confirm the order when we have received the transfer. Write the transfer note exactly, so we can find it.",Cửa hàng xác nhận đơn khi nhận được tiền. Hãy ghi đúng nội dung chuyển khoản để chúng tôi tìm thấy.
+Payment for order #${number},Thanh toán đơn #${number}
+Received at,Thời điểm nhận
+confirmed by ${who},${who} xác nhận
+Choose how to pay,Chọn cách thanh toán
+Transfer to our account yourself,Tự chuyển khoản cho cửa hàng
+Settled,Đã xử lý
+refunds stuck for over a day,khoản hoàn tiền treo hơn một ngày
+Minutes,Số phút
+Opening the payment page…,Đang mở trang thanh toán…
+You see our account number after ordering. We confirm the order when we have received the transfer.,Bạn sẽ thấy số tài khoản sau khi đặt hàng. Cửa hàng xác nhận đơn khi nhận được tiền.
+Transfer note,Nội dung chuyển khoản
+"Receipt number, if any",Số phiếu thu (nếu có)
+Save ${name},Lưu ${name}
+Customers scan a VietQR code with any banking app; the money goes straight to your account. Find the three keys in your payment channel on my.payos.vn. payOS cannot send refunds.,"Khách quét VietQR bằng app ngân hàng bất kỳ, tiền vào thẳng tài khoản của bạn. Lấy ba khóa trong kênh thanh toán trên my.payos.vn. payOS không hoàn tiền tự động được."
+This order is paid,Đơn này đã thanh toán
+Send ${amount} back to the customer?,Hoàn ${amount} cho khách?
+Confirm the money for this order,Xác nhận tiền cho đơn này
+This payment method is not available for this amount. Choose another one.,Cách thanh toán này không dùng được cho số tiền này. Hãy chọn cách khác.
+The payment did not go through,Thanh toán chưa thành công
+Copy the payment link,Chép link thanh toán
+No payment yet.,Chưa có giao dịch nào.
+Use it for,Dùng cho
+Offer it at checkout,Cho khách chọn khi đặt hàng
+Live query and refund address,Địa chỉ tra cứu và hoàn tiền (chạy thật)
+All payments,Tất cả giao dịch
+Give VNPay this IPN address: ${url},Khai báo địa chỉ IPN này với VNPay: ${url}
+Confirm ${amount},Xác nhận ${amount}
+This payment gateway is not set up yet.,Cổng thanh toán này chưa được cài đặt.
+Orders in the store,Đơn hàng trong cửa hàng
+Payment,Thanh toán
+Nothing was sent or changed.,Chưa gửi hay thay đổi gì cả.
+Comparison,Cách so sánh
+Show the secret,Hiện khóa
+Try it out,Chạy thử
+Not filled in yet,Chưa điền
+yes,có
+no,không
+Workflow,Workflow
+Workflows,Workflow
+"Something happens, conditions are checked, then the store acts by itself.","Khi có sự kiện, hệ thống kiểm tra điều kiện rồi tự làm việc."
+Test email sent to your own address,Đã gửi thư thử tới email của bạn
+Every,Lặp lại mỗi
+Add a step before the first one,Thêm bước vào đầu
+If true,Nếu đúng
+If false,Nếu sai
+ or , hoặc 
+ and , và 
+Trial with ${name},Chạy thử với: ${name}
+answer code,mã trả về
+answer,nội dung trả về
+Sender,Người gửi
+Add a step after step ${n},Thêm bước sau bước ${n}
+Add a step,Thêm bước
+hours,giờ
+days,ngày
+minutes,phút
+day,ngày
+week,tuần
+Remove this condition and the steps inside it?,Bỏ điều kiện này cùng các bước bên trong?
+any of these is true,một trong các ý sau đúng
+all of these are true,tất cả các ý sau đúng
+Switch it off?,Tắt luồng này?
+Write the draft,Soạn bản nháp
+Steps,Các bước
+No workflow yet. Start from a template below.,Chưa có luồng nào. Hãy bắt đầu từ một mẫu bên dưới.
+until ${date},đến ${date}
+Control,Điều khiển
+Do,Làm việc
+How long,Bao lâu
+Run it now,Chạy ngay
+Run history,Lịch sử chạy
+Fact,Thông tin
+Stop this run?,Dừng lượt chạy này?
+"AI only prepares a draft. You read it, try it and switch it on.","AI chỉ soạn bản nháp. Bạn đọc lại, chạy thử rồi mới bật."
+the text,nội dung
+It has not run yet.,Luồng này chưa chạy lần nào.
+the code,mã
+its last day,ngày hết hạn
+Insert a fact,Chèn thông tin
+Insert a fact…,Chèn thông tin…
+Delete this workflow and its history?,Xóa luồng này cùng lịch sử?
+Delete workflow,Xóa luồng
+587 or 465,587 hoặc 465
+Stops here,Kết thúc tại đây
+Starts when,Bắt đầu khi
+The steps use facts of the old event and will be removed. Go on?,Các bước đang dùng thông tin của sự kiện cũ nên sẽ bị xóa. Tiếp tục?
+Goes on at ${date}.,Chạy tiếp lúc ${date}.
+Kept for 90 days.,Lưu trong 90 ngày.
+Runs in 30 days,Lượt chạy 30 ngày
+Not started yet.,Chưa bắt đầu.
+On,Vào
+On day,Vào ngày
+At (Vietnam time),Lúc (giờ Việt Nam)
+Send a test email,Gửi thư thử
+Use this,Dùng mẫu này
+Switched on,Đã bật
+Switched off,Đã tắt
+Webhook steps are signed the Standard Webhooks way. The receiver checks the signature with this secret.,Bước gọi webhook được ký theo chuẩn Standard Webhooks. Bên nhận dùng khóa này để kiểm tra chữ ký.
+SMTP server,Máy chủ SMTP
+Templates,Mẫu có sẵn
+"For workflows and for the store's own emails, such as order confirmations. Any SMTP server works: your domain mail, Gmail with an app password, Amazon SES, Resend…","Dùng cho workflow và cả thư của cửa hàng như xác nhận đơn. Máy chủ SMTP nào cũng được: email tên miền, Gmail với mật khẩu ứng dụng, Amazon SES, Resend…"
+Last run,Chạy lần cuối
+Not saved,Chưa lưu
+Waiting runs will stop too.,Các lượt đang chờ cũng sẽ dừng.
+"Describe it, AI writes it","Mô tả, AI soạn giúp"
+Name of this step,Tên bước này
+User name,Tên đăng nhập
+Check webhooks from this store,Kiểm tra webhook từ cửa hàng
+"Opens in the editor, switched off, so you can change it first.","Mở trong trình soạn, đang tắt, để bạn sửa trước."
+Skipped,Bỏ qua
+Port,Cổng
+Your workflows,Các luồng của bạn
+New workflow,Luồng mới
+Set up the email server first.,Hãy cài máy chủ email trước.
+Lets later steps use its result.,Để bước sau dùng được kết quả của bước này.
+Add a condition,Thêm điều kiện
+Wait,Chờ
+${n} waiting runs will stop too.,${n} lượt đang chờ cũng sẽ dừng.
+It starts within 10 seconds,Sẽ chạy trong vòng 10 giây
+The account that switched it on is gone. Switch it off and on again.,Tài khoản đã bật luồng này không còn. Hãy tắt rồi bật lại.
+Go on from the failed step,Chạy tiếp từ bước lỗi
+Counts as true when,Tính là đúng khi
+${n} left to do,Còn ${n} việc
+A closed record cannot be changed. Close it?,Hồ sơ đã đóng thì không sửa được nữa. Đóng lại?
+"A leak, loss or misuse of personal data that can harm people must be reported to the Ministry of Public Security within 72 hours of finding it. Keep the records for at least 5 years.","Dữ liệu cá nhân bị lộ, mất hoặc dùng sai mà có thể gây hại cho người khác thì phải báo cơ quan chuyên trách của Bộ Công an trong 72 giờ kể từ khi phát hiện. Giữ hồ sơ ít nhất 5 năm."
+A new account made with Google or Facebook means:,"Khi tạo tài khoản mới bằng Google hoặc Facebook, bạn xác nhận:"
+A receipt was sent to your email.,Biên nhận đã được gửi tới email của bạn.
+"A tax code has 10, 12 or 13 digits.","Mã số thuế có 10, 12 hoặc 13 chữ số."
+Account created,Tạo tài khoản
+"Accounts, time, IP and source port. It cannot be edited, or deleted before 12 months. Below are the last 200 entries.","Tài khoản, thời gian, IP và cổng nguồn. Không sửa được và không xóa được trước 12 tháng. Bên dưới là 200 lượt gần nhất."
+After a customer asks for deletion. The law wants at least 3 years. Ask your accountant how long you must keep them.,"Tính từ khi có đơn, áp dụng khi khách yêu cầu xóa. Luật yêu cầu ít nhất 3 năm. Hãy hỏi kế toán thời hạn phải giữ."
+Agreed,Đồng ý
+At least 12.,Ít nhất 12.
+Being handled,Đang xử lý
+Business registration,Đăng ký kinh doanh số
+Business registration number,Số đăng ký kinh doanh
+Closed,Đã đóng
+Company or household business name,Tên doanh nghiệp hoặc hộ kinh doanh
+"Complain about an order, product or service","Khiếu nại về đơn hàng, sản phẩm, dịch vụ"
+Confirmation link from online.gov.vn,Đường dẫn xác nhận trên online.gov.vn
+Correct my personal data,Sửa dữ liệu cá nhân của tôi
+"Correct something you cannot change yourself, limit or object to how we use your data.","Sửa thông tin bạn không tự đổi được, hạn chế hoặc phản đối cách chúng tôi dùng dữ liệu của bạn."
+"Customers will see this text. A published version cannot be changed, only replaced by a new one.","Khách sẽ thấy nội dung này. Bản đã công bố không sửa được, chỉ thay bằng bản mới."
+Data incidents,Sự cố dữ liệu
+Date of issue,Ngày cấp
+Delete my personal data,Xóa dữ liệu cá nhân của tôi
+"Do not send passwords, card numbers or photos of identity papers.","Đừng gửi mật khẩu, số thẻ hoặc ảnh giấy tờ tùy thân."
+Does not apply,Không áp dụng
+Done on,Ngày làm xong
+Done. We send no more advertising to this address. Emails about your orders still arrive.,Xong. Chúng tôi không gửi quảng cáo tới địa chỉ này nữa. Bạn vẫn nhận thư về đơn hàng của mình.
+Download the data processing record,Tải bản kê xử lý dữ liệu
+Download the report,Tải biên bản
+Email or IP,Email hoặc IP
+Enter when the incident was found. It cannot be in the future.,"Nhập thời điểm phát hiện sự cố, không được ở tương lai."
+Export,Xuất file
+Extend,Gia hạn
+Extended,Đã gia hạn
+"File number, note","Số hồ sơ, ghi chú"
+Fill in every place marked [điền …] or [chọn …] before publishing.,Hãy điền mọi chỗ ghi [điền …] hoặc [chọn …] trước khi công bố.
+Finish,Hoàn tất
+Finish by,Hạn xử lý
+First reply by,Hạn phản hồi đầu tiên
+For example 15/03/2024,Ví dụ 15/03/2024
+"For example: data center in Hà Nội, provider name","Ví dụ: trung tâm dữ liệu tại Hà Nội, tên nhà cung cấp"
+Found,Phát hiện
+Found at (Vietnam time),Phát hiện lúc (giờ Việt Nam)
+Has an unpublished draft,Có bản nháp chưa công bố
+How much data,Số lượng dữ liệu
+How to reach this person,Cách liên hệ người này
+I agree to the,Tôi đồng ý với
+I have replied,Tôi đã phản hồi
+Incidents,Sự cố
+Issued by,Nơi cấp
+Keep the sign-in log (months),Lưu nhật ký đăng nhập (tháng)
+Kinds of data,Loại dữ liệu
+Legal,Pháp lý
+Legal representative,Người đại diện theo pháp luật
+Logs,Nhật ký
+Look up,Tra cứu
+Look up a request,Tra cứu yêu cầu
+May we use Google Analytics to count visits? The shop works the same if you refuse.,Cho phép cửa hàng dùng Google Analytics để thống kê lượt xem? Bạn từ chối thì vẫn mua hàng bình thường.
+"More days (up to ${n}, one time only)","Thêm số ngày (tối đa ${n}, chỉ một lần)"
+No incident recorded.,Chưa ghi nhận sự cố nào.
+No request matches this code and email.,Không có yêu cầu nào khớp mã và email này.
+Not published,Chưa công bố
+Not signed in: check who this is before giving data,Chưa đăng nhập: hãy xác minh người gửi trước khi cung cấp dữ liệu
+Nothing left to do,Không còn việc nào
+"Order number, if any","Số đơn hàng, nếu có"
+Other requests about your data,Yêu cầu khác về dữ liệu
+"Owner details, terms, privacy and other policies","Thông tin chủ quản, điều khoản, bảo mật và các chính sách"
+Paste it once your website notice is confirmed.,Dán vào sau khi thông báo website được xác nhận.
+People told,Đã báo người bị ảnh hưởng
+People were told,Đã báo người bị ảnh hưởng
+Person in charge of data protection,Người phụ trách bảo vệ dữ liệu
+Please agree to the terms of sale first.,Bạn cần đồng ý với điều khoản mua bán trước.
+Policies,Chính sách
+Possible harm,Hậu quả có thể xảy ra
+Privacy policy,Chính sách bảo mật
+Proof of consent,Bằng chứng đồng ý
+Purpose,Mục đích
+"Put together from the laws in force in December 2026. It is a checklist, not legal advice.","Lập theo các văn bản đang có hiệu lực vào tháng 12/2026. Đây là danh sách kiểm tra, không phải tư vấn pháp lý."
+Reason,Lý do
+Record an incident,Ghi nhận sự cố
+Refuse,Từ chối
+Registered address,Địa chỉ đăng ký
+Registered with the e-commerce authority,Đã thông báo với cơ quan quản lý thương mại điện tử
+Replace your text with the sample made from the current settings?,Thay nội dung của bạn bằng mẫu tạo từ cài đặt hiện tại?
+Report by,Hạn báo cơ quan chuyên trách
+Report goods or content that break the law,"Báo hàng hóa, nội dung vi phạm pháp luật"
+Reported to the authority,Đã báo cơ quan chuyên trách
+Representative,Người đại diện
+Requests,Yêu cầu
+Requests and complaints,Yêu cầu và khiếu nại
+See or get a copy of my personal data,Xem hoặc nhận bản sao dữ liệu cá nhân của tôi
+Send a request or complaint,"Gửi yêu cầu, khiếu nại"
+Send another request,Gửi yêu cầu khác
+Send me offers by email. I can stop at any time.,Gửi ưu đãi cho tôi qua email. Tôi có thể ngừng bất cứ lúc nào.
+Sent ${date},Gửi ngày ${date}
+Sent from the store page /yeu-cau or from an account. The nearest deadline comes first.,Gửi từ trang /yeu-cau hoặc từ tài khoản. Hạn gần nhất xếp trước.
+Short name,Tên ngắn gọn
+"Shown at the bottom of every page, as the e-commerce law asks.",Hiện ở chân mọi trang theo yêu cầu của Luật Thương mại điện tử.
+Shown to customers in the complaint policy.,Hiện cho khách trong mẫu chính sách khiếu nại.
+Sign-in log,Nhật ký đăng nhập
+Signed in,Đăng nhập
+Signed in when sending,Đã đăng nhập khi gửi
+Signed out,Đăng xuất
+Start a line with ## for a heading and with - for a list.,"Đầu dòng gõ ## để làm tiêu đề, gõ - để làm danh sách."
+Still to fill in:,Còn phải điền:
+Stop advertising,Ngừng nhận quảng cáo
+Stop advertising emails,Ngừng nhận email quảng cáo
+Terms of sale,Điều khoản mua bán
+"The customer sees this, and gets it by email when the email server is set up.","Khách thấy nội dung này, và nhận qua email nếu đã cài máy chủ email."
+The link must be on online.gov.vn or dichvucong.gov.vn.,Đường dẫn phải thuộc online.gov.vn hoặc dichvucong.gov.vn.
+"These samples are a starting point, not legal advice. Read them, fill in what is missing and let a lawyer check them.","Các mẫu này để bắt đầu, không phải tư vấn pháp lý. Hãy đọc kỹ, điền chỗ còn thiếu và nhờ luật sư xem lại."
+This deadline cannot be moved again.,Không gia hạn thêm được nữa.
+Time to settle a complaint (days),Thời hạn giải quyết khiếu nại (ngày)
+Update,Cập nhật
+Use the sample text,Dùng lại mẫu
+Used in the privacy policy and the data processing record.,Dùng trong mẫu chính sách bảo mật và bản kê xử lý dữ liệu.
+Version,Phiên bản
+"Version ${n}, published ${date}","Bản ${n}, công bố ${date}"
+We answer by ${date} at the latest.,Chúng tôi xử lý chậm nhất ngày ${date}.
+We remove your account and contact details after checking the request. Order records are kept as long as the law requires. We do this within 20 days.,"Chúng tôi xóa tài khoản và thông tin liên hệ sau khi kiểm tra yêu cầu, trong vòng 20 ngày. Đơn hàng được giữ theo thời hạn luật định."
+What,Sự kiện
+What happened,Diễn biến
+What is it about?,Bạn cần gì?
+"What one person agreed to or refused, when, where and with which version of the terms.","Một người đã đồng ý hay từ chối điều gì, lúc nào, ở đâu, với phiên bản điều khoản nào."
+What to declare and publish,Việc cần khai báo và công khai
+What was done,Đã làm gì
+What was done and will be done,Biện pháp đã làm và sẽ làm
+Where,Ở đâu
+"Where it was sent, receipt number","Nơi gửi, số biên nhận"
+Where the server and backups are,Nơi đặt máy chủ và bản sao lưu
+Who is affected,Người bị ảnh hưởng
+Who runs this store,Chủ quản cửa hàng
+Why,Vì sao
+"Withdraw consent, limit or object to the use of my data","Rút đồng ý, hạn chế hoặc phản đối việc dùng dữ liệu của tôi"
+Write down the code to look it up later.,Hãy lưu mã để tra cứu.
+Write why this does not apply to you.,Hãy ghi vì sao việc này không áp dụng với bạn.
+Wrong password,Sai mật khẩu
+You sent several requests in the last hour. Try again later.,Bạn đã gửi nhiều yêu cầu trong giờ qua. Hãy thử lại sau.
+You will get no more advertising for any product of this store.,Bạn sẽ không nhận quảng cáo cho bất kỳ sản phẩm nào của cửa hàng này nữa.
+and have read the,và đã đọc
+issued,cấp ngày
+overdue,quá hạn
+port,cổng
+Until,Đến ngày
+Sign-in account,Tài khoản
+Deadline,Hạn
+Privacy page,Trang quyền riêng tư
+Sign-up form,Trang đăng ký
+Question on the page,Câu hỏi trên trang
+Link in an email,Đường dẫn trong email
+All pieces picked,Đã lấy đủ hàng
+The last 200 changes.,200 lần thay đổi gần nhất.
+Quantity on the shelf,Số đếm được trên kệ
+Pretend it failed,Giả lập thất bại
+Pick list,Phiếu lấy hàng
+This customer canceled ${n} orders before,Khách này từng hủy ${n} đơn
+Tick the next piece,Đếm món tiếp theo
+This payment has ended.,Lượt thanh toán này đã kết thúc.
+Follow your order,Theo dõi đơn hàng
+What happened on the call,Kết quả cuộc gọi
+Nothing to pack.,Không có đơn cần đóng gói.
+The goods go back to stock and the order ends. Continue?,Hàng quay lại kho và đơn kết thúc. Tiếp tục?
+tracking code,mã vận đơn
+"Confirmed, preparing","Đã xác nhận, đang chuẩn bị"
+Cancel the order,Hủy đơn
+No parcel is on the road.,Không có kiện nào đang giao.
+Confirm the order,Xác nhận đơn
+Hand over,Bàn giao
+Set the counted stock,Lưu số kiểm kho
+Cash on delivery,Thu tiền khi giao (COD)
+Can be sold,Còn bán được
+Nothing to pick.,Không có hàng cần lấy.
+Counting the shelf,Kiểm kho
+What are you doing?,Bạn đang làm gì?
+Cash collected by carriers,Tiền COD đơn vị vận chuyển đang giữ
+With the carrier,Đang giao
+Tracking code,Mã vận đơn
+Hand over to the carrier,Bàn giao cho đơn vị vận chuyển
+Back one step,Lùi một bước
+No product matches.,Không có sản phẩm nào khớp.
+"Every piece for the orders below, in shelf order. Walk the shelves once.","Gộp hàng của các đơn bên dưới, xếp theo kệ. Đi một vòng là lấy đủ."
+No parcel waits for a carrier.,Không có kiện nào chờ bàn giao.
+Called ${n} times,Đã gọi ${n} lần
+Stock log,Nhật ký tồn kho
+On the road,Đang giao
+No order waits for confirmation.,Không có đơn nào chờ xác nhận.
+"Warehouse: confirm, pick, pack, ship, stock","Kho: xác nhận, lấy hàng, đóng gói, giao, tồn kho"
+"Name, SKU or shelf","Tên, SKU hoặc kệ"
+Leave empty: the carrier gives one.,Để trống: đơn vị vận chuyển tự cấp mã.
+"Supplier, delivery note","Nhà cung cấp, số phiếu"
+Held for orders,Đang giữ cho đơn
+Statement number,Số phiên đối soát
+Customer note,Khách ghi chú
+Returned,Hàng hoàn
+Parcel is packed,Đã đóng gói xong
+Practice payment gateway,Cổng thanh toán thử
+Add a line,Thêm dòng
+Warehouse,Kho và giao hàng
+Scan or type the SKU,Quét hoặc gõ SKU
+The money for this order has not arrived yet.,Đơn này chưa nhận được tiền.
+Something is wrong with this order,Đơn có vấn đề? Gửi yêu cầu
+Receiving goods,Nhập hàng
+"Note, needed when delivery failed","Ghi chú, bắt buộc khi giao không thành công"
+On the shelf now,Đang nằm trên kệ
+Waiting for the money,Chờ nhận tiền
+No returned parcel in the last 30 days.,Không có hàng hoàn trong 30 ngày qua.
+Carrier page,Trang của đơn vị vận chuyển
+Only for trying out the store. No real money moves and no card is asked for.,Chỉ để chạy thử cửa hàng. Không có tiền thật và không hỏi số thẻ.
+In this order,Trong đơn này
+Receive goods or count stock,Nhập hàng hoặc kiểm kho
+Waiting for your payment,Đang chờ bạn thanh toán
+COD cash,Đối soát COD
+This order already moved on. Refresh the page.,Đơn này đã sang bước khác. Hãy tải lại trang.
+Delivery,Giao hàng
+Add to stock,Nhập vào kho
+Shelf,Kệ
+Write down a call,Ghi cuộc gọi
+Pretend it was paid,Giả lập đã trả tiền
+The parcel went back to the store,Kiện hàng đã quay về cửa hàng
+${sku} is already complete,${sku} đã đủ số lượng
+Pick,Lấy hàng
+${sku} is not in this order,${sku} không có trong đơn này
+Quantity added,Số lượng nhập
+Confirm the money on the order page first. Then this order can go on.,"Xác nhận đã nhận tiền ở trang đơn trước, sau đó đơn mới đi tiếp."
+"Delivered orders whose cash has not reached you. When the carrier pays, tick the orders in the statement and enter its number.","Đơn đã giao nhưng tiền chưa về cửa hàng. Khi đơn vị vận chuyển chuyển tiền, đánh dấu các đơn trong phiên đối soát và nhập số phiên."
+Packed,Đã đóng gói
+Print the slip,In phiếu giao
+Pack,Đóng gói
+"Lowest first, up to 200 rows. Orders not yet sent are already taken off.","Mã còn ít xếp trước, tối đa 200 dòng. Hàng của đơn chưa gửi đã được trừ ra."
+No cash is outstanding.,Không còn tiền COD nào chờ đối soát.
+Open the order,Mở đơn
+Stock after,Tồn sau đó
+You continue on a practice page and choose whether the payment works. No real money moves.,"Bạn sang trang thử và tự chọn kết quả: trả thành công hay thất bại. Không có tiền thật."
+Customer requests,Yêu cầu khách hàng
+customer requests and complaints to answer,"yêu cầu, khiếu nại của khách cần trả lời"
+requests to delete personal data,yêu cầu xóa dữ liệu cá nhân
+A customer sent a request,Có khách vừa gửi yêu cầu
+"Notifications, ${n} new","Thông báo, có ${n} tin mới"
+Name customers see,Tên khách nhìn thấy
+"Invoice ready, choose how to pay below","Đã có hóa đơn, chọn cách trả tiền bên dưới"
+"Pay now, keep the trial days","Trả tiền ngay, giữ ngày dùng thử"
+"API for partners","API cho đối tác"
+"Keys for other software, with only the rights you choose","Khóa cho phần mềm khác, chỉ có quyền bạn chọn"
+"Copy key","Chép khóa"
+"Name of the partner or software","Tên đối tác hoặc phần mềm"
+"Until you revoke it","Tới khi bạn thu hồi"
+"What it may do","Được làm gì"
+"New key","Khóa mới"
+"Anybody who has the key has its rights. Give each partner a key of its own, with as few rights as it needs.","Ai có khóa là có quyền của khóa. Mỗi đối tác nên có một khóa riêng, chỉ với các quyền thật sự cần."
+"Open the API docs","Mở tài liệu API"
+"Keys","Các khóa"
+"No key yet.","Chưa có khóa nào."
+"Rights","Quyền"
+"When revoked","Khi thu hồi"
+"Revoke ${name}? It stops working at once.","Thu hồi ${name}? Khóa ngừng chạy ngay."
+"Latest changes and refused calls","Thay đổi và lần gọi bị từ chối gần đây"
+"Reads that went well are not listed. Kept for 90 days.","Không liệt kê các lần đọc thành công. Lưu 90 ngày."
+"Call","Lần gọi"

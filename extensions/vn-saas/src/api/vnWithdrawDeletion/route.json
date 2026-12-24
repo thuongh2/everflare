@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "DELETE"
+  ],
+  "path": "/privacy/deletion",
+  "access": "public"
+}

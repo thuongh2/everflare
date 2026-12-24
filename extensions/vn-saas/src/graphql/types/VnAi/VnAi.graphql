@@ -1,0 +1,4 @@
+extend type Query {
+  """ Whether to show the AI chat: "admin" or "shop". """
+  vnAiEnabled(kind: String!): Boolean!
+}

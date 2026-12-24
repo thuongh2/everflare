@@ -1,0 +1,461 @@
+{
+ "theme_name": "NẾP – áo quần mỗi ngày",
+ "version": "1.0.0",
+ "widgets": [
+  {
+   "uuid": "62e7d10a-fc86-45b8-9ba1-6f8b7d77d281",
+   "type": "announcement_bar",
+   "name": "NẾP: thanh thông báo",
+   "settings": {
+    "backgroundColor": "#17543a",
+    "textColor": "#ffffff",
+    "delay": 5,
+    "announcements": [
+     {
+      "id": "a1",
+      "content": "Cửa hàng demo, không có tiền thật",
+      "link": null
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "122fb494-6ced-4fc2-8f4d-429305d01fbf",
+   "type": "basic_menu",
+   "name": "NẾP: menu chính",
+   "settings": {
+    "isMain": true,
+    "className": "",
+    "menus": [
+     {
+      "id": "25d1be88-5807-4ed6-aa07-fb1fc942ed93",
+      "uuid": "25d1be88-5807-4ed6-aa07-fb1fc942ed93",
+      "name": "Áo",
+      "url": "/ao",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "a2e07c89-95e1-4875-8a69-2fac5cbccdca",
+      "uuid": "a2e07c89-95e1-4875-8a69-2fac5cbccdca",
+      "name": "Quần",
+      "url": "/quan",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "6b97b7c3-7392-40e2-96f7-9c0a73f8a650",
+      "uuid": "6b97b7c3-7392-40e2-96f7-9c0a73f8a650",
+      "name": "Đồ thể thao",
+      "url": "/do-the-thao",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "69fb440f-9d9e-4028-b916-10c7fd127f24",
+      "uuid": "69fb440f-9d9e-4028-b916-10c7fd127f24",
+      "name": "Mặc trong",
+      "url": "/mac-trong",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "b76d159a-d405-41c3-9c2b-a9aa0b0ed46d",
+      "uuid": "b76d159a-d405-41c3-9c2b-a9aa0b0ed46d",
+      "name": "Chọn size",
+      "url": "/chon-size",
+      "type": "custom",
+      "children": []
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "207e699d-9ce6-4a35-a2f6-32dc4241e197",
+   "type": "simple_slider",
+   "name": "NẾP: banner đầu trang",
+   "settings": {
+    "slides": [
+     {
+      "id": "s1",
+      "image": "theme-asset:sample/hero.jpg",
+      "width": 2400,
+      "height": 1120,
+      "mobileImage": "theme-asset:sample/hero-mobile.jpg",
+      "mobileWidth": 1080,
+      "mobileHeight": 1760,
+      "headline": "Gọn một ngăn tủ, đủ cả tuần",
+      "subText": "Áo thun, polo, quần short, quần dài. Màu trơn, vải tốt, giặt máy được.",
+      "buttonText": "Xem áo",
+      "buttonLink": "/ao",
+      "buttonStyle": "default",
+      "button2Text": "Tìm size của bạn",
+      "button2Link": "/chon-size",
+      "button2Style": "outline",
+      "contentPosition": "cl",
+      "overlayTint": "none",
+      "overlayOpacity": 0
+     }
+    ],
+    "autoplay": false,
+    "arrows": false,
+    "dots": false,
+    "arrowsStyle": "hidden",
+    "dotsStyle": "hidden",
+    "aspectRatio": "auto",
+    "defaultContentPosition": "cl",
+    "defaultOverlayTint": "none",
+    "defaultOverlayOpacity": 0
+   }
+  },
+  {
+   "uuid": "9ceb6608-f1df-4cfe-87fe-75941ccbcf3f",
+   "type": "collection_products",
+   "name": "NẾP: hàng mới",
+   "settings": {
+    "collection": "store-ref:collection/code/moi-ve",
+    "count": 4,
+    "countPerRow": 4,
+    "heading": "Mới gấp xong",
+    "subText": null,
+    "viewAllLink": null,
+    "viewAllLabel": null
+   }
+  },
+  {
+   "uuid": "c8f317ee-f10b-4187-a770-c1616683df7c",
+   "type": "category_mosaic",
+   "name": "NẾP: bốn ngăn tủ",
+   "settings": {
+    "heading": "Mở từng ngăn",
+    "columns": 4,
+    "aspect": "portrait",
+    "layout": "uniform",
+    "labelPosition": "overlay",
+    "tiles": [
+     {
+      "id": "tao",
+      "image": "theme-asset:sample/tile-ao.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "label": "Áo",
+      "link": "/ao",
+      "newTab": false
+     },
+     {
+      "id": "tquan",
+      "image": "theme-asset:sample/tile-quan.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "label": "Quần",
+      "link": "/quan",
+      "newTab": false
+     },
+     {
+      "id": "tdo-the-thao",
+      "image": "theme-asset:sample/tile-the-thao.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "label": "Đồ thể thao",
+      "link": "/do-the-thao",
+      "newTab": false
+     },
+     {
+      "id": "tmac-trong",
+      "image": "theme-asset:sample/tile-mac-trong.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "label": "Mặc trong",
+      "link": "/mac-trong",
+      "newTab": false
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "31658373-6827-4338-af66-b6e414d2c2cf",
+   "type": "collection_products",
+   "name": "NẾP: mặc mỗi ngày",
+   "settings": {
+    "collection": "store-ref:collection/code/moi-ngay",
+    "count": 8,
+    "countPerRow": 4,
+    "heading": "Mặc mỗi ngày",
+    "subText": null,
+    "viewAllLink": "/ao",
+    "viewAllLabel": "Xem tất cả áo"
+   }
+  },
+  {
+   "uuid": "671c07d0-3022-432a-8d4b-ad8f09c7a2e0",
+   "type": "split_feature",
+   "name": "NẾP: chọn size",
+   "settings": {
+    "image": "theme-asset:sample/gap-ao.jpg",
+    "imageAlt": "Ba chiếc áo gấp chồng lên nhau",
+    "imagePosition": "left",
+    "width": 1500,
+    "height": 1100,
+    "eyebrow": null,
+    "heading": "Chiều cao, cân nặng, ra size",
+    "body": "Mở một sản phẩm, nhập chiều cao và cân nặng. Trang sẽ gợi ý size và chọn giúp bạn.",
+    "cta": {
+     "label": "Xem bảng size",
+     "url": "/chon-size",
+     "newTab": false,
+     "style": "primary"
+    },
+    "verticalAlign": "center",
+    "imageFit": "cover"
+   }
+  },
+  {
+   "uuid": "4eb21de5-53db-488b-a10b-32f63c56dcad",
+   "type": "faq_block",
+   "name": "NẾP: câu hỏi thường gặp",
+   "settings": {
+    "heading": "Hỏi trước khi mua",
+    "sections": [
+     {
+      "id": "f1",
+      "type": "faq",
+      "heading": null,
+      "items": [
+       {
+        "id": "q1",
+        "question": "Tôi nằm giữa hai size thì chọn size nào?",
+        "answer": "Chọn size lớn hơn nếu thích mặc thoải mái. Riêng quần lót và áo ba lỗ, chọn size nhỏ hơn cũng vừa vì vải co giãn."
+       },
+       {
+        "id": "q2",
+        "question": "Tôi trả tiền khi nhận hàng được không?",
+        "answer": "Được. Chọn “Thanh toán khi nhận hàng”. Nhân viên sẽ xác nhận đơn trước khi giao."
+       },
+       {
+        "id": "q3",
+        "question": "Đơn của tôi đang ở đâu?",
+        "answer": "Mở đường dẫn theo dõi trong email hoặc ở trang đặt hàng xong. Trang cho biết đơn đang ở kho hay đã giao cho đơn vị vận chuyển."
+       },
+       {
+        "id": "q4",
+        "question": "Áo giặt máy có co không?",
+        "answer": "Vải đã xử lý co, nhưng nên giặt nước lạnh và tránh sấy nóng. Xem mục Giặt và ủi ở từng sản phẩm."
+       }
+      ]
+     }
+    ],
+    "maxWidth": "normal",
+    "allowMultipleOpen": false
+   }
+  },
+  {
+   "uuid": "c4ca1b46-97c2-45d6-a553-c017029bd041",
+   "type": "footer_menu",
+   "name": "NẾP: menu cuối trang",
+   "settings": {
+    "columns": [
+     {
+      "id": "c0",
+      "title": "Mua sắm",
+      "links": [
+       {
+        "id": "l00",
+        "label": "Áo",
+        "url": "/ao",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l01",
+        "label": "Quần",
+        "url": "/quan",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l02",
+        "label": "Đồ thể thao",
+        "url": "/do-the-thao",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l03",
+        "label": "Mặc trong",
+        "url": "/mac-trong",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     },
+     {
+      "id": "c1",
+      "title": "Hỗ trợ",
+      "links": [
+       {
+        "id": "l10",
+        "label": "Chọn size",
+        "url": "/chon-size",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l11",
+        "label": "Giao hàng",
+        "url": "/giao-hang",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l12",
+        "label": "Đổi trả",
+        "url": "/doi-tra",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l13",
+        "label": "Gửi yêu cầu",
+        "url": "/yeu-cau",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     },
+     {
+      "id": "c2",
+      "title": "Cửa hàng",
+      "links": [
+       {
+        "id": "l20",
+        "label": "Về NẾP",
+        "url": "/ve-nep",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "l21",
+        "label": "Tài khoản",
+        "url": "/account",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "placements": [
+  {
+   "uuid": "e7173366-d650-4bac-8472-b60d500e9d06",
+   "widget_instance_uuid": "62e7d10a-fc86-45b8-9ba1-6f8b7d77d281",
+   "route": "all",
+   "area": "headerTop",
+   "sort_order": 1
+  },
+  {
+   "uuid": "e5f95bf9-be68-44a7-bb85-257a65029234",
+   "widget_instance_uuid": "122fb494-6ced-4fc2-8f4d-429305d01fbf",
+   "route": "all",
+   "area": "headerMiddleLeft",
+   "sort_order": 1
+  },
+  {
+   "uuid": "39d85c5f-3d04-495b-9f51-6312eab08a5a",
+   "widget_instance_uuid": "207e699d-9ce6-4a35-a2f6-32dc4241e197",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 10
+  },
+  {
+   "uuid": "602ab4ec-f705-465e-8144-62050c7cc2e8",
+   "widget_instance_uuid": "9ceb6608-f1df-4cfe-87fe-75941ccbcf3f",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 20
+  },
+  {
+   "uuid": "5193f336-1b53-4ed3-a347-5a138f6e9a17",
+   "widget_instance_uuid": "c8f317ee-f10b-4187-a770-c1616683df7c",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 30
+  },
+  {
+   "uuid": "1a159a48-7ec1-4dc1-b6f2-798009f3f559",
+   "widget_instance_uuid": "31658373-6827-4338-af66-b6e414d2c2cf",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 40
+  },
+  {
+   "uuid": "a316bd03-8ab7-4459-94ea-e1baa3af7d50",
+   "widget_instance_uuid": "671c07d0-3022-432a-8d4b-ad8f09c7a2e0",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 50
+  },
+  {
+   "uuid": "6f393230-a72c-4e40-a8f1-6acad538497a",
+   "widget_instance_uuid": "4eb21de5-53db-488b-a10b-32f63c56dcad",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 60
+  },
+  {
+   "uuid": "dcda1fc7-9e17-4de5-a639-1b75b30f0696",
+   "widget_instance_uuid": "c4ca1b46-97c2-45d6-a553-c017029bd041",
+   "route": "all",
+   "area": "footerTop",
+   "sort_order": 20
+  }
+ ],
+ "assets": [
+  {
+   "path": "sample/hero.jpg"
+  },
+  {
+   "path": "sample/hero-mobile.jpg"
+  },
+  {
+   "path": "sample/gap-ao.jpg"
+  },
+  {
+   "path": "sample/tile-ao.jpg"
+  },
+  {
+   "path": "sample/tile-quan.jpg"
+  },
+  {
+   "path": "sample/tile-the-thao.jpg"
+  },
+  {
+   "path": "sample/tile-mac-trong.jpg"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{ "methods": ["PUT"], "path": "/saas/admin/incidents/:id", "access": "private" }

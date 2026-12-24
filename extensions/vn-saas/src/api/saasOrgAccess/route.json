@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "GET"
+  ],
+  "path": "/saas/organizations/:org/access",
+  "access": "public"
+}

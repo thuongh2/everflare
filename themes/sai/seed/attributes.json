@@ -1,0 +1,79 @@
+[
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 1,
+  "is_variant": 1,
+  "groups": [],
+  "attribute_code": "mau_sac",
+  "attribute_name": "Màu",
+  "sort_order": 1,
+  "options": [
+   {
+    "option_text": "Đỏ"
+   },
+   {
+    "option_text": "Đen"
+   },
+   {
+    "option_text": "Xanh dương"
+   },
+   {
+    "option_text": "Trắng"
+   },
+   {
+    "option_text": "Tím"
+   },
+   {
+    "option_text": "Xám"
+   },
+   {
+    "option_text": "Vàng"
+   },
+   {
+    "option_text": "Xanh lá"
+   },
+   {
+    "option_text": "Hồng"
+   },
+   {
+    "option_text": "Xanh rêu"
+   },
+   {
+    "option_text": "Cam"
+   }
+  ]
+ },
+ {
+  "type": "select",
+  "is_required": 0,
+  "display_on_frontend": 1,
+  "is_filterable": 1,
+  "is_variant": 1,
+  "groups": [],
+  "attribute_code": "co_giay",
+  "attribute_name": "Size (EU)",
+  "sort_order": 2,
+  "options": [
+   {
+    "option_text": "38"
+   },
+   {
+    "option_text": "39"
+   },
+   {
+    "option_text": "40"
+   },
+   {
+    "option_text": "41"
+   },
+   {
+    "option_text": "42"
+   },
+   {
+    "option_text": "43"
+   }
+  ]
+ }
+]

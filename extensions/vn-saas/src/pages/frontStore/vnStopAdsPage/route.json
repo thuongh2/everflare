@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/khong-nhan-quang-cao/:id", "name": "Stop advertising" }

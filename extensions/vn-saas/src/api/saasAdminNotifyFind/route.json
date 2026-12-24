@@ -1,0 +1,1 @@
+{ "methods": ["POST"], "path": "/saas/admin/notify/find", "access": "private" }

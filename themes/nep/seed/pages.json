@@ -1,0 +1,220 @@
+[
+ {
+  "status": true,
+  "url_key": "chon-size",
+  "name": "Chọn size",
+  "meta_title": "Bảng size áo quần NẾP",
+  "meta_description": "Tra size theo chiều cao, cân nặng và số đo.",
+  "content": [
+   {
+    "id": "r__427",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__428",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b421",
+         "type": "paragraph",
+         "data": {
+          "text": "Đo khi mặc áo mỏng, thước ôm sát nhưng không siết. Nằm giữa hai size thì chọn size lớn hơn."
+         }
+        },
+        {
+         "id": "b422",
+         "type": "header",
+         "data": {
+          "text": "Theo chiều cao và cân nặng",
+          "level": 2
+         }
+        },
+        {
+         "id": "b423",
+         "type": "raw",
+         "data": {
+          "html": "<table class=\"nep-table\"><thead><tr><th>Size</th><th>Chiều cao (cm)</th><th>Cân nặng (kg)</th></tr></thead><tbody><tr><td>S</td><td>155 đến 162</td><td>48 đến 55</td></tr><tr><td>M</td><td>160 đến 167</td><td>55 đến 62</td></tr><tr><td>L</td><td>165 đến 172</td><td>62 đến 70</td></tr><tr><td>XL</td><td>170 đến 178</td><td>70 đến 78</td></tr><tr><td>2XL</td><td>175 đến 185</td><td>78 đến 88</td></tr></tbody></table>"
+         }
+        },
+        {
+         "id": "b424",
+         "type": "header",
+         "data": {
+          "text": "Theo số đo",
+          "level": 2
+         }
+        },
+        {
+         "id": "b425",
+         "type": "raw",
+         "data": {
+          "html": "<table class=\"nep-table\"><thead><tr><th>Size</th><th>Vòng ngực (cm)</th><th>Vòng bụng (cm)</th><th>Vòng mông (cm)</th></tr></thead><tbody><tr><td>S</td><td>84 đến 88</td><td>68 đến 73</td><td>86 đến 90</td></tr><tr><td>M</td><td>88 đến 93</td><td>73 đến 78</td><td>90 đến 95</td></tr><tr><td>L</td><td>93 đến 98</td><td>78 đến 84</td><td>95 đến 100</td></tr><tr><td>XL</td><td>98 đến 104</td><td>84 đến 90</td><td>100 đến 105</td></tr><tr><td>2XL</td><td>104 đến 110</td><td>90 đến 97</td><td>105 đến 110</td></tr></tbody></table>"
+         }
+        },
+        {
+         "id": "b426",
+         "type": "paragraph",
+         "data": {
+          "text": "Đây là bảng mẫu cho bản demo. Thay bằng số đo của xưởng may trước khi bán."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "status": true,
+  "url_key": "giao-hang",
+  "name": "Giao hàng",
+  "meta_title": "Giao hàng của NẾP",
+  "meta_description": "Phí, thời gian và cách theo dõi đơn.",
+  "content": [
+   {
+    "id": "r__432",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__433",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b429",
+         "type": "paragraph",
+         "data": {
+          "text": "Đơn được xác nhận trong ngày làm việc rồi chuyển qua kho để lấy hàng, đóng gói và giao."
+         }
+        },
+        {
+         "id": "b430",
+         "type": "list",
+         "data": {
+          "style": "unordered",
+          "items": [
+           "Phí giao hiện ở bước đặt hàng, trước khi bạn bấm mua.",
+           "Mỗi đơn có một trang theo dõi, cập nhật từng chặng.",
+           "Được kiểm tra số lượng, màu và size khi nhận."
+          ]
+         }
+        },
+        {
+         "id": "b431",
+         "type": "paragraph",
+         "data": {
+          "text": "Nội dung mẫu cho bản demo."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "status": true,
+  "url_key": "doi-tra",
+  "name": "Đổi trả",
+  "meta_title": "Đổi trả ở NẾP",
+  "meta_description": "Cách đổi size và trả hàng.",
+  "content": [
+   {
+    "id": "r__438",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__439",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b434",
+         "type": "paragraph",
+         "data": {
+          "text": "Không vừa hoặc không ưng thì gửi yêu cầu đổi trả kèm số đơn."
+         }
+        },
+        {
+         "id": "b435",
+         "type": "list",
+         "data": {
+          "style": "unordered",
+          "items": [
+           "Hàng chưa giặt, còn tem.",
+           "Giao sai hoặc lỗi may: cửa hàng trả phí gửi lại.",
+           "Đồ lót và vớ chỉ đổi khi lỗi."
+          ]
+         }
+        },
+        {
+         "id": "b436",
+         "type": "paragraph",
+         "data": {
+          "text": "<a href=\"/yeu-cau\">Gửi yêu cầu đổi trả</a>"
+         }
+        },
+        {
+         "id": "b437",
+         "type": "paragraph",
+         "data": {
+          "text": "Nội dung mẫu cho bản demo."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "status": true,
+  "url_key": "ve-nep",
+  "name": "Về NẾP",
+  "meta_title": "Về NẾP",
+  "meta_description": "Áo quần cơ bản, gấp gọn, mặc nhiều.",
+  "content": [
+   {
+    "id": "r__441",
+    "size": 1,
+    "className": "md:grid-cols-1",
+    "columns": [
+     {
+      "id": "c__442",
+      "size": 1,
+      "className": "md:col-span-1",
+      "data": {
+       "time": 1766361600000,
+       "version": "2.30.6",
+       "blocks": [
+        {
+         "id": "b440",
+         "type": "paragraph",
+         "data": {
+          "text": "NẾP là cửa hàng mẫu. Tên, sản phẩm, giá và hình vẽ đều được tạo ra để chạy thử phần mềm, không phải hàng thật."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

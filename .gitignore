@@ -1,0 +1,15 @@
+.env
+node_modules
+tenants
+*.zip
+_to_delete
+dist
+.DS_Store
+.claude/
+.dev.vars
+.secrets*.json
+.wrangler/
+worker/app/
+worker/.gen/
+worker/.deploy/
+worker/backups/

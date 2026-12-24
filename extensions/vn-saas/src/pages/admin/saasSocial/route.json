@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/setting/social-login", "name": "Social login" }

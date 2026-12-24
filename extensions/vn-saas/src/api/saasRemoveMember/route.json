@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "DELETE"
+  ],
+  "path": "/saas/organizations/:org/members/:member",
+  "access": "public"
+}

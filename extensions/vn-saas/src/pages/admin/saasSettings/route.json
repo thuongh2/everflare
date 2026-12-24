@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "GET"
+  ],
+  "path": "/setting/subscriptions",
+  "name": "Subscription settings"
+}

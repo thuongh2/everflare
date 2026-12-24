@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/saas/organizations/:org/invoices/:invoice/pay",
+  "access": "public"
+}

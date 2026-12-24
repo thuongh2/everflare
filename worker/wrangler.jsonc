@@ -1,0 +1,61 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "evershop-store",
+  "main": "dist/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // build.mjs already bundled everything; Wrangler only uploads.
+  "no_bundle": true,
+  "base_dir": "dist",
+  "find_additional_modules": true,
+  "rules": [{ "type": "ESModule", "globs": ["**/*.mjs"] }],
+  "assets": { "directory": "dist/public", "binding": "ASSETS", "run_worker_first": false, "not_found_handling": "none" },
+
+  // ---------- The real store. Replace the three marked values; `npm run deploy` refuses to start while one is left. ----------
+  // The domain must be on your Cloudflare account. Only this address opens the store: no workers.dev, no preview addresses.
+  "routes": [{ "pattern": "your-store.example", "custom_domain": true }], // <- 1
+  "workers_dev": false,
+  "preview_urls": false,
+  // EVERSHOP_HOME_URL: the address customers use. Payment gateways and emails point here.
+  // POLL_MINUTES: the shortest wait before asking a payment gateway again by ourselves.
+  // CLIENT_PORT_RULE: "on" once the Transform Rule for X-Client-Port exists (README).
+  "vars": { "EVERSHOP_HOME_URL": "https://your-store.example", "POLL_MINUTES": "5", "CLIENT_PORT_RULE": "off" }, // <- 2
+  // Create with: npx wrangler hyperdrive create evershop --connection-string="<direct Neon address>" --caching-disabled
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "PUT_HYPERDRIVE_ID_HERE", "localConnectionString": "postgres://postgres:x@127.0.0.1:5455/postgres" }], // <- 3
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "evershop-media" }],
+  "images": { "binding": "IMAGES" },
+  "version_metadata": { "binding": "VERSION" },
+  "durable_objects": { "bindings": [{ "name": "BACKSTAGE", "class_name": "Backstage" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Backstage"] }],
+  // LIMIT_IMAGE counts only pictures that are not in the cache yet.
+  "ratelimits": [
+    { "name": "LIMIT_PAGE", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } },
+    { "name": "LIMIT_API", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } },
+    { "name": "LIMIT_IMAGE", "namespace_id": "1003", "simple": { "limit": 300, "period": 60 } }
+  ],
+  // Only checks that the Durable Object still has its alarm. The real work is timed by that alarm.
+  "triggers": { "crons": ["0 * * * *"] },
+  // Tạm tắt để thử trên gói Free (lỗi 100328). Bật lại khi dùng Workers Paid.
+  // "limits": { "cpu_ms": 30000 },
+  "observability": { "enabled": true },
+  "placement": { "mode": "smart" },
+
+  // ---------- A second store to try things on, with its own database and pictures. It opens on workers.dev. ----------
+  "env": {
+    "staging": {
+      "routes": [],
+      "workers_dev": true,
+      "vars": { "EVERSHOP_HOME_URL": "https://evershop-store-staging.YOUR_SUBDOMAIN.workers.dev", "POLL_MINUTES": "5", "CLIENT_PORT_RULE": "off", "STAGE": "staging" },
+      "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "PUT_STAGING_HYPERDRIVE_ID_HERE" }],
+      "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "evershop-media-staging" }],
+      "images": { "binding": "IMAGES" },
+      "version_metadata": { "binding": "VERSION" },
+      "durable_objects": { "bindings": [{ "name": "BACKSTAGE", "class_name": "Backstage" }] },
+      "ratelimits": [
+        { "name": "LIMIT_PAGE", "namespace_id": "2001", "simple": { "limit": 300, "period": 60 } },
+        { "name": "LIMIT_API", "namespace_id": "2002", "simple": { "limit": 120, "period": 60 } },
+        { "name": "LIMIT_IMAGE", "namespace_id": "2003", "simple": { "limit": 300, "period": 60 } }
+      ]
+    }
+  }
+}

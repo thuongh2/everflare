@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/saas/:page(ai|notifications|settings)", "name": "Old settings" }

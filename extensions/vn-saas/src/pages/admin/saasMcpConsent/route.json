@@ -1,0 +1,1 @@
+{"methods": ["GET", "POST"], "path": "/mcp/connect/:uid/data", "name": "Connect an AI app, data"}

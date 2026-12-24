@@ -1,0 +1,179 @@
+/* Three shifts, three colours of the sky. The same on the home page and in the app. */
+.kip-board {
+  --morning: #ffcf3f;
+  --noon: #ff7a59;
+  --night: #3b3a96;
+  --ink: #17153d;
+  --line: #dcdfec;
+  color: var(--ink);
+}
+.kip-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-bottom: 0.75rem;
+}
+.kip-names button {
+  min-height: 2.25rem;
+  padding: 0 0.875rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.kip-names button[aria-checked='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.kip-scroll {
+  overflow-x: auto;
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  background: #fff;
+}
+.kip-board table {
+  width: 100%;
+  min-width: 50rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.kip-board thead td {
+  width: 6rem;
+}
+.kip-board thead th {
+  padding: 0.5rem;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-left: 1px solid var(--line);
+}
+.kip-board small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  opacity: 0.75;
+}
+.kip-board tbody tr {
+  border-top: 1px solid var(--line);
+}
+.kip-board tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  padding: 0.625rem;
+  text-align: left;
+  vertical-align: top;
+  font-weight: 700;
+}
+.kip-board .is-s th {
+  background: var(--morning);
+}
+.kip-board .is-t th {
+  background: var(--noon);
+}
+.kip-board .is-c th {
+  background: var(--night);
+  color: #fff;
+}
+.kip-board tbody td {
+  height: 6.75rem;
+  padding: 0.25rem;
+  vertical-align: top;
+  border-left: 1px solid var(--line);
+}
+.kip-board td.is-empty {
+  background: repeating-linear-gradient(135deg, #fff 0 6px, #f1f2f8 6px 12px);
+}
+.kip-tag,
+.kip-add {
+  display: block;
+  width: 100%;
+  min-height: 1.75rem;
+  margin-bottom: 0.1875rem;
+  padding: 0 0.5rem;
+  border-radius: 3px;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.kip-tag:disabled {
+  cursor: default;
+  opacity: 1;
+}
+.is-s .kip-tag {
+  background: #ffe79a;
+}
+.is-t .kip-tag {
+  background: #ffc6b7;
+}
+.is-c .kip-tag {
+  background: #d3d3f2;
+}
+.kip-tag:not(:disabled):hover {
+  text-decoration: line-through;
+}
+.kip-add {
+  color: #5b5a78;
+  border: 1px dashed transparent;
+  font-weight: 500;
+}
+.kip-add span {
+  opacity: 0;
+}
+.kip-board td:hover .kip-add span,
+.kip-add:focus-visible span {
+  opacity: 1;
+}
+.kip-add:hover,
+.kip-add:focus-visible {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.kip-board td.is-empty .kip-add {
+  height: 100%;
+}
+.kip-board button:focus-visible,
+.kip-scroll:focus-visible {
+  outline: 3px solid #1769ff;
+  outline-offset: 1px;
+}
+@media (hover: none) {
+  .kip-add span {
+    opacity: 0.75;
+  }
+}
+@media (max-width: 640px) {
+  .kip-board thead td {
+    width: 4.5rem;
+  }
+  .kip-board table {
+    min-width: 44rem;
+  }
+  .kip-names button {
+    min-height: 2.75rem;
+  }
+  .kip-tag,
+  .kip-add {
+    min-height: 2.25rem;
+  }
+}
+@media print {
+  .kip-names,
+  .kip-add {
+    display: none;
+  }
+  .kip-scroll {
+    overflow: visible;
+  }
+  .kip-board table {
+    min-width: 0;
+  }
+  .kip-board * {
+    print-color-adjust: exact;
+  }
+}

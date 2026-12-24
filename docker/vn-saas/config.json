@@ -1,0 +1,119 @@
+{
+  "shop": {
+    "language": "vi",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "currency": "VND"
+  },
+  "system": {
+    "theme": "sai",
+    "extensions": [
+      {
+        "name": "vn-saas",
+        "resolve": "extensions/vn-saas",
+        "enabled": true,
+        "priority": 10
+      },
+      {
+        "name": "kip-demo",
+        "resolve": "extensions/kip-demo",
+        "enabled": false,
+        "priority": 20
+      }
+    ]
+  },
+  "saas": {
+    "graceDays": 7,
+    "renewalLeadDays": 7,
+    "usageDueDays": 7,
+    "orderRetentionYears": 10,
+    "einvoiceMode": "draft"
+  },
+  "oms": {
+    "order": {
+      "paymentStatus": {
+        "pending": {
+          "name": "Chờ thanh toán"
+        },
+        "paid": {
+          "name": "Đã thanh toán"
+        },
+        "canceled": {
+          "name": "Đã hủy"
+        },
+        "cod_pending": {
+          "name": "Chờ thu tiền"
+        },
+        "cod_captured": {
+          "name": "Đã thanh toán"
+        },
+        "cod_refunded": {
+          "name": "Đã hoàn tiền"
+        },
+        "cod_partial_refunded": {
+          "name": "Hoàn tiền một phần"
+        },
+        "stripe_authorized": {
+          "name": "Đã giữ tiền"
+        },
+        "stripe_captured": {
+          "name": "Đã thanh toán"
+        },
+        "stripe_failed": {
+          "name": "Thanh toán lỗi"
+        },
+        "stripe_refunded": {
+          "name": "Đã hoàn tiền"
+        },
+        "stripe_partial_refunded": {
+          "name": "Hoàn tiền một phần"
+        },
+        "paypal_authorized": {
+          "name": "Đã giữ tiền"
+        },
+        "paypal_captured": {
+          "name": "Đã thanh toán"
+        },
+        "paypal_pending": {
+          "name": "Đang xử lý"
+        },
+        "paypal_failed": {
+          "name": "Thanh toán lỗi"
+        },
+        "paypal_refunded": {
+          "name": "Đã hoàn tiền"
+        },
+        "paypal_partial_refunded": {
+          "name": "Hoàn tiền một phần"
+        }
+      },
+      "shipmentStatus": {
+        "shipped": {
+          "name": "Đang giao"
+        },
+        "delivered": {
+          "name": "Đã giao"
+        },
+        "canceled": {
+          "name": "Đã hủy"
+        }
+      },
+      "status": {
+        "new": {
+          "name": "Đơn mới"
+        },
+        "processing": {
+          "name": "Đang xử lý"
+        },
+        "completed": {
+          "name": "Hoàn tất"
+        },
+        "canceled": {
+          "name": "Đã hủy"
+        },
+        "closed": {
+          "name": "Đã đóng"
+        }
+      }
+    }
+  }
+}

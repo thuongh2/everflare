@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "PUT"
+  ],
+  "path": "/saas/admin/settings",
+  "access": "private"
+}

@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/chinh-sach/:slug", "name": "Policy" }

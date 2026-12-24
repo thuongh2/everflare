@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/oauth/:provider(google|facebook)", "name": "Social sign-in" }

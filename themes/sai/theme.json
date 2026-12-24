@@ -1,0 +1,461 @@
+{
+ "theme_name": "SẢI – giày thể thao",
+ "version": "1.0.0",
+ "widgets": [
+  {
+   "uuid": "9a24308c-fe75-43d8-a374-0f4a97d0adb6",
+   "type": "announcement_bar",
+   "name": "SẢI: thanh thông báo",
+   "settings": {
+    "backgroundColor": "#17171b",
+    "textColor": "#ffffff",
+    "delay": 5,
+    "announcements": [
+     {
+      "id": "a1",
+      "content": "Giao toàn quốc, trả tiền khi nhận hàng",
+      "link": null
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "7eaea94d-c19b-4b34-8a65-36d5076eb846",
+   "type": "basic_menu",
+   "name": "SẢI: menu chính",
+   "settings": {
+    "isMain": true,
+    "className": "",
+    "menus": [
+     {
+      "id": "790a8e45-0073-438f-9104-413e53bfa29f",
+      "uuid": "790a8e45-0073-438f-9104-413e53bfa29f",
+      "name": "Chạy bộ",
+      "url": "/chay-bo",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "774c8b46-6dc5-49b5-9001-0401110a74f8",
+      "uuid": "774c8b46-6dc5-49b5-9001-0401110a74f8",
+      "name": "Đường phố",
+      "url": "/duong-pho",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "886a0288-5f61-4068-90a0-e475a72508e7",
+      "uuid": "886a0288-5f61-4068-90a0-e475a72508e7",
+      "name": "Bóng rổ",
+      "url": "/bong-ro",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "19149793-c82b-4384-962f-fc2f0e87ae79",
+      "uuid": "19149793-c82b-4384-962f-fc2f0e87ae79",
+      "name": "Địa hình",
+      "url": "/dia-hinh",
+      "type": "custom",
+      "children": []
+     },
+     {
+      "id": "6f78c369-fabe-4da9-ad57-9d535286b087",
+      "uuid": "6f78c369-fabe-4da9-ad57-9d535286b087",
+      "name": "Chọn size",
+      "url": "/chon-size",
+      "type": "custom",
+      "children": []
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "a355172e-334e-4413-a753-55e69317b5c9",
+   "type": "simple_slider",
+   "name": "SẢI: banner đầu trang",
+   "settings": {
+    "slides": [
+     {
+      "id": "s1",
+      "image": "theme-asset:sample/hero.jpg",
+      "width": 2400,
+      "height": 1120,
+      "mobileImage": "theme-asset:sample/hero-mobile.jpg",
+      "mobileWidth": 1080,
+      "mobileHeight": 1760,
+      "headline": "Sải dài hơn hôm qua",
+      "subText": "Giày chạy, giày phố, giày sân. Chọn đúng size rồi ra đường.",
+      "buttonText": "Xem giày chạy",
+      "buttonLink": "/chay-bo",
+      "buttonStyle": "default",
+      "button2Text": "Đo chân chọn size",
+      "button2Link": "/chon-size",
+      "button2Style": "outline",
+      "contentPosition": "bl",
+      "overlayTint": "none",
+      "overlayOpacity": 0
+     }
+    ],
+    "autoplay": false,
+    "arrows": false,
+    "dots": false,
+    "arrowsStyle": "hidden",
+    "dotsStyle": "hidden",
+    "aspectRatio": "auto",
+    "defaultContentPosition": "bl",
+    "defaultOverlayTint": "none",
+    "defaultOverlayOpacity": 0
+   }
+  },
+  {
+   "uuid": "dc154d69-efb7-4d97-a4c3-22faa298797f",
+   "type": "collection_products",
+   "name": "SẢI: vừa lên kệ",
+   "settings": {
+    "collection": "store-ref:collection/code/moi-ve",
+    "count": 8,
+    "countPerRow": 4,
+    "heading": "Vừa lên kệ",
+    "subText": null,
+    "viewAllLink": null,
+    "viewAllLabel": null
+   }
+  },
+  {
+   "uuid": "731ec330-d968-4c31-9b8c-9723298c02ee",
+   "type": "category_mosaic",
+   "name": "SẢI: bốn môn",
+   "settings": {
+    "heading": "Bạn chơi trên mặt sân nào?",
+    "columns": 4,
+    "aspect": "portrait",
+    "layout": "uniform",
+    "labelPosition": "overlay",
+    "tiles": [
+     {
+      "id": "tchay-bo",
+      "image": "theme-asset:sample/tile-chay-bo.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1200,
+      "label": "Chạy bộ",
+      "link": "/chay-bo",
+      "newTab": false
+     },
+     {
+      "id": "tduong-pho",
+      "image": "theme-asset:sample/tile-duong-pho.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1200,
+      "label": "Đường phố",
+      "link": "/duong-pho",
+      "newTab": false
+     },
+     {
+      "id": "tbong-ro",
+      "image": "theme-asset:sample/tile-bong-ro.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1200,
+      "label": "Bóng rổ",
+      "link": "/bong-ro",
+      "newTab": false
+     },
+     {
+      "id": "tdia-hinh",
+      "image": "theme-asset:sample/tile-dia-hinh.jpg",
+      "imageAlt": "",
+      "imageWidth": 1200,
+      "imageHeight": 1200,
+      "label": "Địa hình",
+      "link": "/dia-hinh",
+      "newTab": false
+     }
+    ]
+   }
+  },
+  {
+   "uuid": "8465e7a7-e32b-4dce-8eee-b6a5e0034836",
+   "type": "collection_products",
+   "name": "SẢI: chạy bộ mỗi ngày",
+   "settings": {
+    "collection": "store-ref:collection/code/chay-moi-ngay",
+    "count": 4,
+    "countPerRow": 4,
+    "heading": "Chạy bộ mỗi ngày",
+    "subText": null,
+    "viewAllLink": "/chay-bo",
+    "viewAllLabel": "Xem tất cả"
+   }
+  },
+  {
+   "uuid": "c5e6748d-7051-40a6-95ad-94027398cff8",
+   "type": "split_feature",
+   "name": "SẢI: chọn size",
+   "settings": {
+    "image": "theme-asset:sample/do-chan.jpg",
+    "imageAlt": "Bàn chân đặt trên giấy, đo từ gót đến đầu ngón dài nhất",
+    "imagePosition": "right",
+    "width": 1400,
+    "height": 1050,
+    "eyebrow": null,
+    "heading": "Một tờ giấy, một cây thước, đúng size",
+    "body": "Vẽ chân lên giấy, đo từ gót đến đầu ngón dài nhất rồi tra bảng. Mất chừng hai phút, đỡ phải đổi hàng.",
+    "cta": {
+     "label": "Xem bảng size",
+     "url": "/chon-size",
+     "newTab": false,
+     "style": "primary"
+    },
+    "verticalAlign": "center",
+    "imageFit": "cover"
+   }
+  },
+  {
+   "uuid": "97b388c5-42da-4221-9414-3f058bd6d9f4",
+   "type": "faq_block",
+   "name": "SẢI: câu hỏi thường gặp",
+   "settings": {
+    "heading": "Hỏi trước khi mua",
+    "sections": [
+     {
+      "id": "f1",
+      "type": "faq",
+      "heading": null,
+      "items": [
+       {
+        "id": "q1",
+        "question": "Chân tôi nằm giữa hai size thì chọn size nào?",
+        "answer": "Chọn size lớn hơn. Giày thể thao cần dư khoảng 1 cm ở mũi khi bạn đứng thẳng."
+       },
+       {
+        "id": "q2",
+        "question": "Tôi trả tiền khi nhận hàng được không?",
+        "answer": "Được. Chọn “Thanh toán khi nhận hàng” ở bước thanh toán."
+       },
+       {
+        "id": "q3",
+        "question": "Phí giao hàng bao nhiêu?",
+        "answer": "Phí hiện ở bước giao hàng, trước khi bạn bấm đặt đơn."
+       },
+       {
+        "id": "q4",
+        "question": "Mang không vừa thì sao?",
+        "answer": "Xem điều kiện đổi size ở trang Đổi trả."
+       }
+      ]
+     }
+    ],
+    "maxWidth": "normal",
+    "allowMultipleOpen": false
+   }
+  },
+  {
+   "uuid": "08bf2bdc-9572-47ce-8286-62978890dad2",
+   "type": "footer_menu",
+   "name": "SẢI: menu cuối trang",
+   "settings": {
+    "columns": [
+     {
+      "id": "c-Mua giày",
+      "title": "Mua giày",
+      "links": [
+       {
+        "id": "Mua giày0",
+        "label": "Chạy bộ",
+        "url": "/chay-bo",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "Mua giày1",
+        "label": "Đường phố",
+        "url": "/duong-pho",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "Mua giày2",
+        "label": "Bóng rổ",
+        "url": "/bong-ro",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "Mua giày3",
+        "label": "Địa hình",
+        "url": "/dia-hinh",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     },
+     {
+      "id": "c-Hỗ trợ",
+      "title": "Hỗ trợ",
+      "links": [
+       {
+        "id": "Hỗ trợ0",
+        "label": "Chọn size",
+        "url": "/chon-size",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "Hỗ trợ1",
+        "label": "Giao hàng và thanh toán",
+        "url": "/giao-hang",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "Hỗ trợ2",
+        "label": "Đổi trả",
+        "url": "/doi-tra",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     },
+     {
+      "id": "c-Cửa hàng",
+      "title": "Cửa hàng",
+      "links": [
+       {
+        "id": "Cửa hàng0",
+        "label": "Về cửa hàng",
+        "url": "/ve-chung-toi",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "Cửa hàng1",
+        "label": "Tài khoản",
+        "url": "/account",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       },
+       {
+        "id": "Cửa hàng2",
+        "label": "Quyền riêng tư",
+        "url": "/account/privacy",
+        "kind": "custom",
+        "newTab": false,
+        "nofollow": false,
+        "noReferrer": false
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "placements": [
+  {
+   "uuid": "f4e595ea-b1ac-4110-9006-8ae2b0e17227",
+   "widget_instance_uuid": "9a24308c-fe75-43d8-a374-0f4a97d0adb6",
+   "route": "all",
+   "area": "headerTop",
+   "sort_order": 1
+  },
+  {
+   "uuid": "4afc957d-e308-4da5-aa60-5ebf327e48a0",
+   "widget_instance_uuid": "7eaea94d-c19b-4b34-8a65-36d5076eb846",
+   "route": "all",
+   "area": "headerMiddleLeft",
+   "sort_order": 1
+  },
+  {
+   "uuid": "bf6adbea-3cc4-4d58-bb13-ce48abe5d3f3",
+   "widget_instance_uuid": "a355172e-334e-4413-a753-55e69317b5c9",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 10
+  },
+  {
+   "uuid": "c903f864-163c-45c1-b96c-0cf190c05b4c",
+   "widget_instance_uuid": "dc154d69-efb7-4d97-a4c3-22faa298797f",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 20
+  },
+  {
+   "uuid": "c92b636a-4453-45fb-ae3d-051ff7d1b9df",
+   "widget_instance_uuid": "731ec330-d968-4c31-9b8c-9723298c02ee",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 30
+  },
+  {
+   "uuid": "df15b674-e23b-4d2a-a5cd-8184649f7de6",
+   "widget_instance_uuid": "8465e7a7-e32b-4dce-8eee-b6a5e0034836",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 40
+  },
+  {
+   "uuid": "90986ebf-d955-488f-97d2-fe04b56d6c4a",
+   "widget_instance_uuid": "c5e6748d-7051-40a6-95ad-94027398cff8",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 50
+  },
+  {
+   "uuid": "71972a47-730a-4b55-80f0-04c3c71832de",
+   "widget_instance_uuid": "97b388c5-42da-4221-9414-3f058bd6d9f4",
+   "route": "homepage",
+   "area": "content",
+   "sort_order": 60
+  },
+  {
+   "uuid": "d1778f54-8b12-4253-af6f-56acf898bf15",
+   "widget_instance_uuid": "08bf2bdc-9572-47ce-8286-62978890dad2",
+   "route": "all",
+   "area": "footerTop",
+   "sort_order": 20
+  }
+ ],
+ "assets": [
+  {
+   "path": "sample/hero.jpg"
+  },
+  {
+   "path": "sample/hero-mobile.jpg"
+  },
+  {
+   "path": "sample/do-chan.jpg"
+  },
+  {
+   "path": "sample/tile-chay-bo.jpg"
+  },
+  {
+   "path": "sample/tile-duong-pho.jpg"
+  },
+  {
+   "path": "sample/tile-bong-ro.jpg"
+  },
+  {
+   "path": "sample/tile-dia-hinh.jpg"
+  }
+ ]
+}

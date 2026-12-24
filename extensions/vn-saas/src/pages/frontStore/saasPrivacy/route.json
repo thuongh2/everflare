@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "GET"
+  ],
+  "path": "/account/privacy",
+  "name": "Privacy"
+}

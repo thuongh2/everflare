@@ -1,0 +1,1 @@
+{ "methods": ["GET"], "path": "/setting/einvoice", "name": "E-invoice settings" }

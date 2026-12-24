@@ -1,0 +1,8 @@
+{
+  "methods": [
+    "GET",
+    "POST"
+  ],
+  "path": "/saas/pay/ipn/:provider(payos|vnpay|momo|zalopay)",
+  "access": "public"
+}

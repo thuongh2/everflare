@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "GET"
+  ],
+  "path": "/saas/ai/conversations/:id",
+  "access": "public"
+}
