@@ -1,6 +1,8 @@
-# Cửa hàng EverShop cho Việt Nam, chạy trên Cloudflare Workers
+# Everflare
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/thuongh2/evershop-vn-saas)
+Cửa hàng EverShop cho Việt Nam, chạy trên Cloudflare Workers.
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/thuongh2/everflare)
 
 Bán hàng và bán gói thuê bao, thanh toán VietQR, payOS, VNPay, MoMo, ZaloPay, hóa đơn điện tử, thông báo Telegram và Zalo, workflow, trợ lý AI.
 
@@ -39,4 +41,6 @@ Mở http://localhost:3000. Xem [extensions/vn-saas/README.md](extensions/vn-saa
 
 ## Giấy phép
 
-GPL-3.0, theo EverShop.
+GPL-3.0, theo [EverShop](https://github.com/evershopcommerce/evershop). Xem [LICENSE](LICENSE).
+
+Everflare là dự án độc lập, dựa trên EverShop 2.4.0 và có chỉnh sửa; không thuộc và không được EverShop hay Cloudflare bảo trợ. Tên và logo của họ thuộc về chủ sở hữu tương ứng.
