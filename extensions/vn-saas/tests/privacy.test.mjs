@@ -109,9 +109,12 @@ test('settings: saved keys win over .env, secrets are never returned, empty goes
   await code(C.saveConfig({ xinvoiceSeries: 'abc' }), 'INVALID_INPUT');
 });
 
-test('stored role names expand to the current route list', () => {
-  assert.equal(A.routesFor('*'), '*');
-  assert.ok(A.routesFor('role:viewer').split(',').includes('saasAdminPlans'));
-  assert.ok(!A.routesFor('role:accountant').includes('saasAdminSettings'));
-  assert.equal(A.routesFor('role:made-up'), 'none');
+test('stored role names expand to the current route list', async () => {
+  assert.equal(await A.routesFor('*'), '*');
+  assert.ok((await A.routesFor('role:viewer')).split(',').includes('saasAdminPlans'));
+  assert.ok(!(await A.routesFor('role:accountant')).includes('saasAdminSettings'));
+  assert.equal(
+    (await A.routesFor('role:made-up')).split(',').filter(r => /^saasAdmin(?!Today|Ai|Mcp)/.test(r)).length,
+    0
+  );
 });

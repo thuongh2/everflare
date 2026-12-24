@@ -249,7 +249,7 @@ Quản trị viên:
 | Tiền cần kiểm tra | `GET /saas/admin/payments/review` |
 | Hóa đơn điện tử | `GET, POST /saas/admin/einvoices`, `GET, PUT /saas/admin/einvoices/:id`, `POST .../:id/issue`, `POST .../:id/skip` |
 | Yêu cầu xóa dữ liệu | `GET /saas/admin/deletions`, `POST /saas/admin/deletions/:id/process` |
-| Phân quyền | `PUT /saas/admin/users/:id/role`: `owner`, `accountant`, `support`, `viewer` |
+| Phân quyền | `GET, POST /saas/admin/users`, `PUT .../:id/role`, `PUT .../:id/active`, `POST .../:id/link`, `POST /saas/admin/roles`, `DELETE /saas/admin/roles/:key` |
 | Nhật ký | `GET /saas/admin/audit` |
 
 Ví dụ gói:
@@ -287,9 +287,18 @@ node --env-file=tenants/alpha.env packages/evershop/dist/bin/start/index.js   # 
 
 Script tạo database, quản trị viên và khóa bí mật riêng. Khi chạy thật, đặt mỗi tenant trong container riêng: thư mục `media` là chung nếu chạy cùng một thư mục. `cookieSecret` trong config cũng nên khác nhau.
 
+## Nhân viên và phân quyền
+
+Cài đặt → Nhân viên. Chủ cửa hàng thêm nhân viên, gửi link (dùng một lần, 3 ngày) để họ tự đặt mật khẩu, khóa tài khoản và tạo vai trò riêng bằng cách tích từng quyền.
+
+- Quyền nằm ở `src/services/access.js`: mỗi quyền mở trang nào, API nào. Trang hay API không có trong danh sách thì chỉ chủ cửa hàng dùng được.
+- Dữ liệu GraphQL được chặn ở `src/services/guardData.js`. Thứ không được xem trả về rỗng.
+- Cài đặt, khóa thanh toán, nhân viên, khóa API, webhook, workflow, nhập dữ liệu và tuân thủ luôn chỉ dành cho chủ cửa hàng.
+- Tài khoản tạo bằng `user:create` là "Chỉ xem", trừ tài khoản đầu tiên.
+
 ## Giới hạn cần biết
 
-- Phân quyền chặn thao tác qua API. Người có vai trò hạn chế vẫn xem được các trang quản trị.
+- Người chỉ có quyền xem vẫn thấy nút Lưu trên vài trang của EverShop; bấm vào thì máy chủ từ chối.
 - Nháp chỉ nằm trong cửa hàng, chưa gửi đi đâu cho đến khi có người bấm xuất. `einvoiceMode: "issue"` bỏ qua bước duyệt và phát hành hóa đơn thật ngay.
 - Giá đơn hàng được coi là đã gồm VAT. Thuế suất lấy từ nhóm thuế của sản phẩm, nếu không có thì từ `orderVatRate`, nếu vẫn trống thì phải chọn trên nháp.
 - Đơn hoàn tiền sau khi đã xuất cần hóa đơn điều chỉnh hoặc thay thế, làm trên Xinvoice.

@@ -1,7 +1,9 @@
 import { _ } from '@evershop/evershop/lib/locale/translate/_';
 import React from 'react';
+import { builtInRoles } from './perms.js';
 
 export const roleText = () => ({
+  warehouse: builtInRoles().warehouse,
   viewer: [_('View only'), _('Sales, orders, products, codes and e-invoices. Changes nothing.')],
   support: [_('Customer support'), _('View, and hand orders to the carrier.')],
   accountant: [_('Accountant'), _('View, and ask to record payments, refund and issue e-invoices.')],
@@ -9,7 +11,8 @@ export const roleText = () => ({
 });
 
 export function RolePicker({ roles, value, onChange, name }) {
-  const texts = roleText();
+  const known = roleText(),
+    same = [_('The same as my role'), _('Never more than you may do yourself.')];
   return (
     <fieldset>
       <legend className="mb-2 text-sm font-medium">{_('What the AI may do')}</legend>
@@ -28,8 +31,8 @@ export function RolePicker({ roles, value, onChange, name }) {
               onChange={() => onChange(r)}
             />
             <span>
-              <span className="block text-sm font-semibold">{texts[r][0]}</span>
-              <span className="block text-sm text-muted-foreground">{texts[r][1]}</span>
+              <span className="block text-sm font-semibold">{(known[r] ?? same)[0]}</span>
+              <span className="block text-sm text-muted-foreground">{(known[r] ?? same)[1]}</span>
             </span>
           </label>
         ))}

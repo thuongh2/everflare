@@ -88,7 +88,7 @@ export const adminTools = [
   {
     name: 'store_overview',
     label: 'Xem tổng quan',
-    route: 'saasAdminToday',
+    route: 'salestatistic',
     description: 'Sales today, yesterday and this month, work that is waiting, and products that are almost sold out.',
     parameters: obj({}),
     run: async () => {
@@ -108,7 +108,7 @@ export const adminTools = [
   {
     name: 'sales_report',
     label: 'Xem doanh số',
-    route: 'saasAdminToday',
+    route: 'salestatistic',
     description:
       'Sales for the last N days, by day, product or category. Canceled orders are left out. Amounts in VND.',
     parameters: obj({ days: int({ minimum: 1, maximum: 366 }), group_by: oneOf(['day', 'product', 'category']) }),
@@ -135,7 +135,7 @@ export const adminTools = [
   {
     name: 'find_orders',
     label: 'Tìm đơn hàng',
-    route: 'saasAdminToday',
+    route: 'listOrderShipments',
     description: 'Find orders, newest first. All filters are optional.',
     parameters: obj({
       text: opt(str({ description: 'Order number or part of the customer name' })),
@@ -182,7 +182,7 @@ export const adminTools = [
   {
     name: 'order_details',
     label: 'Xem chi tiết đơn',
-    route: 'saasAdminToday',
+    route: 'listOrderShipments',
     description:
       'Items, amounts and state of one order. Phone, email and street address are not available to you; the staff member sees them on the order page.',
     parameters: obj({ order_number: str() }),
@@ -224,7 +224,7 @@ export const adminTools = [
   {
     name: 'find_products',
     label: 'Tìm sản phẩm',
-    route: 'saasAdminToday',
+    route: 'variantSearch',
     description: 'Find products. Every colour and size is its own SKU with its own price and stock.',
     parameters: obj({
       text: opt(str({ description: 'Part of the name or SKU' })),
@@ -356,7 +356,7 @@ export const adminTools = [
   {
     name: 'list_coupons',
     label: 'Xem mã giảm giá',
-    route: 'saasAdminToday',
+    route: 'createCoupon',
     description: 'Discount codes with their rules and how often they were used.',
     parameters: obj({}),
     run: async () =>

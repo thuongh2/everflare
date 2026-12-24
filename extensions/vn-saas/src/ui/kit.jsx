@@ -18,6 +18,13 @@ const messages = () => ({
   Unauthorized: _('Your account may not do this. Ask an owner.'),
   ROLE_NOT_ALLOWED: _('Your role in this organization may not do this.'),
   SEAT_LIMIT_REACHED: _('This plan has no free seat. Upgrade the plan or remove a member.'),
+  STAFF_EXISTS: _('Somebody with this email is already on the staff.'),
+  STAFF_LOCKED: _('Unlock the account first.'),
+  NOT_YOURSELF: _('You cannot lock your own account.'),
+  ROLE_IN_USE: _('Somebody still has this role. Give them another one first.'),
+  ROLE_NAME_USED: _('Another role already has this name.'),
+  LINK_ENDED: _('This link has expired or was already used. Ask the owner for a new one.'),
+  WEAK_PASSWORD: _('The password must have 12 to 72 characters.'),
   LAST_OWNER: _('There must be at least one owner.'),
   PAY_FIRST: _('Pay the open invoice before changing plan.'),
   NEXT_PERIOD_PAID: _('The next period is already paid. Contact us to change this.'),
@@ -259,6 +266,9 @@ export const date = (d, time) =>
     : '';
 
 const looks = {
+  working: 'success',
+  invited: 'warning',
+  locked: 'destructive',
   active: 'success',
   done: 'success',
   waiting: 'warning',
@@ -285,6 +295,9 @@ const looks = {
 };
 const statusText = s =>
   ({
+    working: _('Working normally'),
+    invited: _('Has not chosen a password'),
+    locked: _('Locked'),
     todo: _('To do'),
     na: _('Does not apply'),
     waiting: _('Needs your approval'),

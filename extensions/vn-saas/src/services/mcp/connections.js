@@ -1,18 +1,16 @@
 import { fail, hash, integer, one, pool, rows, secret, settings, text, uuid } from '../../lib/core.js';
-import { ROLES, routesFor } from '../admin.js';
+import { both, routesOf } from '../access.js';
+import { accessOf } from '../admin.js';
 
 /** Which roles somebody may hand to an AI: never more than they have. */
-const BELOW = {
-  owner: ['viewer', 'support', 'accountant', 'owner'],
-  accountant: ['viewer', 'accountant'],
-  support: ['viewer', 'support'],
-  viewer: ['viewer']
-};
 export const roleName = stored => (stored === '*' ? 'owner' : String(stored).replace('role:', ''));
-export const rolesUnder = stored => BELOW[roleName(stored)] ?? [];
+export const rolesUnder = stored =>
+  stored === '*'
+    ? ['viewer', 'support', 'warehouse', 'accountant', 'owner']
+    : [...new Set(['viewer', roleName(stored)])];
 const stored = role => (role === 'owner' ? '*' : `role:${role}`);
 export const checkRole = (role, user) =>
-  Object.hasOwn(ROLES, role ?? '') && rolesUnder(user.roles).includes(role)
+  rolesUnder(user.roles).includes(role)
     ? role
     : fail(403, 'ROLE_TOO_HIGH', 'You cannot give more rights than you have');
 
@@ -23,19 +21,8 @@ export const staff = request => {
 };
 
 /** API routes both the person's present role and the role chosen for this connection allow. */
-export function routesBoth(userRoles, role) {
-  const a = routesFor(userRoles);
-  const b = routesFor(stored(role));
-  if (a === '*') return b;
-  if (b === '*') return a;
-  const mine = new Set(a.split(','));
-  return (
-    b
-      .split(',')
-      .filter(r => mine.has(r))
-      .join(',') || 'none'
-  );
-}
+export const routesBoth = async (userRoles, role) =>
+  routesOf(both(await accessOf(userRoles), await accessOf(stored(role))));
 export const mcpOn = () => settings().mcpEnabled === true;
 
 export const createConnection = (c, user, { name, role, kind, tokenHash = null, hint = null, days = null }) =>
@@ -76,7 +63,7 @@ async function live(where, value) {
     id: c.connection_id,
     name: c.name,
     role: c.role,
-    routes: routesBoth(c.user_roles, c.role),
+    routes: await routesBoth(c.user_roles, c.role),
     user: { admin_user_id: c.admin_user_id, uuid: c.user_uuid, email: c.email, full_name: c.full_name }
   };
 }

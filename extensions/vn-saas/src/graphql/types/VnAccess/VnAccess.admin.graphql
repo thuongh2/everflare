@@ -1,0 +1,4 @@
+extend type Query {
+  """ Addresses of admin pages the signed-in person may not open, so that links to them can be hidden. Empty for owners. """
+  vnClosedPages: [String!]!
+}

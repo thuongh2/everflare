@@ -1,4 +1,9 @@
-# Everflare
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo.svg" alt="Everflare" width="360">
+  </picture>
+</h1>
 
 Cửa hàng EverShop cho Việt Nam, chạy trên Cloudflare Workers.
 

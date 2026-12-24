@@ -161,7 +161,7 @@ test('ordinary work runs as the person, inside the role, and is written down', a
     (await use(key, 'sales_report', { days: 'x', group_by: 'day' }).catch(() => ({ isError: true }))).isError,
     true
   );
-  assert.equal(C.routesBoth('*', 'viewer').includes('updateCoupon'), false);
+  assert.equal((await C.routesBoth('*', 'viewer')).includes('updateCoupon'), false);
 });
 
 test('grave work waits for a person, runs once, and only what they read', async () => {

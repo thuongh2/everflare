@@ -63,7 +63,7 @@ before(async () => {
   const [v] = await q(
     `INSERT INTO admin_user (email, password, full_name, roles) VALUES ('ai-viewer@test.vn','x','V','role:viewer') RETURNING *`
   );
-  staff = { kind: 'admin', user: v, roles: routesFor('role:viewer'), cookie: 'asid=staff' };
+  staff = { kind: 'admin', user: v, roles: await routesFor('role:viewer'), cookie: 'asid=staff' };
   await q(`INSERT INTO "order" (order_number, status, cart_id, currency, customer_full_name, sub_total, sub_total_incl_tax, sub_total_with_discount, sub_total_with_discount_incl_tax, total_qty, tax_amount, tax_amount_before_discount, shipping_tax_amount, grand_total, payment_status, shipment_status)
     SELECT x, 'new', 1, 'VND', 'Chị Hoa', 500000, 500000, 500000, 500000, 1, 0, 0, 0, 500000, 'cod_pending', 'pending' FROM unnest(ARRAY['90001','90002','90003']) x`);
   for (const [sku, name, price, qty] of [

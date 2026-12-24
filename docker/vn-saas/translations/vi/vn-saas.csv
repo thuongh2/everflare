@@ -495,7 +495,7 @@ Subscriptions and data,Thuê bao và dữ liệu
 "Telegram, Zalo and message statistics","Telegram, Zalo và thống kê tin nhắn"
 "Model, key, who can use it and cost","Mô hình, khóa, ai được dùng và chi phí"
 Billing rules and how long data is kept,Quy tắc thu tiền và thời hạn lưu dữ liệu
-What each admin may change,Mỗi người quản trị được sửa những gì
+What each admin may change,"Tài khoản, vai trò và quyền"
 "Set up Xinvoice first, in Settings, E-invoices.","Hãy cài đặt Xinvoice trước, trong Cài đặt, mục Hóa đơn điện tử."
 "This email already has an account. Sign in once the way you usually do, and the two will be linked. Forgot the password? Reset it below.","Email này đã có tài khoản. Hãy đăng nhập một lần theo cách bạn vẫn dùng, hai tài khoản sẽ được nối với nhau. Quên mật khẩu thì đặt lại ở bên dưới."
 "Facebook did not share an email address, and an account needs one. Allow the email, or register with an email and password.","Facebook chưa cho biết email của bạn, mà tài khoản cần có email. Hãy cho phép chia sẻ email, hoặc đăng ký bằng email và mật khẩu."
@@ -1029,3 +1029,86 @@ Name customers see,Tên khách nhìn thấy
 "Latest changes and refused calls","Thay đổi và lần gọi bị từ chối gần đây"
 "Reads that went well are not listed. Kept for 90 days.","Không liệt kê các lần đọc thành công. Lưu 90 ngày."
 "Call","Lần gọi"
+Choose your password,Đặt mật khẩu
+Lock,Khóa
+Unlock,Mở khóa
+Unlock the account first.,Hãy mở khóa tài khoản trước.
+Change role,Sửa vai trò
+You cannot lock your own account.,Bạn không thể khóa tài khoản của chính mình.
+Save role,Lưu vai trò
+you,bạn
+You get a link to send. The person sees only the pages of their role.,Bạn nhận một đường link để gửi cho nhân viên. Họ chỉ thấy các trang thuộc vai trò của mình.
+Account locked,Đã khóa tài khoản
+Account unlocked,Đã mở khóa tài khoản
+The two passwords are not the same.,Hai mật khẩu không giống nhau.
+Has not chosen a password,Chưa đặt mật khẩu
+Send this link to ${email}. They choose their own password there.,Gửi link này cho ${email}. Họ tự đặt mật khẩu ở đó.
+New password,Mật khẩu mới
+Make a copy,Tạo bản sao
+The same as my role,Như vai trò của tôi
+Link to reset password,Link đặt lại mật khẩu
+Name of the role,Tên vai trò
+This link has expired or was already used. Ask the owner for a new one.,Link này đã hết hạn hoặc đã dùng. Hãy xin chủ cửa hàng link mới.
+"Choose a page from the menu. If you need this one for your work, ask the owner of the store to change your role in Settings, Staff.","Hãy chọn một trang trong menu. Nếu công việc cần trang này, hãy nhờ chủ cửa hàng đổi vai trò cho bạn ở Cài đặt, Nhân viên."
+Role saved,Đã lưu vai trò
+Somebody still has this role. Give them another one first.,Vẫn còn người giữ vai trò này. Hãy đổi vai trò cho họ trước.
+At least 12 characters,Ít nhất 12 ký tự
+Type it again,Nhập lại mật khẩu
+Working normally,Đang hoạt động
+Delete the role ${name}?,Xóa vai trò ${name}?
+"Settings, payment keys, staff, API keys, workflows, data import and compliance are always for owners only.","Cài đặt, khóa thanh toán, nhân viên, khóa API, workflow, nhập dữ liệu và tuân thủ luôn chỉ dành cho chủ cửa hàng."
+"It works once, for ${n} days. Anybody who has it can sign in as this person, so send it privately.","Link dùng được một lần, trong ${n} ngày. Ai có link đều vào được tài khoản này, nên hãy gửi riêng."
+A change applies at once to everybody who has the role.,Thay đổi có hiệu lực ngay với mọi người giữ vai trò.
+Locked,Đã khóa
+Never more than you may do yourself.,Không bao giờ hơn quyền của chính bạn.
+${name} (copy),${name} (bản sao)
+Save password,Lưu mật khẩu
+New role,Vai trò mới
+The password must have 12 to 72 characters.,Mật khẩu phải có từ 12 đến 72 ký tự.
+Roles,Vai trò
+Somebody with this email is already on the staff.,Đã có nhân viên dùng email này.
+Your password is set. Sign in with ${email}.,Đã đặt mật khẩu. Hãy đăng nhập bằng ${email}.
+Add staff,Thêm nhân viên
+Lock ${name}? They are signed out at once.,Khóa ${name}? Họ bị đăng xuất ngay.
+Go to the admin sign-in,Đến trang đăng nhập quản trị
+Your role does not include this page,Vai trò của bạn không có trang này
+Another role already has this name.,Đã có vai trò khác dùng tên này.
+No access,Không có quyền
+Sales and orders,Bán hàng
+Sales figures of the whole store,Doanh số của cả cửa hàng
+See orders,Xem đơn hàng
+"With name, phone and address of the customer","Có tên, số điện thoại, địa chỉ khách"
+"Confirm, pack and ship orders","Xác nhận, đóng gói, giao đơn"
+Cancel orders from the order page,Hủy đơn ở trang đơn hàng
+See warehouse and stock,Xem kho và tồn
+Receive goods and correct stock,"Nhập hàng, sửa số tồn"
+Money and invoices,Tiền và hóa đơn
+See payments,Xem thanh toán
+Confirm payments and settle COD,"Xác nhận thanh toán, đối soát COD"
+See e-invoices,Xem hóa đơn điện tử
+Correct and issue e-invoices,Sửa và xuất hóa đơn điện tử
+See products and categories,"Xem sản phẩm, danh mục"
+"Add and change products, prices and categories","Thêm, sửa sản phẩm, giá, danh mục"
+See customers,Xem khách hàng
+Change and delete customers,"Sửa, xóa khách hàng"
+Answer customer requests and messages,Trả lời yêu cầu và tin nhắn của khách
+Selling online,Bán hàng online
+Discount codes and landing pages,"Mã giảm giá, trang đích"
+"Pages, blog, widgets and page builder","Trang, blog, tiện ích, trình dựng trang"
+"Changes what every visitor sees, the home page included","Thay đổi những gì mọi khách nhìn thấy, kể cả trang chủ"
+See plans and subscriptions,Xem gói và thuê bao
+Change plans and end subscriptions,"Sửa gói, kết thúc thuê bao"
+"Everything, including settings, payment keys and staff","Mọi thứ, gồm cài đặt, khóa thanh toán và nhân viên"
+"Payments, refunds, COD and e-invoices","Thanh toán, hoàn tiền, COD, hóa đơn điện tử"
+Warehouse staff,Nhân viên kho
+"Confirm, pack and ship orders, and stock","Xác nhận, đóng gói, giao đơn và tồn kho"
+"Orders, shipping, customers and their requests","Đơn hàng, giao hàng, khách và yêu cầu của khách"
+"Sales, orders, stock, payments and invoices. Changes nothing.","Doanh số, đơn, tồn kho, thanh toán, hóa đơn. Không sửa gì."
+Store owner,Chủ cửa hàng
+Sign in to the admin,Đăng nhập quản trị
+Forgot your password? Ask the owner of the store for a link to reset it.,Quên mật khẩu? Hãy nhờ chủ cửa hàng gửi link đặt lại.
+About,Giới thiệu
+"Everflare is an independent project based on EverShop ${version}, with changes.","Everflare là dự án độc lập, dựa trên EverShop ${version} và có chỉnh sửa."
+"Free software under the GNU GPL version 3, without any warranty.","Phần mềm tự do theo giấy phép GNU GPL phiên bản 3, không kèm bảo hành."
+Source code,Mã nguồn
+Licence,Giấy phép

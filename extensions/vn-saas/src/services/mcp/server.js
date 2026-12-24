@@ -3,7 +3,7 @@ import { generateToken, TOKEN_TYPES } from '@evershop/evershop/lib/util/jwt';
 import { getSettingSync } from '@evershop/evershop/setting/services';
 import { createMcpHandler, fromJsonSchema, McpServer } from '@modelcontextprotocol/server';
 import { fail, one, pool, rows, uuid } from '../../lib/core.js';
-import { ROLES, routesFor } from '../admin.js';
+import { routesFor } from '../admin.js';
 import { adminTools } from '../ai/adminTools.js';
 import { storeApi } from '../ai/tools.js';
 import { WAIT_HOURS } from './approvals.js';
@@ -11,7 +11,7 @@ import { scope } from './connections.js';
 
 const PER_MINUTE = 120;
 const allowed = (tool, routes) => routes === '*' || routes.split(',').includes(tool.route);
-const reading = tool => ROLES.viewer.includes(tool.route);
+const reading = tool => /^(store_overview|sales_report|find_|order_details|list_)/.test(tool.name);
 /** Money, cancellations and legal documents. The rest of the tools with `risk` only ask for large changes. */
 const GRAVE = new Set(['mark_order_paid', 'cancel_order', 'refund_order', 'issue_einvoice']);
 export const approvalPage = () => `${getBaseUrl()}/admin/setting/mcp`;
@@ -153,7 +153,7 @@ export const mcpHandler = createMcpHandler(({ authInfo }) => serverFor(authInfo.
 /** ---------- Approvals, answered by a person in the admin ---------- */
 const labelOf = name => adminTools.find(t => t.name === name)?.label ?? name;
 export async function listApprovals(user) {
-  const mine = routesFor(user.roles);
+  const mine = await routesFor(user.roles);
   return (
     await rows(
       pool,
@@ -173,7 +173,7 @@ export async function answerApproval(user, cookie, id, body) {
       [uuid(id), scope(user)]
     )) ?? fail(409, 'AI_ALREADY_ANSWERED');
   const tool = adminTools.find(t => t.name === a.tool) ?? fail(409, 'AI_ALREADY_ANSWERED');
-  if (body.approve === true && !allowed(tool, routesFor(user.roles)))
+  if (body.approve === true && !allowed(tool, await routesFor(user.roles)))
     fail(403, 'NOT_ALLOWED', 'Your account may not do this. Ask an owner.');
   if (body.approve === true) {
     // The store may have changed since. What the person read must still be what happens.

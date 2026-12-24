@@ -22,8 +22,19 @@ const KEEP_MENU = `(window.vnKeepMenu = function () {
 })();
 addEventListener('pagehide', function () { try { sessionStorage.setItem('vn-menu-top', String(document.getElementById('admin-menu').scrollTop)); } catch (e) {} });`;
 
+/** Links (written with or without the domain) to pages this person's role does not include. The server refuses those pages too; this only keeps them out of sight. */
+function hide(closed) {
+  if (!closed?.length) return null;
+  // "#" is the media library in the menu, the only entry that is not a page.
+  const urls = closed.filter(u => u !== '#').map(u => `[href$=${JSON.stringify(u)}]`),
+    media = closed.includes('#') ? '.item-group > li:has(> a[href="#"]),' : '';
+  // The logo leads to the dashboard, which sends everybody to the first page they do have, so it stays.
+  const css = `${media}${urls.map(u => `a${u}:not(.header a),li:has(> a${u})`).join(',')},.root-nav-item:has(.root-label > a:is(${urls.join(',')})),.root-nav-item:has(.item-group a):not(:has(.item-group a:not(${[...urls, ...(media ? ['[href="#"]'] : [])].join(',')}))){display:none!important}`;
+  return <style dangerouslySetInnerHTML={{ __html: css.replaceAll('<', '') }} />;
+}
+
 /** Replaces EverShop's admin frame (same name). On small screens the menu slides in; every area keeps its id. */
-export default function AdminLayout() {
+export default function AdminLayout({ closed }) {
   const [open, setOpen] = React.useState(false);
   const toggle = React.useRef(null);
   const menu = React.useRef(null);
@@ -50,6 +61,7 @@ export default function AdminLayout() {
   }, [open]);
   return (
     <>
+      {hide(closed)}
       <div className="header">
         <button
           ref={toggle}
@@ -94,3 +106,4 @@ export default function AdminLayout() {
 }
 
 export const layout = { areaId: 'body', sortOrder: 10 };
+export const query = `query Query { closed: vnClosedPages }`;

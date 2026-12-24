@@ -1,12 +1,21 @@
+import { can } from './access.js';
 import { approvalsWaiting } from './mcp/approvals.js';
 import { fail, one, pool, rows } from '../lib/core.js';
 
 const VN = `'Asia/Ho_Chi_Minh'`;
 const LOW = 2;
+const TODO = {
+  'orders.view': ['ship', 'collect', 'transfers'],
+  'einvoices.view': ['einvoices'],
+  'payments.view': ['payments', 'refunds'],
+  requests: ['requests', 'deletions', 'messages'],
+  'products.view': ['low']
+};
 const RANGES = { 7: ['day', 7], 30: ['day', 30], 12: ['month', 12] };
 
 /** Dashboard: what needs doing, and sales by Vietnamese calendar day. Canceled orders never count as sales. */
-export async function today(range = '7') {
+export async function today(range = '7', access = { owner: true }) {
+  const may = right => can(access, right);
   const [unit, length] = RANGES[range] ?? fail(400, 'INVALID_INPUT', 'range must be 7, 30 or 12');
   // "pending" is an order whose online payment has not arrived: it is not a sale yet and must not be shipped.
   const sale = `o.status <> 'canceled' AND o.payment_status <> 'pending' AND o.currency = 'VND'`;
@@ -45,13 +54,23 @@ export async function today(range = '7') {
       WHERE p.status AND i.manage_stock AND i.qty <= ${LOW} ORDER BY i.qty, d.name, p.sku LIMIT 6`
     )
   ]);
-  todo.approvals = await approvalsWaiting();
+  todo.approvals = access.owner ? await approvalsWaiting() : 0;
+  for (const [right, keys] of Object.entries(TODO)) if (!may(right)) for (const k of keys) todo[k] = 0;
   // For the bell: only the times, because not every role may read what the customers wrote.
-  const asked = (
-    await rows(
-      pool,
-      `SELECT created_at AS at FROM vn_request WHERE status = 'new' UNION ALL SELECT requested_at FROM vn_deletion_request WHERE status = 'pending' ORDER BY 1 DESC LIMIT 20`
-    )
-  ).map(r => +r.at);
-  return { sales, unit, figures, todo, low, asked };
+  const asked = !may('requests')
+    ? []
+    : (
+        await rows(
+          pool,
+          `SELECT created_at AS at FROM vn_request WHERE status = 'new' UNION ALL SELECT requested_at FROM vn_deletion_request WHERE status = 'pending' ORDER BY 1 DESC LIMIT 20`
+        )
+      ).map(r => +r.at);
+  return {
+    sales: may('overview') ? sales : [],
+    unit,
+    figures: may('overview') ? figures : null,
+    todo,
+    low: may('products.view') ? low : [],
+    asked
+  };
 }

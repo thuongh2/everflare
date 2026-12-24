@@ -15,7 +15,9 @@ const QUIET = new Set([
   'vn_login_log',
   'vn_consent',
   'vn_api_key',
-  'vn_api_call'
+  'vn_api_call',
+  'vn_role',
+  'vn_staff_link'
 ]);
 const WRITE =
   /\binsert\s+into\s+"?(\w+)|\bupdate\s+(?:only\s+)?"?(\w+)"?\s+(?:(?:as\s+)?(?!set\b)\w+\s+)?set\b|\bdelete\s+from\s+"?(\w+)|\b(notify_add|flow_add)\s*\(/gi;

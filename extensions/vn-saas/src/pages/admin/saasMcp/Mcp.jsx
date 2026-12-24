@@ -226,7 +226,7 @@ export default function Mcp() {
                 </>
               )
             ],
-            [_('What the AI may do'), c => names[c.role]?.[0] ?? c.role],
+            [_('What the AI may do'), c => names[c.role]?.[0] ?? _('The same as my role')],
             [_('Signed in with'), c => (c.kind === 'key' ? `${_('Key')} …${c.hint}` : _('Sign-in'))],
             [_('Last used'), c => (c.lastUsedAt ? date(c.lastUsedAt, true) : _('Never'))],
             [_('Ends'), c => date(c.expiresAt)],

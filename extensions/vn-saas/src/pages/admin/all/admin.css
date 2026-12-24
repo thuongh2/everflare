@@ -58,8 +58,21 @@ body.admin {
   background: var(--shell);
   box-shadow: none;
 }
-.admin .header .logo svg path {
-  fill: var(--foreground);
+.admin .header .logo {
+  width: auto;
+}
+.admin .header .logo a {
+  display: block;
+  border-radius: 0.25rem;
+}
+.admin .header .logo .logo__name {
+  width: 8.75rem;
+  height: auto;
+}
+.admin .header .logo .logo__mark {
+  display: none;
+  width: 2.25rem;
+  height: auto;
 }
 .admin .admin-navigation {
   border: 0;
@@ -1024,4 +1037,130 @@ body.admin {
   .flow-split.no-then:not(.no-else) {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+@media (max-width: 900px) {
+  .admin .header .logo .logo__name {
+    display: none;
+  }
+  .admin .header .logo .logo__mark {
+    display: block;
+  }
+}
+
+/* ---------- Sign-in: the form on one side, a photo on the other ---------- */
+body.adminLogin .content-wrapper,
+body.adminLogin .content-wrapper .main-content {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+}
+body.adminLogin .content-wrapper .main-content {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+body.adminLogin .content-wrapper .main-content::before {
+  display: none;
+}
+body.adminLogin .content-wrapper .main-content > .main-content-inner {
+  display: grid;
+  grid-template: 1fr auto auto auto 1.25fr / minmax(26rem, 5fr) 7fr;
+  align-items: stretch;
+  justify-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.adminLogin .login-logo {
+  grid-area: 2 / 1;
+  width: min(22rem, 100% - 3rem);
+}
+.adminLogin .login-logo svg {
+  width: 11.5rem;
+  height: auto;
+}
+.adminLogin .login-logo h1 {
+  margin: 3rem 0 0;
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+body.adminLogin .admin-login-form {
+  grid-area: 3 / 1;
+  width: min(22rem, 100% - 3rem);
+  max-width: none;
+  padding: 1.75rem 0 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.admin-login-form > .mb-7 {
+  display: none;
+}
+body.adminLogin .admin-login-form .form-submit-button {
+  margin-top: 1.5rem;
+  padding-top: 0;
+  border: 0;
+}
+body.adminLogin .admin-login-form .form-submit-button button {
+  height: 2.875rem;
+  background: #24104f;
+  font-size: 0.9375rem;
+  text-transform: none;
+}
+body.adminLogin .admin-login-form .form-submit-button button:hover {
+  background: #3a1d78;
+}
+body.adminLogin .admin-login-form [data-slot='input-group'] {
+  height: 2.875rem;
+}
+.adminLogin .login-help {
+  grid-area: 4 / 1;
+  width: min(22rem, 100% - 3rem);
+  margin: 1.25rem 0 0;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.login-photo {
+  grid-area: 1 / 2 / -1 / 3;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: 100vh;
+  max-height: 100dvh;
+  position: sticky;
+  top: 0;
+  object-fit: cover;
+  object-position: 45% 62%;
+  background: #6f6a6b;
+}
+@media (max-width: 900px) {
+  body.adminLogin .content-wrapper .main-content > .main-content-inner {
+    grid-template: 13rem auto auto auto 1fr / 1fr;
+  }
+  .login-photo {
+    position: static;
+    object-position: 45% 50%;
+    grid-area: 1 / 1;
+  }
+  .adminLogin .login-logo {
+    margin-top: 2rem;
+  }
+  .adminLogin .login-logo h1 {
+    margin-top: 1.75rem;
+    font-size: 1.5rem;
+  }
+  .adminLogin .login-help {
+    margin-bottom: 6rem;
+  }
+}
+/* The footer is empty unless another extension puts something in it. */
+.admin .main-content > .footer:not(:has(.footer-left > *, .footer-right > *)) {
+  display: none;
 }
