@@ -1,6 +1,6 @@
 # Cửa hàng EverShop cho Việt Nam, chạy trên Cloudflare Workers
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/OWNER/REPO)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/thuongh2/evershop-vn-saas)
 
 Bán hàng và bán gói thuê bao, thanh toán VietQR, payOS, VNPay, MoMo, ZaloPay, hóa đơn điện tử, thông báo Telegram và Zalo, workflow, trợ lý AI.
 
