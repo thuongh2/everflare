@@ -35,7 +35,7 @@ Lần đầu nút sẽ mở trình duyệt để đăng nhập Cloudflare, rồi
 
 Câu trả lời được lưu trong `worker/.deploy/`, trong đó có địa chỉ database kèm mật khẩu. Thư mục này không vào git, chỉ tài khoản của bạn trên máy đọc được. Muốn nhập lại thì xóa file trong đó.
 
-**Chạy từ GitHub Actions (tùy chọn):** chép `worker/github-deploy.yml` vào `.github/workflows/deploy.yml` trong repository của bạn. Trong Settings, Environments, tạo `staging` và `production`. Mỗi cái có secret `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DATABASE_URL`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`; `production` thêm variable `STORE_DOMAIN`. Rồi vào Actions, Deploy, **Run workflow**. Cách này không tải bản sao lưu về, nên dựa vào lịch sử của Neon. Token tạo từ mẫu "Edit Cloudflare Workers", thêm hai quyền: Account, Hyperdrive, Edit và Zone, Zone, Read. Nên bật Required reviewers cho `production`.
+**Chạy từ GitHub Actions (tùy chọn):** chép `worker/github-deploy.yml` vào `.github/workflows/deploy.yml` trong repository của bạn. Trong Settings, Environments, tạo `staging` và `production`. Mỗi cái có secret `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DATABASE_URL`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`; `production` thêm variable `STORE_DOMAIN`. Muốn trang chủ là trang giới thiệu Everflare thì thêm variable `HOME_PAGE` là `everflare`. Rồi vào Actions, Deploy, **Run workflow**. Cách này không tải bản sao lưu về, nên dựa vào lịch sử của Neon. Token tạo từ mẫu "Edit Cloudflare Workers", thêm hai quyền: Account, Hyperdrive, Edit và Zone, Zone, Read. Nên bật Required reviewers cho `production`.
 
 Phần dưới là cách làm tay từng bước, chỉ cần khi nút gặp trục trặc.
 

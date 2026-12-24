@@ -44,6 +44,10 @@ docker compose up -d
 
 Mở http://localhost:3000. Xem [extensions/vn-saas/README.md](extensions/vn-saas/README.md).
 
+## Trang giới thiệu Everflare
+
+Mã nằm ở `landing/`. Muốn nó làm trang chủ thì đặt `HOME_PAGE=everflare`: với Docker, ghi vào `.env` rồi chạy `docker compose up -d --build`; với Cloudflare, thêm biến này trong Worker, Settings, Variables. Deploy bằng `worker/deploy.mjs` (hai file `Deploy ban thu`, `Deploy ban that`) thì lấy theo `.env`. Bỏ trống thì trang chủ là cửa hàng.
+
 ## Giấy phép
 
 GPL-3.0, theo [EverShop](https://github.com/evershopcommerce/evershop). Xem [LICENSE](LICENSE).

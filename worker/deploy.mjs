@@ -8,6 +8,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } 
 import path from 'node:path';
 import readline from 'node:readline/promises';
 import { Writable } from 'node:stream';
+import { parseEnv } from 'node:util';
 
 const HERE = import.meta.dirname,
   ROOT = path.dirname(HERE),
@@ -237,8 +238,13 @@ async function main() {
       );
     home = `https://${config.name}.${sub}.workers.dev`;
   }
-  config.vars = { ...config.vars, EVERSHOP_HOME_URL: home };
+  // The same .env as Docker decides what the home page is.
+  const envFile = path.join(ROOT, '.env');
+  const page =
+    process.env.HOME_PAGE ?? (existsSync(envFile) ? parseEnv(readFileSync(envFile, 'utf8')).HOME_PAGE : '') ?? '';
+  config.vars = { ...config.vars, EVERSHOP_HOME_URL: home, ...(page && { HOME_PAGE: page }) };
   console.log(`Địa chỉ: ${home}`);
+  console.log(`Trang chủ: ${page === 'everflare' ? 'trang giới thiệu Everflare' : 'cửa hàng'}`);
   const { default: pg } = await import('pg');
   const client = new pg.Client({
     connectionString: db.url.replace(/([?&])sslmode=[^&]*&?/, '$1').replace(/[?&]$/, ''),

@@ -19,6 +19,8 @@ COPY --chown=node:node extensions/vn-saas ./extensions/vn-saas
 # The practice software of the kip theme. Only that theme switches it on.
 COPY --chown=node:node extensions/kip-demo ./extensions/kip-demo
 COPY --chown=node:node themes/${THEME} ./themes/${THEME}
+# Shown as the home page when HOME_PAGE=everflare.
+COPY --chown=node:node landing ./landing
 RUN sed -i "s/\"theme\": \"sai\"/\"theme\": \"${THEME}\"/" config/default.json \
   && if [ "$THEME" = kip ]; then sed -i "/\"name\": \"kip-demo\"/,/}/ s/\"enabled\": false/\"enabled\": true/" config/default.json; fi
 # media and data become volumes; creating them here gives the volumes the right owner.

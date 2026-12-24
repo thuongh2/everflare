@@ -35,4 +35,5 @@ jobs:
           ADMIN_EMAIL: ${{ secrets.ADMIN_EMAIL }}
           ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
           STORE_DOMAIN: ${{ vars.STORE_DOMAIN }}
+          HOME_PAGE: ${{ vars.HOME_PAGE }}
           REPLACE_WEBSITE: ${{ vars.REPLACE_WEBSITE }}

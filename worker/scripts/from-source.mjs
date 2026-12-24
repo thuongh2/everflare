@@ -33,6 +33,7 @@ writeFileSync(
 copy(path.join(DOCKER, 'translations'), 'translations');
 copy(path.join(ROOT, 'extensions/vn-saas'), 'extensions/vn-saas');
 copy(path.join(ROOT, 'themes', theme), `themes/${theme}`);
+copy(path.join(ROOT, 'landing'), 'landing');
 run('node', 'extensions/vn-saas/scripts/build.mjs');
 run('node', 'extensions/vn-saas/scripts/build.mjs', `themes/${theme}`);
 run('npm', 'run', 'build');
