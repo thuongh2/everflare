@@ -35,7 +35,8 @@ const NEXT = {
   shipped: ['in_transit', 'out_for_delivery', 'delivered'],
   in_transit: ['out_for_delivery', 'delivered'],
   out_for_delivery: ['delivered', 'attempt_fail'],
-  attempt_fail: ['out_for_delivery', 'returned']
+  attempt_fail: ['out_for_delivery', 'returned'],
+  returned: ['returned'] // again, when putting the goods back failed; `giveBack` lets it through only then
 };
 const WHY = {
   receive: 'Nhập hàng',
@@ -115,7 +116,10 @@ export async function board(step = 'confirm') {
         ...o.parcel,
         carrier: carriers.find(c => c.code === o.parcel.carrier)?.name ?? o.parcel.carrier,
         label: PARCEL[o.parcel.status] ?? o.parcel.status,
-        next: (NEXT[o.parcel.status] ?? []).map(s => [s, PARCEL[s]])
+        next: (((o.parcel.status !== 'returned' || o.step === 'sent') && NEXT[o.parcel.status]) || []).map(s => [
+          s,
+          PARCEL[s]
+        ])
       }
     }))
   };

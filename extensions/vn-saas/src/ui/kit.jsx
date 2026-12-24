@@ -93,7 +93,7 @@ export async function api(method, path, body) {
   });
 }
 
-/** Load a list; `reload` refreshes it without hiding what is on screen. */
+/** Load a list; `reload` refreshes it without hiding what is on screen, also when it fails: then `error` comes with the old data. */
 export function useLoad(path) {
   const [state, set] = React.useState({ data: null, error: null });
   const latest = React.useRef(path);
@@ -104,7 +104,7 @@ export function useLoad(path) {
       const data = await api('GET', path);
       if (latest.current === path) set({ data, error: null });
     } catch (error) {
-      if (latest.current === path) set({ data: null, error });
+      if (latest.current === path) set(s => ({ data: s.data, error }));
     }
   }, [path]);
   React.useEffect(() => {
@@ -357,16 +357,16 @@ export function Panel({ title, note, actions, children }) {
 }
 /** `columns`: [heading, row => cell]. */
 export function List({ from, columns, empty, rowKey = r => r.id }) {
-  if (from.error)
-    return (
-      <p role="alert" className="text-sm text-destructive">
-        {from.error.message}
-      </p>
-    );
-  if (!from.data) return <p className="text-sm text-muted-foreground">{_('Loading…')}</p>;
-  if (!from.data.length) return <p className="text-sm text-muted-foreground">{empty}</p>;
+  const problem = from.error && (
+    <p role="alert" className="text-sm text-destructive">
+      {from.error.message}
+    </p>
+  );
+  if (!from.data) return problem || <p className="text-sm text-muted-foreground">{_('Loading…')}</p>;
+  if (!from.data.length) return problem || <p className="text-sm text-muted-foreground">{empty}</p>;
   return (
     <div className="overflow-x-auto">
+      {problem}
       <table className="w-full text-left text-sm">
         <thead>
           <tr className="border-b border-border text-muted-foreground">

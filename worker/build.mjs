@@ -35,7 +35,7 @@ const names = [],
 const roots = [path.join(CORE, 'modules'), ...extensions];
 const NEVER = /\/components\/|\/pages\/.*\/[A-Z][^/]*\.js$/; // React parts: already inside the page bundles
 const RUN =
-  /\/(bootstrap\.js|services\/due\.js|services\/buildSchema\.js|subscribers\/[^/]+\/[^/]+\.js|migration\/[^/]+\.js|crons\/[^/]+\.js|graphql\/types\/.*\.resolvers\.js|(pages\/(admin|frontStore)\/[^/]+|pages\/global|api\/[^/]+)\/[^/]+\.js)$/;
+  /\/(bootstrap\.js|services\/due\.js|services\/(buildSchema|getRequestSchema)\.js|subscribers\/[^/]+\/[^/]+\.js|migration\/[^/]+\.js|crons\/[^/]+\.js|graphql\/types\/.*\.resolvers\.js|(pages\/(admin|frontStore)\/[^/]+|pages\/global|api\/[^/]+)\/[^/]+\.js)$/;
 for (const root of roots)
   for (const f of walk(root)) {
     names.push(virtual(f));

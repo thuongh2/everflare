@@ -220,6 +220,32 @@ test('upgrade is prorated and starts when paid; downgrade waits for the next per
   assert.equal((await status(id)).plan, 'basic');
 });
 
+test('no renewal at the old price while an upgrade waits for its money', async () => {
+  for (const paid of [true, false]) {
+    const { id } = await newOrg();
+    await S.subscribe(id, 'basic', T0);
+    await pay(id, T0);
+    const { periodEnd } = await status(id);
+    const late = new Date(+periodEnd - 3 * 86400e3);
+    await S.advanceAll(late); // the renewal at the old price is already there
+    await S.changePlan(id, 'pro', late);
+    await S.advanceAll(new Date(+late + 3600e3));
+    const kinds = async () => (await S.summary(pool, id)).openInvoices.map(i => [i.kind, i.subtotal]);
+    assert.deepEqual(
+      (await kinds()).map(k => k[0]),
+      ['upgrade']
+    );
+    if (paid) {
+      await pay(id, late, 'upgrade');
+      assert.deepEqual(await kinds(), [['period', 900000]]);
+    } else {
+      await S.advanceAll(periodEnd);
+      assert.deepEqual(await kinds(), [['period', 300000]]);
+      assert.equal((await status(id)).plan, 'basic');
+    }
+  }
+});
+
 test('free plan needs no payment and can be upgraded', async () => {
   const { id } = await newOrg();
   assert.equal((await S.subscribe(id, 'free', T0)).subscription.status, 'active');
@@ -441,7 +467,7 @@ test('Product orders: paid once -> one draft; VAT inside the price adds up; refu
 
 test('Dashboard: Vietnamese calendar days, canceled orders left out, only real work listed', async () => {
   const { today } = await import('../dist/services/today.js');
-  const base = await today('7');
+  const base = await today('7', { owner: true });
   const add = (n, total, at, status, ship, pay) =>
     q(
       `INSERT INTO "order" (order_number, status, cart_id, currency, sub_total, sub_total_incl_tax, sub_total_with_discount, sub_total_with_discount_incl_tax, total_qty, tax_amount,
@@ -452,7 +478,7 @@ test('Dashboard: Vietnamese calendar days, canceled orders left out, only real w
   await add('30002', 300, '-1 min', 'completed', 'delivered', 'cod_captured');
   await add('30003', 900, '0 min', 'canceled', 'pending', 'canceled');
   await add('30004', 200, '-2 days', 'processing', 'delivered', 'cod_pending');
-  const d = await today('7');
+  const d = await today('7', { owner: true });
   const diff = k => d.sales.at(k).total - base.sales.at(k).total;
   assert.equal(d.sales.length, 7);
   assert.deepEqual([diff(-1), diff(-2), diff(-3)], [500, 300, 200]);
@@ -465,6 +491,6 @@ test('Dashboard: Vietnamese calendar days, canceled orders left out, only real w
     [500, 1, 300]
   );
   assert.deepEqual([d.todo.ship - base.todo.ship, d.todo.collect - base.todo.collect], [1, 1]);
-  assert.equal((await today('12')).sales.length, 12);
-  await code(today('9'), 'INVALID_INPUT');
+  assert.equal((await today('12', { owner: true })).sales.length, 12);
+  await code(today('9', { owner: true }), 'INVALID_INPUT');
 });

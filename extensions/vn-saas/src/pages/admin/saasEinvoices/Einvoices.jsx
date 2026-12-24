@@ -48,7 +48,7 @@ function Review({ id, close, changed }) {
     }, 5000);
     return () => clearInterval(t);
   }, [moving]);
-  if (loaded.error)
+  if (loaded.error && !loaded.data)
     return (
       <Panel title={_('Invoice')}>
         <p role="alert" className="text-sm text-destructive">

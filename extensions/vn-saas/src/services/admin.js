@@ -2,6 +2,7 @@ import { randomBytes } from 'node:crypto';
 import { createUnusablePasswordHash, hashPassword } from '@evershop/evershop/lib/util/passwordHelper';
 import { getBaseUrl } from '@evershop/evershop/lib/util/getBaseUrl';
 import { email as asEmail, fail, hash, one, pool, rows, secret, text, tx, uuid } from '../lib/core.js';
+import { revokeAll } from './mcp/connections.js';
 import { accessFrom, NOBODY, PERMS, ROLES, routesOf } from './access.js';
 
 export { ROLES };
@@ -44,10 +45,11 @@ const change = (id, work) =>
     await c.query('LOCK TABLE admin_user IN SHARE ROW EXCLUSIVE MODE');
     return work(c, (await one(c, 'SELECT * FROM admin_user WHERE uuid = $1', [uuid(id)])) ?? fail(404, 'NOT_FOUND'));
   });
-/** Ends every session, and every token given before now. */
+/** Ends every session, every token given before now, and every AI connection. */
 const signOut = async (c, id) => {
   await c.query(`DELETE FROM session WHERE sess->>'userID' = $1::text`, [id]);
   await c.query('UPDATE admin_user SET vn_tokens_from = now() WHERE admin_user_id = $1', [id]);
+  await revokeAll(c, id);
 };
 async function newLink(c, user) {
   const token = secret('');

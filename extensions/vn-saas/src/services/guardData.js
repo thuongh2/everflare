@@ -80,14 +80,17 @@ export function protect(schema) {
   return schema;
 }
 
-let ready;
-/** Every admin request waits for this, so no query can run before the checks are in place. */
-export const guardData = () =>
-  (ready ??= import(pathToFileURL(path.join(CONSTANTS.MODULESPATH, 'graphql/services/buildSchema.js')).href)
-    .then(m => {
-      protect(m.default);
-    })
-    .catch(e => {
-      ready = undefined;
-      throw e;
-    }));
+const core = file => import(pathToFileURL(path.join(CONSTANTS.MODULESPATH, 'graphql/services', file)).href);
+const done = new WeakSet();
+/**
+ * Every admin request waits for this, so no query can run before the checks are in place. A page gives its request: in
+ * development EverShop builds a new schema for each one. The GraphQL address always uses the first schema.
+ */
+export async function guardData(request) {
+  const schema = request
+    ? await (await core('getRequestSchema.js')).getRequestSchema(request)
+    : (await core('buildSchema.js')).default;
+  if (done.has(schema)) return;
+  done.add(schema);
+  protect(schema);
+}

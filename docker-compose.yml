@@ -61,8 +61,9 @@ services:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
       POSTGRES_DB: postgres
+    # Only this computer can reach the database; the app uses the Docker network.
     ports:
-      - "${DB_PORT:-5432}:5432"
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
     healthcheck:
       # -h: during the first start Postgres runs setup on a socket only and is not ready yet.
       test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]

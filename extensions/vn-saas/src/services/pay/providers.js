@@ -232,6 +232,9 @@ const momo = {
     // MoMo never got the request, for example because the connection broke.
     if (Number(d.resultCode) === 42)
       return { state: Date.now() - at > 600e3 ? 'failed' : 'sending', message: d.message };
+    // Any other code is about this question, not about the money: calling it failed would let staff refund twice.
+    if (Number(d.resultCode) !== 0 && !MOMO_FAILED.includes(Number(d.resultCode)))
+      return { ...momoRefund(d), state: 'sending' };
     return momoRefund(d);
   },
   async test() {
@@ -261,6 +264,8 @@ const zaloClient = () => {
     openApiHost: process.env.ZALOPAY_URL || undefined
   });
 };
+/** Wrong keys or a busy ZaloPay say nothing about the money. */
+const ZALO_UNCLEAR = [-401, -402, -429, -500, -999];
 const zaloPaid = d => [{ reference: String(d.zp_trans_id), amount: Number(d.amount), at: when(Number(d.server_time)) }];
 const zalopay = {
   code: 'zalopay',
@@ -291,9 +296,7 @@ const zalopay = {
     const d = await inTime('ZaloPay', zaloClient().queryDr({ app_trans_id: link.ref }));
     if (d.isSuccess) return { state: 'paid', final: true, payments: zaloPaid(d) };
     if (d.isProcessing) return { state: 'open', payments: [] };
-    // Wrong keys or a busy ZaloPay say nothing about the money.
-    if ([-401, -402, -429, -500, -999].includes(Number(d.sub_return_code)))
-      refused('ZaloPay', `${d.message} (${d.sub_return_code})`);
+    if (ZALO_UNCLEAR.includes(Number(d.sub_return_code))) refused('ZaloPay', `${d.message} (${d.sub_return_code})`);
     return { state: 'failed', final: Number(d.sub_return_code) === -54, payments: [], message: d.message };
   },
   read({ body }) {
@@ -324,7 +327,7 @@ const zalopay = {
       d.isProcessing ||
       [-1, -16].includes(Number(d.sub_return_code)) ||
       (Number(d.sub_return_code) === -101 && Date.now() - at < 600e3) ||
-      [-429, -500, -999].includes(Number(d.sub_return_code));
+      ZALO_UNCLEAR.includes(Number(d.sub_return_code));
     return { state: waiting ? 'sending' : 'failed', message: `${d.message} (${d.sub_return_code})` };
   },
   async test() {

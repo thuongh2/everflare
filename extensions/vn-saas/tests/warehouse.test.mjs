@@ -3,7 +3,8 @@ import { after, before, test } from 'node:test';
 import { cleanup, pool } from './setup.mjs';
 
 process.env.VN_DEMO = 'true';
-const { CANONICAL_SHIPMENT_STATUSES, registerShipmentStatus } = await import('@evershop/evershop/oms/services');
+const { cancelOrder, CANONICAL_SHIPMENT_STATUSES, registerShipmentStatus } =
+  await import('@evershop/evershop/oms/services');
 const W = await import('../dist/services/warehouse.js');
 const Demo = await import('../dist/services/demo.js');
 const { LABELS, usable } = await import('../dist/services/pay/providers.js');
@@ -148,6 +149,52 @@ test('a parcel that comes back returns to stock once', async () => {
     assert.equal(await stepOf(o), 'returned');
     assert.equal(done.find(d => d.status === 'fulfilled').value.refund, method === 'momo');
   }
+});
+test('a return that fails half-way can be done again', async () => {
+  for (const [method, payment] of [
+    ['cod', 'cod_pending'],
+    ['momo', 'momo_captured']
+  ]) {
+    const o = await order({ method, payment });
+    const before_ = await qty();
+    const h = await toRoad(o);
+    await W.moveParcel(h.uuid, 'out_for_delivery', null, ME);
+    await W.moveParcel(h.uuid, 'attempt_fail', 'Khách từ chối', ME);
+    await q(`CREATE FUNCTION broken() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN RAISE EXCEPTION 'broken'; END $$`);
+    await q('CREATE TRIGGER broken BEFORE UPDATE ON product_inventory FOR EACH ROW EXECUTE FUNCTION broken()');
+    await assert.rejects(W.moveParcel(h.uuid, 'returned', null, ME));
+    await q('DROP FUNCTION broken CASCADE');
+    assert.equal(await stepOf(o), 'sent');
+    assert.equal(await qty(), before_);
+    await W.moveParcel(h.uuid, 'returned', null, ME);
+    assert.equal(await stepOf(o), 'returned');
+    assert.equal(await qty(), before_ + 2);
+    await code(W.moveParcel(h.uuid, 'returned', null, ME), 'STEP_CHANGED');
+    assert.equal(await qty(), before_ + 2);
+  }
+});
+test('canceling twice gives the stock back once, and never cancels an order that was just paid', async () => {
+  const o = await order();
+  const before_ = await qty();
+  const two = await Promise.allSettled([cancelOrder(o.uuid, 'x'), cancelOrder(o.uuid, 'x')]);
+  assert.equal(two.filter(r => r.status === 'fulfilled').length, 1);
+  await assert.rejects(cancelOrder(o.uuid, 'x'));
+  assert.equal(await qty(), before_ + 2);
+  const p = await order({ method: 'momo', payment: 'pending' });
+  const held = await qty();
+  const c = await pool.connect();
+  await c.query('BEGIN');
+  await c.query(`UPDATE "order" SET payment_status = 'momo_captured' WHERE order_id = $1`, [p.order_id]);
+  const canceling = assert.rejects(cancelOrder(p.uuid, 'x'), /has changed/);
+  await new Promise(r => {
+    setTimeout(r, 300);
+  });
+  await c.query('COMMIT');
+  c.release();
+  await canceling;
+  const [now] = await q('SELECT payment_status FROM "order" WHERE order_id = $1', [p.order_id]);
+  assert.equal(now.payment_status, 'momo_captured');
+  assert.equal(await qty(), held);
 });
 test('unpaid orders wait, canceled orders leave the queue', async () => {
   const bank = await order({ method: 'bank_transfer', payment: 'bank_transfer_pending' });

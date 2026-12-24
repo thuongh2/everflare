@@ -281,6 +281,7 @@ export async function startGateways({ port = 0, host = '127.0.0.1' } = {}) {
       return refund(b.orderId, b.amount, {
         done: { resultCode: 0, message: 'Thành công.', transId: 555 },
         wait: { resultCode: 7002, message: 'Đang được xử lý bởi nhà cung cấp.' },
+        unclear: { resultCode: 7002, message: 'Đang được xử lý bởi nhà cung cấp.' },
         no: { resultCode: 1081, message: 'Giao dịch hoàn tiền bị từ chối.' }
       });
     },
@@ -289,6 +290,7 @@ export async function startGateways({ port = 0, host = '127.0.0.1' } = {}) {
         undefined: { resultCode: 42, message: 'không tìm thấy' },
         done: { resultCode: 0, message: 'Thành công.', transId: 556 },
         wait: { resultCode: 7002, message: 'Đang xử lý' },
+        unclear: { resultCode: 11, message: 'Truy cập bị từ chối' },
         no: { resultCode: 1080, message: 'Hoàn tiền thất bại' }
       })[G.refunds.get(b.orderId)?.state],
     'POST /v2/create': b => {
@@ -351,6 +353,7 @@ export async function startGateways({ port = 0, host = '127.0.0.1' } = {}) {
       return refund(b.m_refund_id, Number(b.amount), {
         done: { return_code: 1, return_message: 'ok', refund_id: 777 },
         wait: { return_code: 3, return_message: 'Đang xử lý', refund_id: 777 },
+        unclear: { return_code: 3, return_message: 'Đang xử lý', refund_id: 777 },
         no: { return_code: 2, sub_return_code: -13, return_message: 'Quá hạn hoàn tiền' }
       });
     },
@@ -359,6 +362,7 @@ export async function startGateways({ port = 0, host = '127.0.0.1' } = {}) {
         undefined: { return_code: 2, sub_return_code: -101 },
         done: { return_code: 1 },
         wait: { return_code: 3, return_message: 'Đang xử lý' },
+        unclear: { return_code: 2, sub_return_code: -401 },
         no: { return_code: 2, sub_return_code: -2 }
       })[G.refunds.get(b.m_refund_id)?.state],
     'POST /merchant_webapi/api/transaction': b => {

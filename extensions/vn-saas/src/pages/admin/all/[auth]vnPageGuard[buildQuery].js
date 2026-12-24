@@ -7,7 +7,7 @@ import { guardData } from '../../../services/guardData.js';
 /** Opens an admin page only for a role that includes it. The menu hides the others, but an address can be typed. */
 export default async (request, response, next) => {
   try {
-    await guardData();
+    await guardData(request);
     const user = request.locals?.user;
     if (user) {
       const access = await accessOf(user.roles);

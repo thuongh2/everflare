@@ -14,7 +14,7 @@ const TODO = {
 const RANGES = { 7: ['day', 7], 30: ['day', 30], 12: ['month', 12] };
 
 /** Dashboard: what needs doing, and sales by Vietnamese calendar day. Canceled orders never count as sales. */
-export async function today(range = '7', access = { owner: true }) {
+export async function today(range = '7', access) {
   const may = right => can(access, right);
   const [unit, length] = RANGES[range] ?? fail(400, 'INVALID_INPUT', 'range must be 7, 30 or 12');
   // "pending" is an order whose online payment has not arrived: it is not a sale yet and must not be shipped.
@@ -54,7 +54,7 @@ export async function today(range = '7', access = { owner: true }) {
       WHERE p.status AND i.manage_stock AND i.qty <= ${LOW} ORDER BY i.qty, d.name, p.sku LIMIT 6`
     )
   ]);
-  todo.approvals = access.owner ? await approvalsWaiting() : 0;
+  todo.approvals = access?.owner ? await approvalsWaiting() : 0;
   for (const [right, keys] of Object.entries(TODO)) if (!may(right)) for (const k of keys) todo[k] = 0;
   // For the bell: only the times, because not every role may read what the customers wrote.
   const asked = !may('requests')

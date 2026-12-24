@@ -12,6 +12,7 @@ Object.assign(process.env, {
 });
 const HOME = `http://localhost:${PORT}`;
 const { saveConfig } = await import('../dist/services/config.js');
+const A = await import('../dist/services/admin.js');
 const C = await import('../dist/services/mcp/connections.js');
 const S = await import('../dist/services/mcp/server.js');
 const O = await import('../dist/services/mcp/oauth.js');
@@ -387,4 +388,22 @@ test('clean-up keeps what is in use', async () => {
   await S.forgetOldMcp();
   assert.equal((await rpc(key, 'tools/list')).status, 200);
   assert.ok((await q(`SELECT 1 FROM mcp_oauth WHERE model = 'Keys'`)).length);
+});
+
+test('a new password or a locked account ends the AI connections of that person only', async () => {
+  const lan = await admin('lan@test.vn', 'role:support');
+  const make = u => C.createKey(u, { name: 'k', role: 'support', days: 30 }).then(k => k.key);
+  const status = async key => (await rpc(key, 'tools/list')).status;
+  const other = await make(helper);
+  const first = await make(lan);
+  assert.equal(await status(first), 200);
+  const { link } = await A.staffLink(lan.uuid);
+  assert.equal(await status(first), 200, 'the link alone changes nothing');
+  await A.joinStaff({ token: link.split('#')[1], password: 'a-long-password-1' });
+  assert.equal(await status(first), 401);
+  const second = await make(lan);
+  await A.setStaffActive(owner, lan.uuid, false);
+  await A.setStaffActive(owner, lan.uuid, true);
+  assert.equal(await status(second), 401, 'unlocking does not bring the key back');
+  assert.equal(await status(other), 200);
 });

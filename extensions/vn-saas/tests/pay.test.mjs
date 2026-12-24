@@ -381,6 +381,26 @@ test('refunds that take time, or whose answer is lost, are finished by the cron'
   assert.equal((await read(v)).payment_status, 'vnpay_refunded');
 });
 
+test('a refund the gateway will not talk about stays open, so nobody refunds twice', async () => {
+  for (const p of ['momo', 'zalopay']) {
+    const o = await order({ method: p });
+    const l = await start(o, p);
+    G.pay(l.ref);
+    await deliver(l);
+    G.refundMode = 'unclear';
+    const asked = G.refundCalls;
+    await code(refundOrder(o.uuid, 500000), 'REFUND_RUNNING');
+    await q(`UPDATE saas_refund SET created_at = now() - interval '1 hour' WHERE status = 'sending'`);
+    await R.reconcileRefunds(boom);
+    await code(refundOrder(o.uuid, 500000), 'REFUND_RUNNING');
+    assert.equal(G.refundCalls - asked, 1, p);
+    for (const r of G.refunds.values()) r.state = 'done';
+    await R.reconcileRefunds(boom);
+    assert.equal((await read(o)).payment_status, `${p}_refunded`);
+  }
+  G.refundMode = 'done';
+});
+
 test('unpaid orders go back to stock, but not while money may still come', async () => {
   const old = await order({ age: 90 });
   const fresh = await order({ age: 30 });

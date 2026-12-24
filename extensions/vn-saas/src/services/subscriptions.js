@@ -35,6 +35,11 @@ const nextInvoice = (c, sub) =>
     [sub.subscription_id, sub.current_period_end]
   );
 
+const openUpgrade = (c, sub) =>
+  one(c, `SELECT 1 FROM saas_invoice WHERE subscription_id = $1 AND kind = 'upgrade' AND status = 'open' LIMIT 1`, [
+    sub.subscription_id
+  ]);
+
 /** ---------- Plans ---------- */
 export const savePlan = body =>
   tx(async c => {
@@ -218,7 +223,9 @@ export async function advance(c, sub, now) {
     if (
       !sub.cancel_at_period_end &&
       now >= addDays(sub.current_period_end, -s.renewalLeadDays) &&
-      !(await nextInvoice(c, sub))
+      !(await nextInvoice(c, sub)) &&
+      // While an upgrade waits for its money the next price is not known. At the end of the period the upgrade is dropped.
+      (now >= sub.current_period_end || !(await openUpgrade(c, sub)))
     ) {
       const plan = await planById(c, sub.pending_plan_id ?? sub.plan_id);
       const price = sub.pending_plan_id ? Number(plan.price) : Number(sub.price);

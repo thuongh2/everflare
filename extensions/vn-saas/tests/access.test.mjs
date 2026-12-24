@@ -8,7 +8,7 @@ import { cleanup, customer, pool } from './setup.mjs';
 
 const A = await import('../dist/services/admin.js');
 const X = await import('../dist/services/access.js');
-const { protect } = await import('../dist/services/guardData.js');
+const { guardData, protect } = await import('../dist/services/guardData.js');
 const core = path.dirname(fileURLToPath(import.meta.resolve('@evershop/evershop/lib/helpers'))).replace(/\/lib$/, '');
 const load = f => import(path.join(core, f));
 const guard = (await import('../dist/api/global/[getCurrentUser]vnAdminGuard[auth].js')).default;
@@ -269,4 +269,25 @@ test('data nobody may see through GraphQL comes back empty, however it is asked 
       .filter(n => open.includes(n))
       .sort()
   );
+});
+
+test('in development, where every page gets a new schema, the checks are there too', async () => {
+  const { getRequestSchema } = await load('modules/graphql/services/getRequestSchema.js');
+  const before = process.env.NODE_ENV;
+  process.env.NODE_ENV = 'development';
+  try {
+    const request = { currentRoute: { isAdmin: true } };
+    await guardData(request);
+    const schema = await getRequestSchema(request);
+    const ask = vnAccess =>
+      execute({
+        schema,
+        document: parse('{ setting { stripeSecretKey } }'),
+        contextValue: { user: owner, vnAccess, pool }
+      });
+    assert.equal((await ask(X.NOBODY)).data.setting.stripeSecretKey, null);
+    assert.equal((await ask(X.accessFrom('*'))).data.setting.stripeSecretKey, 'sk_live_hidden');
+  } finally {
+    process.env.NODE_ENV = before;
+  }
 });

@@ -63,7 +63,7 @@ function Plan({ base, manager, sub, access, plans, reload }) {
     setPlan('');
     reload();
   };
-  if (sub.error) return <p role="alert">{sub.error.message}</p>;
+  if (sub.error && !sub.data) return <p role="alert">{sub.error.message}</p>;
   if (!sub.data) return <p className="text-sm text-muted-foreground">{_('Loading…')}</p>;
   if (!live)
     return (

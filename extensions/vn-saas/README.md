@@ -77,7 +77,7 @@ Lõi agent là [pi](https://github.com/earendil-works/pi) (`@earendil-works/pi-a
 
 - **Cài đặt**: Cài đặt → Trợ lý AI, hoặc `AI_API_KEY`, `AI_MODEL`, `AI_BASE_URL` trong `.env`. Mô hình phải biết gọi công cụ; bấm **Thử mô hình** để kiểm tra.
 - **Nhân viên**: nút Trợ lý AI ở đầu mọi trang admin. Công cụ gọi API của chính cửa hàng bằng phiên đăng nhập của nhân viên, nên không vượt được vai trò của họ và mọi thay đổi đều có trong nhật ký.
-- **Luôn hỏi trước**: thu tiền, hủy đơn, hoàn tiền, xuất hóa đơn điện tử. Cũng hỏi khi một lần đổi quá 20 SKU, đổi giá quá 50%, hoặc mã giảm giá quá 50%. Câu hỏi do máy chủ viết từ dữ liệu thật, không phải do mô hình viết. Trợ lý không có công cụ xóa.
+- **Luôn hỏi trước**: thu tiền, hủy đơn, hoàn tiền, xuất hóa đơn điện tử, tạo mã giảm giá. Cũng hỏi khi một lần đổi quá 20 SKU, đổi giá quá 50%, và với mọi thay đổi sau khi trợ lý đã đọc ghi chú của khách trong cuộc trò chuyện đó. Câu hỏi do máy chủ viết từ dữ liệu thật, không phải do mô hình viết. Trợ lý không có công cụ xóa.
 - **Khách mua**: tắt sẵn. Chỉ tìm giày, đọc trang thông tin, thêm vào giỏ, và xem đơn của chính khách đã đăng nhập. Có giới hạn tin nhắn theo trình duyệt, theo IP và theo ngày.
 - **Dữ liệu gửi cho nhà cung cấp AI**: câu hỏi, tên khách trên đơn, dữ liệu đơn và hàng. Công cụ không gửi số điện thoại, email, địa chỉ nhà. Điều người dùng tự gõ vào chat thì vẫn được gửi.
 - **Lưu trữ**: chat của khách 30 ngày, của nhân viên 180 ngày.

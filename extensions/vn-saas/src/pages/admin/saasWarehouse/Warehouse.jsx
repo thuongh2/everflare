@@ -579,14 +579,19 @@ export default function Warehouse() {
         <Cod />
       ) : tab === 'stock' ? (
         <Stock />
-      ) : from.error ? (
-        <p role="alert" className="text-sm text-destructive">
-          {from.error.message}
-        </p>
-      ) : from.data ? (
-        <Orders key={tab} step={tab} data={from.data} reload={from.reload} />
       ) : (
-        <p className="text-sm">{_('Loading…')}</p>
+        <>
+          {from.error && (
+            <p role="alert" className="text-sm text-destructive">
+              {from.error.message}
+            </p>
+          )}
+          {from.data ? (
+            <Orders key={tab} step={tab} data={from.data} reload={from.reload} />
+          ) : (
+            !from.error && <p className="text-sm">{_('Loading…')}</p>
+          )}
+        </>
       )}
     </AdminPage>
   );

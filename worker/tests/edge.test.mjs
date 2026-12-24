@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { arrive, finish, missingKeys } from '../src/edge.mjs';
 import { direct, shared } from '../src/address.mjs';
+import { ipKeyGenerator, rateLimit } from '../src/shims/rateLimit.mjs';
+import { scope } from '../src/scope.mjs';
 import { page, pickHome, use } from '../src/setup.mjs';
 process.env.EVERSHOP_HOME_URL = 'https://shop.example';
 const env = { EVERSHOP_HOME_URL: 'https://shop.example' };
@@ -98,4 +100,20 @@ test('visitors share connections on Neon, the installer has its own, other datab
   assert.equal(shared(other), other);
   assert.equal(direct(other), other);
   assert.equal(shared(undefined), undefined);
+});
+
+test('sign-in tries are counted per IPv6 network, not per address', async () => {
+  assert.equal(ipKeyGenerator('1.2.3.4'), '1.2.3.4');
+  assert.equal(ipKeyGenerator('::ffff:1.2.3.4'), '1.2.3.4');
+  assert.equal(ipKeyGenerator('2001:db8:1:22ff::1'), ipKeyGenerator('2001:0DB8:0001:2200:9:9:9:9'));
+  assert.notEqual(ipKeyGenerator('2001:db8:1:2200::1'), ipKeyGenerator('2001:db8:1:2300::1'));
+  assert.equal(ipKeyGenerator('::1'), '0000:0000:0000:00');
+  const keys = new Set();
+  const env = { BACKSTAGE: { idFromName: n => n, get: () => ({ allow: async key => keys.add(key) }) } };
+  const limit = rateLimit({ windowMs: 900e3, limit: 8, handler() {} });
+  for (const ip of ['2001:db8:1:2200::1', '2001:db8:1:22aa::2'])
+    await new Promise(next => {
+      scope.run({ env }, () => limit({ headers: { 'cf-connecting-ip': ip } }, {}, next));
+    });
+  assert.equal(keys.size, 1);
 });

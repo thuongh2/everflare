@@ -1,5 +1,6 @@
 import { getBaseUrl } from '@evershop/evershop/lib/util/getBaseUrl';
 import { one, pool } from '../../lib/core.js';
+import { accessFrom } from '../access.js';
 import { today } from '../today.js';
 
 const n = (key, label) => ({ key, label, type: 'number' });
@@ -283,7 +284,7 @@ const KINDS = {
     ],
     sample: async () => 0,
     load: async () => {
-      const { sales, figures, todo } = await today('7');
+      const { sales, figures, todo } = await today('7', accessFrom('*'));
       return {
         subject: `Lịch ${vnDay(new Date())}`,
         data: {

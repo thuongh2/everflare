@@ -85,12 +85,27 @@ export async function revokeConnection(user, id) {
     [uuid(id), scope(user)]
   );
   if (!c) fail(404, 'NOT_FOUND');
-  if (c.grant_id)
-    await pool.query('DELETE FROM mcp_oauth WHERE grant_id = $1 OR (model = $2 AND id = $1)', [c.grant_id, 'Grant']);
-  await pool.query(
-    `UPDATE mcp_approval SET status = 'declined', answered_at = now(), answered_by = $2 WHERE connection_id = $1 AND status = 'waiting'`,
-    [c.connection_id, user.email]
-  );
+  await forget(pool, c, user.email);
   return { ok: true };
+}
+async function forget(c, connection, by) {
+  if (connection.grant_id)
+    await c.query('DELETE FROM mcp_oauth WHERE grant_id = $1 OR (model = $2 AND id = $1)', [
+      connection.grant_id,
+      'Grant'
+    ]);
+  await c.query(
+    `UPDATE mcp_approval SET status = 'declined', answered_at = now(), answered_by = $2 WHERE connection_id = $1 AND status = 'waiting'`,
+    [connection.connection_id, by]
+  );
+}
+/** A new password or a locked account ends the person's AI connections too: whoever got in may have made one. */
+export async function revokeAll(c, adminUserId) {
+  for (const connection of await rows(
+    c,
+    'UPDATE mcp_connection SET revoked_at = now(), token_hash = NULL WHERE admin_user_id = $1 AND revoked_at IS NULL RETURNING *',
+    [adminUserId]
+  ))
+    await forget(c, connection, 'system');
 }
 export { scope };

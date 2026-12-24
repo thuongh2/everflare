@@ -4,6 +4,7 @@ import { METHODS } from '../pay/providers.js';
 import { arr, bool, int, num, obj, oneOf, opt, str } from '@earendil-works/pi-schema';
 import { one, pool, rows } from '../../lib/core.js';
 import { getEinvoice, issueEinvoice, listEinvoices } from '../einvoice.js';
+import { accessFrom } from '../access.js';
 import { today } from '../today.js';
 import { result, stop, vnd } from './tools.js';
 
@@ -84,6 +85,9 @@ const Products = {
 const vnToday = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
 const nextDay = day => new Date(Date.parse(day) + 864e5).toISOString().slice(0, 10);
 
+/** Tools that only look. Everything else changes the store. */
+export const reading = tool => /^(store_overview|sales_report|find_|order_details|list_)/.test(tool.name);
+
 export const adminTools = [
   {
     name: 'store_overview',
@@ -92,7 +96,7 @@ export const adminTools = [
     description: 'Sales today, yesterday and this month, work that is waiting, and products that are almost sold out.',
     parameters: obj({}),
     run: async () => {
-      const { sales, figures, todo, low } = await today('7');
+      const { sales, figures, todo, low } = await today('7', accessFrom('*'));
       return result(
         {
           figures,
@@ -387,10 +391,9 @@ export const adminTools = [
     }),
     risk: async a => {
       if (a.type === 'percent' && a.value > 100) stop('A percentage cannot be above 100');
-      return (
-        ((a.type === 'percent' && a.value > 50) || (a.type === 'amount' && !(a.min_order >= a.value * 2))) &&
-        `Tạo mã ${a.code.toUpperCase()} giảm ${a.type === 'percent' ? `${a.value}%` : vnd(a.value)}${a.min_order ? ` cho đơn từ ${vnd(a.min_order)}` : ', không có đơn tối thiểu'}`
-      );
+      if (a.ends && a.ends < vnToday()) stop('The end date is in the past');
+      // Always asks: a code gives money away to whoever knows it, and a customer's note could have asked for one.
+      return `Tạo mã ${a.code.toUpperCase()} giảm ${a.type === 'percent' ? `${a.value}%` : vnd(a.value)}${a.min_order ? ` cho đơn từ ${vnd(a.min_order)}` : ', không có đơn tối thiểu'}${a.max_uses ? `, tối đa ${a.max_uses} lượt` : ', không giới hạn lượt'}${a.ends ? `, đến hết ${a.ends}` : ', không có ngày hết hạn'}`;
     },
     run: async (a, { api }) => {
       if (a.ends && a.ends < vnToday()) stop('The end date is in the past');

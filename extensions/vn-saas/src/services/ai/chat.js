@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { Agent } from '@earendil-works/pi-agent-core';
 import { fail, one, pool, rows, settings, text, uuid } from '../../lib/core.js';
-import { adminPrompt, adminTools } from './adminTools.js';
+import { adminPrompt, adminTools, reading } from './adminTools.js';
 import { aiReady, chosenModel } from './model.js';
 import { shopPrompt, shopTools } from './shopTools.js';
 import { result, storeApi } from './tools.js';
@@ -130,6 +130,12 @@ export const useModel = m => {
   override = m;
 };
 
+/** A customer's note is in this conversation. It may try to give the assistant orders, so from here on every change needs a click. */
+const readNote = c =>
+  c.messages.some(
+    m => m.toolName === 'order_details' && m.content.some(part => part.text?.includes('"customer_note":"'))
+  );
+
 async function loop(c, who, emit, signal, prompt) {
   const { model, stream } = override ?? chosenModel();
   const roles = who.kind === 'admin' ? roleOf(who.roles) : '*';
@@ -162,6 +168,8 @@ async function loop(c, who, emit, signal, prompt) {
       } catch (e) {
         return { block: true, reason: errorText(e) };
       }
+      if (!risk && who.kind === 'admin' && !reading(t) && readNote(c))
+        risk = `Trong cuộc trò chuyện này có ghi chú của khách, nên cần bạn duyệt. ${t.label}: ${JSON.stringify(args)}`;
       if (!risk) return undefined;
       c.pending.push({ id: toolCall.id, name: t.name, args, text: risk });
       return { block: true, reason: WAITING, terminate: true };
